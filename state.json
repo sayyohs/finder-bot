@@ -48,17 +48,10 @@
   "064bc1810ebfbe3f3340acb8541391da": "2026-11-28",
   "9659e0c88ed0800f6b2e229e4d14da57": "2026-11-28",
   "a3de8caaad91ea7f1294387b00c095f7": "2026-11-28",
-  "cde6337bc725d2aad7dee067583713ea": "2026-11-28"
+  "cde6337bc725d2aad7dee067583713ea": "2026-11-28",
+  "48120d926a50061d86e0d470906cf585": "2026-11-29"
  },
  "queue": [
-  {
-   "at": "2026-11-29T09:00:00+05:00",
-   "src": "marketingdaishla/2105",
-   "fp": "48120d926a50061d86e0d470906cf585",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Shahriston metro bekati yaqinida\n— <b>Ish grafigi</b>: 09:00–18:00\n— <b>Oylik maosh</b>: 6 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @ShahzodNurmatovv\n\n<b>🔻</b> <b>Talablar</b>:\n— GPT va Claude kabi AI vositalaridan foydalana olish\n— Ads Manager’ni texnik jihatdan tushunish\n— Kontent-reja tuzish ko‘nikmasi\n— Kreativ fikrlash va ssenariy yozish qobiliyati\n— Ko‘rishlar va obunachilar sonini oshirishga mas’uliyat bilan yondashish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "6 000 000 dan 15 000 000 gacha"
-  },
   {
    "at": "2026-11-29T11:30:00+05:00",
    "src": "kasbim_uz/11173",
@@ -93,7 +86,7 @@
   }
  ],
  "queue_date": "2026-11-29",
- "last_sent": "2026-11-28T19:31:45.046323+05:00",
+ "last_sent": "2026-11-29T09:39:42.029434+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -435,6 +428,13 @@
    "at": "2026-11-28T19:31:45.046323+05:00",
    "title": "SMM menejer kerak",
    "src": "rizqimuz/10616",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-11-29T09:39:42.029434+05:00",
+   "title": "SMM menejer kerak",
+   "src": "marketingdaishla/2105",
    "status": "sent",
    "kind": "auto"
   }
