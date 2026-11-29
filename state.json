@@ -49,17 +49,10 @@
   "9659e0c88ed0800f6b2e229e4d14da57": "2026-11-28",
   "a3de8caaad91ea7f1294387b00c095f7": "2026-11-28",
   "cde6337bc725d2aad7dee067583713ea": "2026-11-28",
-  "48120d926a50061d86e0d470906cf585": "2026-11-29"
+  "48120d926a50061d86e0d470906cf585": "2026-11-29",
+  "4c675d255764d2e6c79783186d204201": "2026-11-29"
  },
  "queue": [
-  {
-   "at": "2026-11-29T11:30:00+05:00",
-   "src": "kasbim_uz/11173",
-   "fp": "4c675d255764d2e6c79783186d204201",
-   "html": "<b>❗️ SMM mutaxassis kerak</b>\n\n— <b>Korxona</b>: Albino distributsion kompaniyasi\n— <b>Manzil</b>: Toshkent shahar, Abu saxiy chinni bozori orqa tarafida joylashgan Albino ofisi\n— <b>Ish grafigi</b>: Oflayn / Qat&#x27;iy 6/1 grafik\n— <b>Oylik maosh</b>: 5 000 000 dan 8 000 000 gacha (ishiga qarab yana ham oshirsa bo&#x27;ladi)\n— <b>Telefon</b>: +998900481500\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM loyihalarda kamida 1 yil  tajriba\n— O&#x27;zbek va rus tilida erkin muloqot\n— Target reklama asoslarini tushunish (auditoriya, byudjet, natija)\n— Kommunikatsiyasi kuchli, feedbackni to&#x27;g&#x27;ri qabul qiladigan\n— Muddatga rioya qiladigan, ishni bitiradigan\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM mutaxassis kerak",
-   "salary": "5 000 000 dan 8 000 000 gacha (ishiga qarab yana ham oshirsa bo'ladi)"
-  },
   {
    "at": "2026-11-29T14:00:00+05:00",
    "src": "kasbim_uz/11177",
@@ -86,7 +79,7 @@
   }
  ],
  "queue_date": "2026-11-29",
- "last_sent": "2026-11-29T09:39:42.029434+05:00",
+ "last_sent": "2026-11-29T11:41:07.104830+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -435,6 +428,13 @@
    "at": "2026-11-29T09:39:42.029434+05:00",
    "title": "SMM menejer kerak",
    "src": "marketingdaishla/2105",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-11-29T11:41:07.104830+05:00",
+   "title": "SMM mutaxassis kerak",
+   "src": "kasbim_uz/11173",
    "status": "sent",
    "kind": "auto"
   }
