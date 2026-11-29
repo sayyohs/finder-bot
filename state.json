@@ -51,17 +51,10 @@
   "cde6337bc725d2aad7dee067583713ea": "2026-11-28",
   "48120d926a50061d86e0d470906cf585": "2026-11-29",
   "4c675d255764d2e6c79783186d204201": "2026-11-29",
-  "a6c19fa3c597950a62f6e3764c0d3a31": "2026-11-29"
+  "a6c19fa3c597950a62f6e3764c0d3a31": "2026-11-29",
+  "4e4e56f64158d711b3c1c980cbe4cdf7": "2026-11-29"
  },
  "queue": [
-  {
-   "at": "2026-11-29T16:30:00+05:00",
-   "src": "marketingdaishla/2107",
-   "fp": "4e4e56f64158d711b3c1c980cbe4cdf7",
-   "html": "<b>❗️ Mobilograf kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Maxtumquli ko‘chasi\n— <b>Ish grafigi</b>: 09:00–18:00\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: +998917717939\n— <b>Telegram</b>: @baxodirsmm\n\n<b>🔻</b> <b>Talablar</b>:\n— Faqat erkaklar (18–25 yosh);\n— SMM agentlikda kamida 1 yillik ish tajribasi;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Mobilograf kerak",
-   "salary": "5 000 000"
-  },
   {
    "at": "2026-11-29T19:00:00+05:00",
    "src": "rizqimuz/10625",
@@ -72,7 +65,7 @@
   }
  ],
  "queue_date": "2026-11-29",
- "last_sent": "2026-11-29T14:55:15.170299+05:00",
+ "last_sent": "2026-11-29T16:51:27.838511+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -435,6 +428,13 @@
    "at": "2026-11-29T14:55:15.170299+05:00",
    "title": "Operator-montajyor kerak",
    "src": "kasbim_uz/11177",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-11-29T16:51:27.838511+05:00",
+   "title": "Mobilograf kerak",
+   "src": "marketingdaishla/2107",
    "status": "sent",
    "kind": "auto"
   }
