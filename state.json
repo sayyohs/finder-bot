@@ -50,17 +50,10 @@
   "a3de8caaad91ea7f1294387b00c095f7": "2026-11-28",
   "cde6337bc725d2aad7dee067583713ea": "2026-11-28",
   "48120d926a50061d86e0d470906cf585": "2026-11-29",
-  "4c675d255764d2e6c79783186d204201": "2026-11-29"
+  "4c675d255764d2e6c79783186d204201": "2026-11-29",
+  "a6c19fa3c597950a62f6e3764c0d3a31": "2026-11-29"
  },
  "queue": [
-  {
-   "at": "2026-11-29T14:00:00+05:00",
-   "src": "kasbim_uz/11177",
-   "fp": "a6c19fa3c597950a62f6e3764c0d3a31",
-   "html": "<b>❗️ Operator-montajyor kerak</b>\n\n— <b>Korxona</b>: Texno lazer\n— <b>Manzil</b>: Toshkent shahri Yangihayot tumani\n— <b>Ish grafigi</b>: 🕰 Xodimning ishlash vaqti\n— <b>Oylik maosh</b>: 500$ + KPI\n— <b>Telefon</b>: +998935874001\n\n<b>🔻</b> <b>Talablar</b>:\n— Professional montaj\n— Vazifalar: 1. Ijtimoiy tarmoqlar uchun kontent videoga olish va professional montaj qilish\n— 2. Ish vaqtida doim kompaniyada bo’lish\n— Taklif: Bepul tushlik, bonuslar\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Operator-montajyor kerak",
-   "salary": "500$ + KPI"
-  },
   {
    "at": "2026-11-29T16:30:00+05:00",
    "src": "marketingdaishla/2107",
@@ -79,7 +72,7 @@
   }
  ],
  "queue_date": "2026-11-29",
- "last_sent": "2026-11-29T11:41:07.104830+05:00",
+ "last_sent": "2026-11-29T14:55:15.170299+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -435,6 +428,13 @@
    "at": "2026-11-29T11:41:07.104830+05:00",
    "title": "SMM mutaxassis kerak",
    "src": "kasbim_uz/11173",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-11-29T14:55:15.170299+05:00",
+   "title": "Operator-montajyor kerak",
+   "src": "kasbim_uz/11177",
    "status": "sent",
    "kind": "auto"
   }
