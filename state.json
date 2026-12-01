@@ -59,18 +59,10 @@
   "52c6e4b4ef0150e0efacc29ffb2de3b2": "2026-12-01",
   "fb163ea2012e0d054e397292c2952752": "2026-12-01",
   "4a3c2d0a7e9daa709c840280ed4781fa": "2026-12-01",
-  "4e6934b859e7376a78fa4ce119a741af": "2026-12-01"
+  "4e6934b859e7376a78fa4ce119a741af": "2026-12-01",
+  "08edc5e84d2e546c03a5121c20ed6853": "2026-12-01"
  },
- "queue": [
-  {
-   "at": "2026-12-01T19:00:00+05:00",
-   "src": "kasbim_uz/11183",
-   "fp": "08edc5e84d2e546c03a5121c20ed6853",
-   "html": "<b>❗️ Call center (qiz bola) kerak</b>\n\n— <b>Korxona</b>: Winso kompaniyasi\n— <b>Manzil</b>: Toshkent shahri, Novza metro O’zbek film Chilonzor 2/2\n— <b>Ish grafigi</b>: kelishiladi gibrid\n— <b>Oylik maosh</b>: 2 000 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: +998998625829\n— <b>Telegram</b>: @T_shaxrizoda\n\n<b>🔻</b> <b>Talablar</b>:\n— Ishga chaqonligi, gapga usta bolishi kerak, coll operatorlik bo’yicha tajibasi bo’lsa yaxshi.\n— Vazifalar: targetdan tushgan lidlarni obrabotka qilish. Aromatizatorlar boyicha ma’lumot berish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call center (qiz bola) kerak",
-   "salary": "2 000 000 dan yuqori (fiks + KPI)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-01",
  "last_sent": "2026-12-01T17:37:52.150243+05:00",
  "history": [
@@ -492,6 +484,13 @@
    "title": "Boshlang'ich sinf o'qituvchisi kerak",
    "src": "kasbim_uz/11184",
    "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-01T19:54:31.842923+05:00",
+   "title": "Call center (qiz bola) kerak",
+   "src": "kasbim_uz/11183",
+   "status": "skipped",
    "kind": "auto"
   }
  ],
