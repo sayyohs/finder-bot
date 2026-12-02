@@ -64,20 +64,12 @@
   "3bc2d593b67290a579afd8b15ce81c0f": "2026-12-02",
   "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02",
   "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02",
-  "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02"
+  "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02",
+  "56eaa7107bf169e317a113892abb92e7": "2026-12-02"
  },
- "queue": [
-  {
-   "at": "2026-12-02T19:00:00+05:00",
-   "src": "kasbim_uz/11186",
-   "fp": "56eaa7107bf169e317a113892abb92e7",
-   "html": "<b>❗️ Pochemuchka o‘qituvchisi (Rus sinflar uchun) kerak</b>\n\n— <b>Korxona</b>: Mudarris Maktabi\n— <b>Manzil</b>: Toshkent shahri, Sergeli tumani, Yangihayot metro bekati yaqinida\n— <b>Ish grafigi</b>: 5/2, 08:00-17:00\n— <b>Oylik maosh</b>: 4 500 000 dan 5 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @MudarrisHR_bot\n\n<b>🔻</b> <b>Talablar</b>:\n— Rus tilida erkin gaplasha olishi\n— Kichik yoshdagi bolalar bilan ishlash bo‘yicha 2 yillik ish tajribasi va ularning psixologiyasini tushunish;\n— Ravon nutq, bolalarga nisbatan sabr-toqat, mehribonlik va ularni eshita olish qobiliyati;\n— Mas’uliyatli, intizomli va jamoa bilan samarali ishlay olish\n— Vazifalar:\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Pochemuchka o‘qituvchisi (Rus sinflar uchun) kerak",
-   "salary": "4 500 000 dan 5 000 000 gacha"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-02",
- "last_sent": "2026-12-02T17:33:41.354614+05:00",
+ "last_sent": "2026-12-02T19:57:04.735026+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -531,6 +523,13 @@
    "at": "2026-12-02T17:33:41.354614+05:00",
    "title": "Mobilograf kerak",
    "src": "rizqimuz/10638",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-02T19:57:04.735026+05:00",
+   "title": "Pochemuchka o‘qituvchisi (Rus sinflar uchun) kerak",
+   "src": "kasbim_uz/11186",
    "status": "sent",
    "kind": "auto"
   }
