@@ -61,17 +61,10 @@
   "4a3c2d0a7e9daa709c840280ed4781fa": "2026-12-01",
   "4e6934b859e7376a78fa4ce119a741af": "2026-12-01",
   "08edc5e84d2e546c03a5121c20ed6853": "2026-12-01",
-  "3bc2d593b67290a579afd8b15ce81c0f": "2026-12-02"
+  "3bc2d593b67290a579afd8b15ce81c0f": "2026-12-02",
+  "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02"
  },
  "queue": [
-  {
-   "at": "2026-12-02T11:30:00+05:00",
-   "src": "rizqimuz/10640",
-   "fp": "2a8eb84a1249a266cef2a766f0b0f933",
-   "html": "<b>❗️ Marketolog kerak</b>\n\n— <b>Korxona</b>: Registon xususiy maktabi (Andijon filiali)\n— <b>Manzil</b>: Offline. Andijon shahri\n— <b>Oylik maosh</b>: 10 000 000 dan 20 000 000 gacha\n— <b>Telefon</b>: +998771142253\n— <b>Telegram</b>: @muxtarov_shoakbar\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketolog sifatida kamida 3-6 yil tajriba (ta’lim sohasida ishlagan bo’lsangiz\n— afzallik)\n— SMM, target reklama va kontent bilan ishlashni bilish\n— Reklama kabineti (Meta Ads Manager) va analitika bilan ishlay olish, Excel / Google Sheets\n— Kreativlik, tizimli ishlash va natijaga yo’naltirilganlik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Marketolog kerak",
-   "salary": "10 000 000 dan 20 000 000 gacha"
-  },
   {
    "at": "2026-12-02T14:00:00+05:00",
    "src": "marketingdaishla/2112",
@@ -98,7 +91,7 @@
   }
  ],
  "queue_date": "2026-12-02",
- "last_sent": "2026-12-02T10:07:13.907266+05:00",
+ "last_sent": "2026-12-02T12:38:58.885600+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -531,6 +524,13 @@
    "at": "2026-12-02T10:07:13.907266+05:00",
    "title": "ROP kerak",
    "src": "rizqimuz/10636",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-02T12:38:58.885600+05:00",
+   "title": "Marketolog kerak",
+   "src": "rizqimuz/10640",
    "status": "sent",
    "kind": "auto"
   }
