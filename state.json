@@ -63,17 +63,10 @@
   "08edc5e84d2e546c03a5121c20ed6853": "2026-12-01",
   "3bc2d593b67290a579afd8b15ce81c0f": "2026-12-02",
   "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02",
-  "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02"
+  "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02",
+  "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02"
  },
  "queue": [
-  {
-   "at": "2026-12-02T16:30:00+05:00",
-   "src": "rizqimuz/10638",
-   "fp": "26a8da2f8fed4ce918168a4e61fa648d",
-   "html": "<b>❗️ Mobilograf kerak</b>\n\n— <b>Korxona</b>: Ta’lim akademiyasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: t.me/mr_bbbbbbbb\n\n<b>🔻</b> <b>Talablar</b>:\n— Qiz bola bo’lishi kerak\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Mobilograf kerak",
-   "salary": "5 000 000"
-  },
   {
    "at": "2026-12-02T19:00:00+05:00",
    "src": "kasbim_uz/11186",
@@ -84,7 +77,7 @@
   }
  ],
  "queue_date": "2026-12-02",
- "last_sent": "2026-12-02T15:14:10.365402+05:00",
+ "last_sent": "2026-12-02T17:33:41.354614+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -531,6 +524,13 @@
    "at": "2026-12-02T15:14:10.365402+05:00",
    "title": "SMM menejer kerak",
    "src": "marketingdaishla/2112",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-02T17:33:41.354614+05:00",
+   "title": "Mobilograf kerak",
+   "src": "rizqimuz/10638",
    "status": "sent",
    "kind": "auto"
   }
