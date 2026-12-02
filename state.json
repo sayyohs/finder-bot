@@ -62,17 +62,10 @@
   "4e6934b859e7376a78fa4ce119a741af": "2026-12-01",
   "08edc5e84d2e546c03a5121c20ed6853": "2026-12-01",
   "3bc2d593b67290a579afd8b15ce81c0f": "2026-12-02",
-  "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02"
+  "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02",
+  "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02"
  },
  "queue": [
-  {
-   "at": "2026-12-02T14:00:00+05:00",
-   "src": "marketingdaishla/2112",
-   "fp": "a7f02e4d8c7ec42917135ea2ff76376f",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Yakkasaroy tumani, Rakat mahallasi, Qoraqum 1-tor ko‘chasi, 38-uy\n— <b>Oylik maosh</b>: 6 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida kamida 1 yillik tajriba va portfolio\n— O‘zbek tilida savodli va ravon yozish\n— Instagram kontent formatlarini bilish va sun’iy intellekt (AI) vositalari haqida tushunchaga ega bo‘lish\n— Mas’uliyatli bo‘lish va belgilangan muddatlarga rioya qilish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "6 000 000 dan 8 000 000 gacha"
-  },
   {
    "at": "2026-12-02T16:30:00+05:00",
    "src": "rizqimuz/10638",
@@ -91,7 +84,7 @@
   }
  ],
  "queue_date": "2026-12-02",
- "last_sent": "2026-12-02T12:38:58.885600+05:00",
+ "last_sent": "2026-12-02T15:14:10.365402+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -531,6 +524,13 @@
    "at": "2026-12-02T12:38:58.885600+05:00",
    "title": "Marketolog kerak",
    "src": "rizqimuz/10640",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-02T15:14:10.365402+05:00",
+   "title": "SMM menejer kerak",
+   "src": "marketingdaishla/2112",
    "status": "sent",
    "kind": "auto"
   }
