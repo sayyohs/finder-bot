@@ -66,17 +66,10 @@
   "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02",
   "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02",
   "56eaa7107bf169e317a113892abb92e7": "2026-12-02",
-  "4d7297bace7b93bd7dff6bfe1565acef": "2026-12-03"
+  "4d7297bace7b93bd7dff6bfe1565acef": "2026-12-03",
+  "6280e25b8e31f1ef119677140011193d": "2026-12-03"
  },
  "queue": [
-  {
-   "at": "2026-12-03T11:30:00+05:00",
-   "src": "rizqimuz/10645",
-   "fp": "6280e25b8e31f1ef119677140011193d",
-   "html": "<b>❗️ SMM menejerlari kerak</b>\n\n— <b>Korxona</b>: Markwork\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Ish grafigi</b>: 9:00 dan 18:00 gacha.\n— <b>Oylik maosh</b>: 1.500$\n— <b>Telefon</b>: 940019802\n— <b>Telegram</b>: @shoyimov_F\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yil tajriba, qurilish kompaniyasi va ishlab chiqarish sohasida ishlagan bo‘lsa yaxshi.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejerlari kerak",
-   "salary": "1.500$"
-  },
   {
    "at": "2026-12-03T14:00:00+05:00",
    "src": "kasbim_uz/11190",
@@ -103,7 +96,7 @@
   }
  ],
  "queue_date": "2026-12-03",
- "last_sent": "2026-12-03T11:23:19.180126+05:00",
+ "last_sent": "2026-12-03T14:16:26.459869+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-03T11:23:19.180126+05:00",
    "title": "RUS TILI O'QUVCHISI kerak",
    "src": "kasbim_uz/11189",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-03T14:16:26.459869+05:00",
+   "title": "SMM menejerlari kerak",
+   "src": "rizqimuz/10645",
    "status": "sent",
    "kind": "auto"
   }
