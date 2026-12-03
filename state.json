@@ -69,20 +69,12 @@
   "4d7297bace7b93bd7dff6bfe1565acef": "2026-12-03",
   "6280e25b8e31f1ef119677140011193d": "2026-12-03",
   "264d5e754607664670440b57ca6703f4": "2026-12-03",
-  "ecf827be75eff0bac947c855d0beb711": "2026-12-03"
+  "ecf827be75eff0bac947c855d0beb711": "2026-12-03",
+  "33b5f47c051688e32885556275fce691": "2026-12-03"
  },
- "queue": [
-  {
-   "at": "2026-12-03T19:00:00+05:00",
-   "src": "kasbim_uz/11193",
-   "fp": "33b5f47c051688e32885556275fce691",
-   "html": "<b>❗️ Call center xodimi kerak</b>\n\n— <b>Korxona</b>: Istanbuleku markazi\n— <b>Manzil</b>: Toshkent shahar Muqumiy 98 A\n— <b>Ish grafigi</b>: 8:30-18:00\n— <b>Oylik maosh</b>: 300$~750$\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @doniyor_rakhmon\n\n<b>🔻</b> <b>Talablar</b>:\n— Xush muomala bo’lishi kerak\n— Insonlar bilan tez chiqishadigon\n— Stresga chidamli bolishi kerak\n— Uzoq muddat ishlay olishi kerak\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call center xodimi kerak",
-   "salary": "300$~750$"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-03",
- "last_sent": "2026-12-03T18:43:32.827967+05:00",
+ "last_sent": "2026-12-03T21:13:21.681297+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -571,6 +563,13 @@
    "at": "2026-12-03T18:43:32.827967+05:00",
    "title": "Marketolog kerak",
    "src": "rizqimuz/10649",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-03T21:13:21.681297+05:00",
+   "title": "Call center xodimi kerak",
+   "src": "kasbim_uz/11193",
    "status": "sent",
    "kind": "auto"
   }
