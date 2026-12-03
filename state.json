@@ -67,8 +67,49 @@
   "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02",
   "56eaa7107bf169e317a113892abb92e7": "2026-12-02"
  },
- "queue": [],
- "queue_date": "2026-12-02",
+ "queue": [
+  {
+   "at": "2026-12-03T09:00:00+05:00",
+   "src": "kasbim_uz/11189",
+   "fp": "4d7297bace7b93bd7dff6bfe1565acef",
+   "html": "<b>❗️ RUS TILI O&#x27;QUVCHISI kerak</b>\n\n— <b>Korxona</b>: Ruspeak - zamonaviy online rus tili maktabi\n— <b>Manzil</b>: Toshkent shahri Mirzo Ulug&#x27;bek metro yaqinida\n— <b>Ish grafigi</b>: 14:00-22:30\n— <b>Oylik maosh</b>: 3 000 000 dan 8 000 000 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @hr_ruspeak\n\n<b>🔻</b> <b>Talablar</b>:\n— Rus tilini mukammal bilish\n— Kamida 1-3 yillik ish tajribasi;\n— Milliy sertifikat — A yoki A+\n— Xalqaro sertifikat — C1 yoki C2;\n— O‘quvchilar bilan ishlash ko‘nikmasi;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "RUS TILI O'QUVCHISI kerak",
+   "salary": "3 000 000 dan 8 000 000 000 000 gacha (fiks + KPI)"
+  },
+  {
+   "at": "2026-12-03T11:30:00+05:00",
+   "src": "rizqimuz/10645",
+   "fp": "6280e25b8e31f1ef119677140011193d",
+   "html": "<b>❗️ SMM menejerlari kerak</b>\n\n— <b>Korxona</b>: Markwork\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Ish grafigi</b>: 9:00 dan 18:00 gacha.\n— <b>Oylik maosh</b>: 1.500$\n— <b>Telefon</b>: 940019802\n— <b>Telegram</b>: @shoyimov_F\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yil tajriba, qurilish kompaniyasi va ishlab chiqarish sohasida ishlagan bo‘lsa yaxshi.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM menejerlari kerak",
+   "salary": "1.500$"
+  },
+  {
+   "at": "2026-12-03T14:00:00+05:00",
+   "src": "kasbim_uz/11190",
+   "fp": "264d5e754607664670440b57ca6703f4",
+   "html": "<b>❗️ SMM-менеджер kerak</b>\n\n— <b>Korxona</b>: LEGA\n— <b>Manzil</b>: Ташкент\n— <b>Ish grafigi</b>: 9:00 - 18:00, 5/2\n— <b>Oylik maosh</b>: 700-1200$\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM-менеджер kerak",
+   "salary": "700-1200$"
+  },
+  {
+   "at": "2026-12-03T16:30:00+05:00",
+   "src": "rizqimuz/10649",
+   "fp": "ecf827be75eff0bac947c855d0beb711",
+   "html": "<b>❗️ Marketolog kerak</b>\n\n— <b>Korxona</b>: Qurilish kompaniya\n— <b>Manzil</b>: Offline. Samarqand shahri\n— <b>Oylik maosh</b>: 500$ 1000$\n— <b>Telefon</b>: 906060747\n\n<b>🔻</b> <b>Talablar</b>:\n— Ofisga kelib ishlay olishi kerak. Ishga chaqqon o’zi fikrlay oladigan, quruvchi aytmasdan o’zi ishni qiladigan kerak faqat ishlaydigan\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Marketolog kerak",
+   "salary": "500$ 1000$"
+  },
+  {
+   "at": "2026-12-03T19:00:00+05:00",
+   "src": "kasbim_uz/11193",
+   "fp": "33b5f47c051688e32885556275fce691",
+   "html": "<b>❗️ Call center xodimi kerak</b>\n\n— <b>Korxona</b>: Istanbuleku markazi\n— <b>Manzil</b>: Toshkent shahar Muqumiy 98 A\n— <b>Ish grafigi</b>: 8:30-18:00\n— <b>Oylik maosh</b>: 300$~750$\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @doniyor_rakhmon\n\n<b>🔻</b> <b>Talablar</b>:\n— Xush muomala bo’lishi kerak\n— Insonlar bilan tez chiqishadigon\n— Stresga chidamli bolishi kerak\n— Uzoq muddat ishlay olishi kerak\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Call center xodimi kerak",
+   "salary": "300$~750$"
+  }
+ ],
+ "queue_date": "2026-12-03",
  "last_sent": "2026-12-02T19:57:04.735026+05:00",
  "history": [
   {
@@ -555,7 +596,7 @@
   "88122ff0dbee889f",
   "560615f7c9df3a93"
  ],
- "rebuild_done": "1795543266679",
+ "rebuild_done": "1796268435452",
  "next_queue": [],
  "next_date": null,
  "tomorrow_done": "1795543485071"
