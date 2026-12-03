@@ -65,17 +65,10 @@
   "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02",
   "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02",
   "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02",
-  "56eaa7107bf169e317a113892abb92e7": "2026-12-02"
+  "56eaa7107bf169e317a113892abb92e7": "2026-12-02",
+  "4d7297bace7b93bd7dff6bfe1565acef": "2026-12-03"
  },
  "queue": [
-  {
-   "at": "2026-12-03T09:00:00+05:00",
-   "src": "kasbim_uz/11189",
-   "fp": "4d7297bace7b93bd7dff6bfe1565acef",
-   "html": "<b>❗️ RUS TILI O&#x27;QUVCHISI kerak</b>\n\n— <b>Korxona</b>: Ruspeak - zamonaviy online rus tili maktabi\n— <b>Manzil</b>: Toshkent shahri Mirzo Ulug&#x27;bek metro yaqinida\n— <b>Ish grafigi</b>: 14:00-22:30\n— <b>Oylik maosh</b>: 3 000 000 dan 8 000 000 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @hr_ruspeak\n\n<b>🔻</b> <b>Talablar</b>:\n— Rus tilini mukammal bilish\n— Kamida 1-3 yillik ish tajribasi;\n— Milliy sertifikat — A yoki A+\n— Xalqaro sertifikat — C1 yoki C2;\n— O‘quvchilar bilan ishlash ko‘nikmasi;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "RUS TILI O'QUVCHISI kerak",
-   "salary": "3 000 000 dan 8 000 000 000 000 gacha (fiks + KPI)"
-  },
   {
    "at": "2026-12-03T11:30:00+05:00",
    "src": "rizqimuz/10645",
@@ -110,7 +103,7 @@
   }
  ],
  "queue_date": "2026-12-03",
- "last_sent": "2026-12-02T19:57:04.735026+05:00",
+ "last_sent": "2026-12-03T11:23:19.180126+05:00",
  "history": [
   {
    "at": "2026-11-19T08:21:14.633200+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-02T19:57:04.735026+05:00",
    "title": "Pochemuchka o‘qituvchisi (Rus sinflar uchun) kerak",
    "src": "kasbim_uz/11186",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-03T11:23:19.180126+05:00",
+   "title": "RUS TILI O'QUVCHISI kerak",
+   "src": "kasbim_uz/11189",
    "status": "sent",
    "kind": "auto"
   }
