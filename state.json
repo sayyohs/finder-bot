@@ -69,20 +69,12 @@
   "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04",
   "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04",
   "bc68ec4cedabbc7c71ed1ea80cee9ca9": "2026-12-04",
-  "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04"
+  "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04",
+  "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04"
  },
- "queue": [
-  {
-   "at": "2026-12-04T19:00:00+05:00",
-   "src": "kasbim_uz/11197",
-   "fp": "5e7e40cc724445df046c6e30d963fbb4",
-   "html": "<b>❗️ SMM mutaxassisi kerak</b>\n\n— <b>Korxona</b>: Sardor Academy\n— <b>Manzil</b>: Toşkent şahri, Chilonzor metro\n— <b>Ish grafigi</b>: OFFICE (10:00 – 18:00)\n— <b>Oylik maosh</b>: 5 000 000 dan yuqori\n— <b>Telefon</b>: +998909006797\n— <b>Telegram</b>: @nosirjon_fayzullayev\n\n<b>🔻</b> <b>Talablar</b>:\n— 18 yoşdan 25 yoşgaça õg’il bola;\n— SMM sohasida kamida 1 yillik tajribaga ega bõliş (mobilografiyadan xabari bölsa afzallik beradi);\n— Portfolio mavjudligi;\n— CapCut dasturida video montaj qila oliş;\n— Özbek tilida savodli yoza oliş;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM mutaxassisi kerak",
-   "salary": "5 000 000 dan yuqori"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-04",
- "last_sent": "2026-12-04T16:34:08.431871+05:00",
+ "last_sent": "2026-12-04T20:11:45.732212+05:00",
  "history": [
   {
    "at": "2026-11-20T07:32:28.730521+05:00",
@@ -571,6 +563,13 @@
    "at": "2026-12-04T16:34:08.431871+05:00",
    "title": "Торговый представитель kerak",
    "src": "kasbim_uz/11196",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-04T20:11:45.732212+05:00",
+   "title": "SMM mutaxassisi kerak",
+   "src": "kasbim_uz/11197",
    "status": "sent",
    "kind": "auto"
   }
