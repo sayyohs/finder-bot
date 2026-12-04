@@ -65,17 +65,10 @@
   "6280e25b8e31f1ef119677140011193d": "2026-12-03",
   "264d5e754607664670440b57ca6703f4": "2026-12-03",
   "ecf827be75eff0bac947c855d0beb711": "2026-12-03",
-  "33b5f47c051688e32885556275fce691": "2026-12-03"
+  "33b5f47c051688e32885556275fce691": "2026-12-03",
+  "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04"
  },
  "queue": [
-  {
-   "at": "2026-12-04T09:00:00+05:00",
-   "src": "rizqimuz/10652",
-   "fp": "924dd53a8697151b47632e3a95f3fa5e",
-   "html": "<b>❗️ Content manager kerak</b>\n\n— <b>Korxona</b>: Meena Agency\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 10 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998950259211\n— <b>Telegram</b>: @aziths\n\n<b>🔻</b> <b>Talablar</b>:\n— Mas’uliyatli bo‘lish, marketing sohasida kamida 1-2 yillik ish tajribasi, ijtimoiy tarmoqlar bilan ishlashni tushunish, kontent va sahifani to‘g‘ri yuritishni bilish, videograf / montajer / dizaynerga TZ berish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Content manager kerak",
-   "salary": "10 000 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-04T11:30:00+05:00",
    "src": "kasbim_uz/11198",
@@ -110,7 +103,7 @@
   }
  ],
  "queue_date": "2026-12-04",
- "last_sent": "2026-12-03T21:13:21.681297+05:00",
+ "last_sent": "2026-12-04T10:15:15.217371+05:00",
  "history": [
   {
    "at": "2026-11-20T07:32:28.730521+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-03T21:13:21.681297+05:00",
    "title": "Call center xodimi kerak",
    "src": "kasbim_uz/11193",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-04T10:15:15.217371+05:00",
+   "title": "Content manager kerak",
+   "src": "rizqimuz/10652",
    "status": "sent",
    "kind": "auto"
   }
