@@ -68,17 +68,10 @@
   "33b5f47c051688e32885556275fce691": "2026-12-03",
   "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04",
   "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04",
-  "bc68ec4cedabbc7c71ed1ea80cee9ca9": "2026-12-04"
+  "bc68ec4cedabbc7c71ed1ea80cee9ca9": "2026-12-04",
+  "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04"
  },
  "queue": [
-  {
-   "at": "2026-12-04T16:30:00+05:00",
-   "src": "kasbim_uz/11196",
-   "fp": "5ab3aedfcd46f5e6a9d1420923513a78",
-   "html": "<b>❗️ Торговый представитель kerak</b>\n\n— <b>Korxona</b>: Panasonic\n— <b>Manzil</b>: г. Ташкент, Pavilion\n— <b>Ish grafigi</b>: 5/2, 9:00 - 18:00\n— <b>Oylik maosh</b>: 5 000 000 dan yuqori\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Торговый представитель kerak",
-   "salary": "5 000 000 dan yuqori"
-  },
   {
    "at": "2026-12-04T19:00:00+05:00",
    "src": "kasbim_uz/11197",
@@ -89,7 +82,7 @@
   }
  ],
  "queue_date": "2026-12-04",
- "last_sent": "2026-12-04T12:24:32.448710+05:00",
+ "last_sent": "2026-12-04T16:34:08.431871+05:00",
  "history": [
   {
    "at": "2026-11-20T07:32:28.730521+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-04T12:24:32.448710+05:00",
    "title": "Neymer kerak",
    "src": "rizqimuz/10655",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-04T16:34:08.431871+05:00",
+   "title": "Торговый представитель kerak",
+   "src": "kasbim_uz/11196",
    "status": "sent",
    "kind": "auto"
   }
