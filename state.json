@@ -1,13 +1,5 @@
 {
  "posted": {
-  "caaf4d6aa9a151ebb50071e526680496": "2026-11-20",
-  "de21f447f9bd55603e47c6ca2c4dbed1": "2026-11-20",
-  "a8927b1c21422ed606eba0d817d8b8ca": "2026-11-20",
-  "1321a1dbcfcb15fc36c6ed41ce968c05": "2026-11-20",
-  "cdb6c7fb8caf7fe726f1f1e6821a9306": "2026-11-20",
-  "c6a44944e9e5f8918b983dd0eed10fa9": "2026-11-20",
-  "b565655d834eca309e72a02628416614": "2026-11-20",
-  "803b39d1ba50f56411c2e0c884edc30d": "2026-11-20",
   "1fe9fc4dad4f7274b298bfc187529f8c": "2026-11-21",
   "4cbaff34afb6f81e5e9474fccf93ef9b": "2026-11-21",
   "f2b0d49d9f59575dc37a437ea10a3612": "2026-11-21",
@@ -76,62 +68,6 @@
  "queue_date": "2026-12-04",
  "last_sent": "2026-12-04T20:11:45.732212+05:00",
  "history": [
-  {
-   "at": "2026-11-20T07:32:28.730521+05:00",
-   "title": "Агроном kerak",
-   "src": "kasbim_uz/11130",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T07:32:28.730521+05:00",
-   "title": "Kontent maker kerak",
-   "src": "rizqimuz/10553",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T10:35:16.523074+05:00",
-   "title": "Montajyor kerak",
-   "src": "rizqimuz/10549",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T10:38:14.615487+05:00",
-   "title": "Operator-montajyor kerak",
-   "src": "kasbim_uz/11135",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T12:29:31.640442+05:00",
-   "title": "Video operator kerak",
-   "src": "rizqimuz/10552",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T14:46:25.862814+05:00",
-   "title": "SMM Menejer kerak",
-   "src": "marketingdaishla/2086",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T16:17:25.361687+05:00",
-   "title": "Senarist kerak",
-   "src": "rizqimuz/10547",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-20T18:37:38.702506+05:00",
-   "title": "Call operator kerak",
-   "src": "rizqimuz/10544",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-11-21T09:13:10.408097+05:00",
    "title": "Kontent maker kerak",
