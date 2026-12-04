@@ -67,17 +67,10 @@
   "ecf827be75eff0bac947c855d0beb711": "2026-12-03",
   "33b5f47c051688e32885556275fce691": "2026-12-03",
   "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04",
-  "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04"
+  "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04",
+  "bc68ec4cedabbc7c71ed1ea80cee9ca9": "2026-12-04"
  },
  "queue": [
-  {
-   "at": "2026-12-04T14:00:00+05:00",
-   "src": "rizqimuz/10655",
-   "fp": "bc68ec4cedabbc7c71ed1ea80cee9ca9",
-   "html": "<b>❗️ Neymer kerak</b>\n\n— <b>Korxona</b>: Mountain Branding Agentligi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Ish grafigi</b>: 6/1, 09:00–18:00. Manzil: Piramit Tower\n— <b>Oylik maosh</b>: 5 200 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Yigitlar uchun. Kamida 3 yil brend nomi yaratish, copywriting va marketing tajribasi.Kamida 3 yil brend nomi yaratish, copywriting va marketing tajribasi. Kreativ fikrlash va ijodiy g‘oyalarni tez shakllantirish qobiliyati.Domen va raqamli bozor (ijtimoiy tarmoqlar) bilan ishlash ko‘nikmasi. Taqdimot tayyorlash va o‘z g‘oyasini asoslab bera olish qobiliyati.Mijoz fikrlarini qabul qilish va konstruktiv tarzda yangi variantlar yaratish qobiliyati. Branding jarayonini tushunishi\n\n<b>🔻</b> <b>Takliflar</b>:\n— Hi-tech va shinam ofis. Karyeraviy o‘sish. Kreativ muhit va pozitiv jamoa. Chet el safari bonuslari. Tushlik kompaniya hisobidan.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Neymer kerak",
-   "salary": "5 200 000 dan yuqori (fiks + KPI)"
-  },
   {
    "at": "2026-12-04T16:30:00+05:00",
    "src": "kasbim_uz/11196",
@@ -96,7 +89,7 @@
   }
  ],
  "queue_date": "2026-12-04",
- "last_sent": "2026-12-04T12:23:44.591397+05:00",
+ "last_sent": "2026-12-04T12:24:32.448710+05:00",
  "history": [
   {
    "at": "2026-11-20T07:32:28.730521+05:00",
@@ -573,6 +566,13 @@
    "src": "kasbim_uz/11198",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-04T12:24:32.448710+05:00",
+   "title": "Neymer kerak",
+   "src": "rizqimuz/10655",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -595,7 +595,8 @@
   "3a8e8bf2afa6189f",
   "88122ff0dbee889f",
   "560615f7c9df3a93",
-  "85794abe08dd0a7a"
+  "85794abe08dd0a7a",
+  "bc68ec4cedabbc7c"
  ],
  "rebuild_done": "1796268435452",
  "next_queue": [],
