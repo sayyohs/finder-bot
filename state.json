@@ -66,17 +66,10 @@
   "264d5e754607664670440b57ca6703f4": "2026-12-03",
   "ecf827be75eff0bac947c855d0beb711": "2026-12-03",
   "33b5f47c051688e32885556275fce691": "2026-12-03",
-  "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04"
+  "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04",
+  "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04"
  },
  "queue": [
-  {
-   "at": "2026-12-04T11:30:00+05:00",
-   "src": "kasbim_uz/11198",
-   "fp": "85794abe08dd0a7afecb6bec73d86ebb",
-   "html": "<b>❗️ Оператор УФ-принтера / Дизайнер kerak</b>\n\n— <b>Korxona</b>: Picado\n— <b>Manzil</b>: Ташкент, Янгихаётский р-н, Дарё буйи 4\n— <b>Ish grafigi</b>: 9:00 - 18:00, 6/1\n— <b>Oylik maosh</b>: 6 000 000 dan yuqori\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Оператор УФ-принтера / Дизайнер kerak",
-   "salary": "6 000 000 dan yuqori"
-  },
   {
    "at": "2026-12-04T14:00:00+05:00",
    "src": "rizqimuz/10655",
@@ -103,7 +96,7 @@
   }
  ],
  "queue_date": "2026-12-04",
- "last_sent": "2026-12-04T10:15:15.217371+05:00",
+ "last_sent": "2026-12-04T12:23:44.591397+05:00",
  "history": [
   {
    "at": "2026-11-20T07:32:28.730521+05:00",
@@ -573,6 +566,13 @@
    "src": "rizqimuz/10652",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-04T12:23:44.591397+05:00",
+   "title": "Оператор УФ-принтера / Дизайнер kerak",
+   "src": "kasbim_uz/11198",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -594,7 +594,8 @@
   "0cd05c8b986c83fa",
   "3a8e8bf2afa6189f",
   "88122ff0dbee889f",
-  "560615f7c9df3a93"
+  "560615f7c9df3a93",
+  "85794abe08dd0a7a"
  ],
  "rebuild_done": "1796268435452",
  "next_queue": [],
