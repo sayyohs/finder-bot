@@ -64,17 +64,10 @@
   "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04",
   "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04",
   "54e2007e2774f01d0a6d5987c9689b79": "2026-12-05",
-  "0b94401390f05ca49e67222dc000fd17": "2026-12-05"
+  "0b94401390f05ca49e67222dc000fd17": "2026-12-05",
+  "3afee4b964895f0098f3af9c5da17c85": "2026-12-05"
  },
  "queue": [
-  {
-   "at": "2026-12-05T14:00:00+05:00",
-   "src": "rizqimuz/10664",
-   "fp": "3afee4b964895f0098f3af9c5da17c85",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Ko‘z Nuri oftalmologiya klinikasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 10 000 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: +998932316999\n— <b>Telegram</b>: @marketolist\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "10 000 000 dan yuqori (fiks + KPI)"
-  },
   {
    "at": "2026-12-05T16:30:00+05:00",
    "src": "click_jobs/1844",
@@ -93,7 +86,7 @@
   }
  ],
  "queue_date": "2026-12-05",
- "last_sent": "2026-12-05T12:51:04.525739+05:00",
+ "last_sent": "2026-12-05T14:40:15.755465+05:00",
  "history": [
   {
    "at": "2026-11-21T09:13:10.408097+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-05T12:51:04.525739+05:00",
    "title": "SMM menejeri kerak",
    "src": "rizqimuz/10662",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-05T14:40:15.755465+05:00",
+   "title": "SMM menejer kerak",
+   "src": "rizqimuz/10664",
    "status": "sent",
    "kind": "auto"
   }
