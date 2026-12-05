@@ -65,17 +65,10 @@
   "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04",
   "54e2007e2774f01d0a6d5987c9689b79": "2026-12-05",
   "0b94401390f05ca49e67222dc000fd17": "2026-12-05",
-  "3afee4b964895f0098f3af9c5da17c85": "2026-12-05"
+  "3afee4b964895f0098f3af9c5da17c85": "2026-12-05",
+  "831e5d5ec94262b68b2ff6e97cd50181": "2026-12-05"
  },
  "queue": [
-  {
-   "at": "2026-12-05T16:30:00+05:00",
-   "src": "click_jobs/1844",
-   "fp": "831e5d5ec94262b68b2ff6e97cd50181",
-   "html": "<b>❗️ Kiberxavfsizlik Mentor va yordamchi ustoz kerak</b>\n\n— <b>Korxona</b>: Master IT\n— <b>Manzil</b>: Farg&#x27;ona, Qo&#x27;qon shahar\n— <b>Oylik maosh</b>: 5 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @master_it_admin\n\n<b>🔻</b> <b>Talablar</b>:\n— Kiberxafsizlik yo&#x27;nalishida nazariy va amaliy bilimlar (kamida 1 yillik ish tajribasi);\n— Kompyuter tarmoqlari (networking) bo&#x27;yicha bilimga ega bo&#x27;lish;\n— Bilimni sodda va tushunarli yetkaza olish;\n— O&#x27;quvchilarni yaxshi natijalarga olib chiqishga yordam berish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Kiberxavfsizlik Mentor va yordamchi ustoz kerak",
-   "salary": "5 000 000 dan 15 000 000 gacha"
-  },
   {
    "at": "2026-12-05T19:00:00+05:00",
    "src": "kasbim_uz/11201",
@@ -86,7 +79,7 @@
   }
  ],
  "queue_date": "2026-12-05",
- "last_sent": "2026-12-05T14:40:15.755465+05:00",
+ "last_sent": "2026-12-05T16:40:31.360024+05:00",
  "history": [
   {
    "at": "2026-11-21T09:13:10.408097+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-05T14:40:15.755465+05:00",
    "title": "SMM menejer kerak",
    "src": "rizqimuz/10664",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-05T16:40:31.360024+05:00",
+   "title": "Kiberxavfsizlik Mentor va yordamchi ustoz kerak",
+   "src": "click_jobs/1844",
    "status": "sent",
    "kind": "auto"
   }
