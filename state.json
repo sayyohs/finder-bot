@@ -64,8 +64,49 @@
   "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04",
   "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04"
  },
- "queue": [],
- "queue_date": "2026-12-04",
+ "queue": [
+  {
+   "at": "2026-12-05T09:00:00+05:00",
+   "src": "kasbim_uz/11203",
+   "fp": "54e2007e2774f01d0a6d5987c9689b79",
+   "html": "<b>❗️ Kontent meyker kerak</b>\n\n— <b>Korxona</b>: Oscar\n— <b>Manzil</b>: Toshkent viloyati Shifobaxsh suvlar 17\n— <b>Ish grafigi</b>: 09:00 - 18:00  ,   6/1\n— <b>Oylik maosh</b>: 800–1 100 $\n— <b>Telefon</b>: +998981880885\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Kontent meyker kerak",
+   "salary": "800–1 100 $"
+  },
+  {
+   "at": "2026-12-05T11:30:00+05:00",
+   "src": "rizqimuz/10662",
+   "fp": "0b94401390f05ca49e67222dc000fd17",
+   "html": "<b>❗️ SMM menejeri kerak</b>\n\n— <b>Korxona</b>: Aros\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: 507597770\n— <b>Telegram</b>: @HR_AROS\n\n<b>🔻</b> <b>Talablar</b>:\n— O’g’il bola. Bizga har bir vazifani aytib turishimizni kutadigan emas, o‘zi fikrlaydigan, tashabbus ko‘rsatadigan va brend rivoji uchun mas’uliyatni o‘z zimmasiga oladigan mutaxassis kerak. 20 yoshdan 30 yoshgacha yigitlar, SMM yo‘nalishida kamida 2 yillik tajriba.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM menejeri kerak",
+   "salary": "7 000 000 dan 15 000 000 gacha"
+  },
+  {
+   "at": "2026-12-05T14:00:00+05:00",
+   "src": "rizqimuz/10664",
+   "fp": "3afee4b964895f0098f3af9c5da17c85",
+   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Ko‘z Nuri oftalmologiya klinikasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 10 000 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: +998932316999\n— <b>Telegram</b>: @marketolist\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM menejer kerak",
+   "salary": "10 000 000 dan yuqori (fiks + KPI)"
+  },
+  {
+   "at": "2026-12-05T16:30:00+05:00",
+   "src": "click_jobs/1844",
+   "fp": "831e5d5ec94262b68b2ff6e97cd50181",
+   "html": "<b>❗️ Kiberxavfsizlik Mentor va yordamchi ustoz kerak</b>\n\n— <b>Korxona</b>: Master IT\n— <b>Manzil</b>: Farg&#x27;ona, Qo&#x27;qon shahar\n— <b>Oylik maosh</b>: 5 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @master_it_admin\n\n<b>🔻</b> <b>Talablar</b>:\n— Kiberxafsizlik yo&#x27;nalishida nazariy va amaliy bilimlar (kamida 1 yillik ish tajribasi);\n— Kompyuter tarmoqlari (networking) bo&#x27;yicha bilimga ega bo&#x27;lish;\n— Bilimni sodda va tushunarli yetkaza olish;\n— O&#x27;quvchilarni yaxshi natijalarga olib chiqishga yordam berish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Kiberxavfsizlik Mentor va yordamchi ustoz kerak",
+   "salary": "5 000 000 dan 15 000 000 gacha"
+  },
+  {
+   "at": "2026-12-05T19:00:00+05:00",
+   "src": "kasbim_uz/11201",
+   "fp": "366c39b775f2e3c37e1681332df6a5e6",
+   "html": "<b>❗️ Contentmaker+Brandface (o&#x27;g&#x27;il bola) kerak</b>\n\n— <b>Korxona</b>: Kuloloptom .uz (instagram)\n— <b>Manzil</b>: Toshkent shahri, Yunusobod tumani\n— <b>Ish grafigi</b>: 6/1 (Kuniga 2 marta ssenariy+videoga tushib berib ketasiz)\n— <b>Oylik maosh</b>: 600$\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @AbrorRustamovich\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Contentmaker+Brandface (o'g'il bola) kerak",
+   "salary": "600$"
+  }
+ ],
+ "queue_date": "2026-12-05",
  "last_sent": "2026-12-04T20:11:45.732212+05:00",
  "history": [
   {
