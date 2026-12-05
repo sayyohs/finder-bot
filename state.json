@@ -1,10 +1,5 @@
 {
  "posted": {
-  "1fe9fc4dad4f7274b298bfc187529f8c": "2026-11-21",
-  "4cbaff34afb6f81e5e9474fccf93ef9b": "2026-11-21",
-  "f2b0d49d9f59575dc37a437ea10a3612": "2026-11-21",
-  "a77b1c29d129a2145618c3c6f8af070b": "2026-11-21",
-  "1ed3ffa57b1a62c6b39c8797cb9d7453": "2026-11-21",
   "baf7a0456dc322ecd588ed94fd7be5c7": "2026-11-22",
   "b2d877484740eb97947b771db3cdc442": "2026-11-22",
   "d7b19fb0ff5e4f26ac89d7f1d5a71583": "2026-11-22",
@@ -73,41 +68,6 @@
  "queue_date": "2026-12-05",
  "last_sent": "2026-12-05T19:52:36.968148+05:00",
  "history": [
-  {
-   "at": "2026-11-21T09:13:10.408097+05:00",
-   "title": "Kontent maker kerak",
-   "src": "rizqimuz/10564",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-21T11:45:36.969040+05:00",
-   "title": "Targetolog kerak",
-   "src": "rizqimuz/10563",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-21T14:50:26.968134+05:00",
-   "title": "Marketolog kerak",
-   "src": "rizqimuz/10556",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-21T17:22:10.028855+05:00",
-   "title": "AI Montajor kerak",
-   "src": "rizqimuz/10560",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-21T19:35:38.641060+05:00",
-   "title": "Registrator kerak",
-   "src": "kasbim_uz/11138",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-11-22T09:17:49.528384+05:00",
    "title": "ROP kerak",
