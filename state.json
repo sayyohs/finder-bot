@@ -62,17 +62,10 @@
   "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04",
   "bc68ec4cedabbc7c71ed1ea80cee9ca9": "2026-12-04",
   "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04",
-  "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04"
+  "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04",
+  "54e2007e2774f01d0a6d5987c9689b79": "2026-12-05"
  },
  "queue": [
-  {
-   "at": "2026-12-05T09:00:00+05:00",
-   "src": "kasbim_uz/11203",
-   "fp": "54e2007e2774f01d0a6d5987c9689b79",
-   "html": "<b>❗️ Kontent meyker kerak</b>\n\n— <b>Korxona</b>: Oscar\n— <b>Manzil</b>: Toshkent viloyati Shifobaxsh suvlar 17\n— <b>Ish grafigi</b>: 09:00 - 18:00  ,   6/1\n— <b>Oylik maosh</b>: 800–1 100 $\n— <b>Telefon</b>: +998981880885\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Kontent meyker kerak",
-   "salary": "800–1 100 $"
-  },
   {
    "at": "2026-12-05T11:30:00+05:00",
    "src": "rizqimuz/10662",
@@ -107,7 +100,7 @@
   }
  ],
  "queue_date": "2026-12-05",
- "last_sent": "2026-12-04T20:11:45.732212+05:00",
+ "last_sent": "2026-12-05T09:08:29.657989+05:00",
  "history": [
   {
    "at": "2026-11-21T09:13:10.408097+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-04T20:11:45.732212+05:00",
    "title": "SMM mutaxassisi kerak",
    "src": "kasbim_uz/11197",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-05T09:08:29.657989+05:00",
+   "title": "Kontent meyker kerak",
+   "src": "kasbim_uz/11203",
    "status": "sent",
    "kind": "auto"
   }
