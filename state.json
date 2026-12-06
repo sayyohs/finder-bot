@@ -65,17 +65,10 @@
   "366c39b775f2e3c37e1681332df6a5e6": "2026-12-05",
   "9321079489c4fa1bad82c6c6c1bbe484": "2026-12-06",
   "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06",
-  "a2102d4610c02c5255a970ccedbde3cd": "2026-12-06"
+  "a2102d4610c02c5255a970ccedbde3cd": "2026-12-06",
+  "eade73e1b63ac57ade4750cc81a542b5": "2026-12-06"
  },
  "queue": [
-  {
-   "at": "2026-12-06T16:30:00+05:00",
-   "src": "kasbim_uz/11208",
-   "fp": "eade73e1b63ac57ade4750cc81a542b5",
-   "html": "<b>❗️ Call-operator kerak</b>\n\n— <b>Korxona</b>: USTOZ AKADEMIYASI o&#x27;quv markazi\n— <b>Manzil</b>: Toshkent shahri, Olmazor tumani, Tinchlik metroni yaqinida\n— <b>Ish grafigi</b>: To&#x27;liq stavka: 9:00-18:00, 6/1\n— <b>Oylik maosh</b>: 2 500 000 dan 7 000 000 gacha\n— <b>Telefon</b>: +998701107579\n— <b>Telegram</b>: @Ustozakademiyasi_rekruter\n\n<b>🔻</b> <b>Talablar</b>:\n— 18-25 yosh oralig&#x27;ida bo&#x27;lgan ayol-qizlarni ishga taklif qilamiz;  O‘zbek tilida ravon muloqot qila olishi kerak\n— Vazifalar:\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call-operator kerak",
-   "salary": "2 500 000 dan 7 000 000 gacha"
-  },
   {
    "at": "2026-12-06T19:00:00+05:00",
    "src": "kasbim_uz/11211",
@@ -86,7 +79,7 @@
   }
  ],
  "queue_date": "2026-12-06",
- "last_sent": "2026-12-06T14:56:16.525716+05:00",
+ "last_sent": "2026-12-06T16:51:25.136991+05:00",
  "history": [
   {
    "at": "2026-11-22T09:17:49.528384+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-06T14:56:16.525716+05:00",
    "title": "Texnik mutaxassis kerak",
    "src": "click_jobs/1845",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-06T16:51:25.136991+05:00",
+   "title": "Call-operator kerak",
+   "src": "kasbim_uz/11208",
    "status": "sent",
    "kind": "auto"
   }
