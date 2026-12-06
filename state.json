@@ -64,17 +64,10 @@
   "831e5d5ec94262b68b2ff6e97cd50181": "2026-12-05",
   "366c39b775f2e3c37e1681332df6a5e6": "2026-12-05",
   "9321079489c4fa1bad82c6c6c1bbe484": "2026-12-06",
-  "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06"
+  "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06",
+  "a2102d4610c02c5255a970ccedbde3cd": "2026-12-06"
  },
  "queue": [
-  {
-   "at": "2026-12-06T14:00:00+05:00",
-   "src": "click_jobs/1845",
-   "fp": "a2102d4610c02c5255a970ccedbde3cd",
-   "html": "<b>❗️ Texnik mutaxassis kerak</b>\n\n— <b>Korxona</b>: Hippo\n— <b>Manzil</b>: Toshkent shahri, Uchtepa tumani\n— <b>Oylik maosh</b>: 5 000 000 dan yuqori\n— <b>Telefon</b>: +998774049037\n— <b>Telegram</b>: @hippo_HR\n\n<b>🔻</b> <b>Talablar</b>:\n— Kompyuterni yaxshi tushunish;\n— Yangi dasturlarni tez o‘zlashtirish;\n— Jamoada ishlash ko‘nikmasiga ega bo‘lish;\n— Mijozlarning murojaatlarini qabul qilish;\n— Tizimdan foydalanish bo‘yicha tushuntirish berish;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Texnik mutaxassis kerak",
-   "salary": "5 000 000 dan yuqori"
-  },
   {
    "at": "2026-12-06T16:30:00+05:00",
    "src": "kasbim_uz/11208",
@@ -93,7 +86,7 @@
   }
  ],
  "queue_date": "2026-12-06",
- "last_sent": "2026-12-06T11:45:31.856341+05:00",
+ "last_sent": "2026-12-06T14:56:16.525716+05:00",
  "history": [
   {
    "at": "2026-11-22T09:17:49.528384+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-06T11:45:31.856341+05:00",
    "title": "SMM menejer kerak",
    "src": "rizqimuz/10672",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-06T14:56:16.525716+05:00",
+   "title": "Texnik mutaxassis kerak",
+   "src": "click_jobs/1845",
    "status": "sent",
    "kind": "auto"
   }
