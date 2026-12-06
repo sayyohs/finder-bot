@@ -63,17 +63,10 @@
   "3afee4b964895f0098f3af9c5da17c85": "2026-12-05",
   "831e5d5ec94262b68b2ff6e97cd50181": "2026-12-05",
   "366c39b775f2e3c37e1681332df6a5e6": "2026-12-05",
-  "9321079489c4fa1bad82c6c6c1bbe484": "2026-12-06"
+  "9321079489c4fa1bad82c6c6c1bbe484": "2026-12-06",
+  "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06"
  },
  "queue": [
-  {
-   "at": "2026-12-06T11:30:00+05:00",
-   "src": "rizqimuz/10672",
-   "fp": "5e46f17362d0e85b905ca2ef832f5434",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Marketing Agency\n— <b>Manzil</b>: Oybek metro\n— <b>Oylik maosh</b>: 8 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— 19 yoshdan katta bo‘lishi va 1 yildan ortiq real ish tajribasi  bo’lishi shart! Kreativ fikrlaydigan va masulyatli bo’lishi shart\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "8 000 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-06T14:00:00+05:00",
    "src": "click_jobs/1845",
@@ -100,7 +93,7 @@
   }
  ],
  "queue_date": "2026-12-06",
- "last_sent": "2026-12-06T09:39:42.431292+05:00",
+ "last_sent": "2026-12-06T11:45:31.856341+05:00",
  "history": [
   {
    "at": "2026-11-22T09:17:49.528384+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-06T09:39:42.431292+05:00",
    "title": "Call Operator kerak",
    "src": "rizqimuz/10670",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-06T11:45:31.856341+05:00",
+   "title": "SMM menejer kerak",
+   "src": "rizqimuz/10672",
    "status": "sent",
    "kind": "auto"
   }
