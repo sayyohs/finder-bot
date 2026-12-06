@@ -66,20 +66,12 @@
   "9321079489c4fa1bad82c6c6c1bbe484": "2026-12-06",
   "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06",
   "a2102d4610c02c5255a970ccedbde3cd": "2026-12-06",
-  "eade73e1b63ac57ade4750cc81a542b5": "2026-12-06"
+  "eade73e1b63ac57ade4750cc81a542b5": "2026-12-06",
+  "f32dcaeee112ff81641f1f4f34a558ff": "2026-12-06"
  },
- "queue": [
-  {
-   "at": "2026-12-06T19:00:00+05:00",
-   "src": "kasbim_uz/11211",
-   "fp": "f32dcaeee112ff81641f1f4f34a558ff",
-   "html": "<b>❗️ Administrator (Qizlar) kerak</b>\n\n— <b>Korxona</b>: Mudarris Akademiyasi\n— <b>Manzil</b>: Toshkent shahri, Olmazor tumani, Beruniy metro bekati yaqinida va Sergili\n— <b>Ish grafigi</b>: 6/1, 09:00 18:00\n— <b>Oylik maosh</b>: 3 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @MudarrisHR_bot\n\n<b>🔻</b> <b>Talablar</b>:\n— Yosh 20-25\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Administrator (Qizlar) kerak",
-   "salary": "3 000 000 dan 6 000 000 gacha"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-06",
- "last_sent": "2026-12-06T16:51:25.136991+05:00",
+ "last_sent": "2026-12-06T19:37:21.045448+05:00",
  "history": [
   {
    "at": "2026-11-22T09:17:49.528384+05:00",
@@ -547,6 +539,13 @@
    "at": "2026-12-06T16:51:25.136991+05:00",
    "title": "Call-operator kerak",
    "src": "kasbim_uz/11208",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-06T19:37:21.045448+05:00",
+   "title": "Administrator (Qizlar) kerak",
+   "src": "kasbim_uz/11211",
    "status": "sent",
    "kind": "auto"
   }
