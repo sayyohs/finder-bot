@@ -63,17 +63,10 @@
   "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06",
   "a2102d4610c02c5255a970ccedbde3cd": "2026-12-06",
   "eade73e1b63ac57ade4750cc81a542b5": "2026-12-06",
-  "f32dcaeee112ff81641f1f4f34a558ff": "2026-12-06"
+  "f32dcaeee112ff81641f1f4f34a558ff": "2026-12-06",
+  "a1de1988e8c82cafbd848ffa12a740ff": "2026-12-07"
  },
  "queue": [
-  {
-   "at": "2026-12-07T09:00:00+05:00",
-   "src": "kasbim_uz/11215",
-   "fp": "a1de1988e8c82cafbd848ffa12a740ff",
-   "html": "<b>❗️ Mobilograf(o&#x27;g&#x27;il bola) kerak</b>\n\n— <b>Korxona</b>: Isab Security\n— <b>Manzil</b>: Toşkent shahri, Çilonzor tumani.\n— <b>Ish grafigi</b>: 9:00-18:00, 6/1\n— <b>Oylik maosh</b>: $500-$1000 (tajribaga qarab ❗️1-oyning özidan)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @arr_hr\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Mobilograf(o'g'il bola) kerak",
-   "salary": "$500-$1000 (tajribaga qarab ❗️1-oyning özidan)"
-  },
   {
    "at": "2026-12-07T14:00:00+05:00",
    "src": "rizqimuz/10675",
@@ -92,7 +85,7 @@
   }
  ],
  "queue_date": "2026-12-07",
- "last_sent": "2026-12-06T19:37:21.045448+05:00",
+ "last_sent": "2026-12-07T09:59:11.663189+05:00",
  "history": [
   {
    "at": "2026-11-23T09:06:53.706076+05:00",
@@ -539,6 +532,13 @@
    "at": "2026-12-06T19:37:21.045448+05:00",
    "title": "Administrator (Qizlar) kerak",
    "src": "kasbim_uz/11211",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-07T09:59:11.663189+05:00",
+   "title": "Mobilograf(o'g'il bola) kerak",
+   "src": "kasbim_uz/11215",
    "status": "sent",
    "kind": "auto"
   }
