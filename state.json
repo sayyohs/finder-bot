@@ -1,6 +1,5 @@
 {
  "posted": {
-  "9a56e86c42ac9c750bc14a9a368ea8cc": "2026-11-23",
   "e9341d96cae9197ed8ecb4f3dba96c07": "2026-11-24",
   "9169f145a65df86e67d29d81de41d8f4": "2026-11-24",
   "f6fa2fed2760eb2eb32c06afb19611bb": "2026-11-24",
@@ -72,13 +71,6 @@
  "queue_date": "2026-12-07",
  "last_sent": "2026-12-07T19:12:56.198652+05:00",
  "history": [
-  {
-   "at": "2026-11-23T09:06:53.706076+05:00",
-   "title": "Call operator kerak",
-   "src": "rizqimuz/10574",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-11-24T09:28:40.998688+05:00",
    "title": "Administrator kerak",
