@@ -65,8 +65,33 @@
   "eade73e1b63ac57ade4750cc81a542b5": "2026-12-06",
   "f32dcaeee112ff81641f1f4f34a558ff": "2026-12-06"
  },
- "queue": [],
- "queue_date": "2026-12-06",
+ "queue": [
+  {
+   "at": "2026-12-07T09:00:00+05:00",
+   "src": "kasbim_uz/11215",
+   "fp": "a1de1988e8c82cafbd848ffa12a740ff",
+   "html": "<b>❗️ Mobilograf(o&#x27;g&#x27;il bola) kerak</b>\n\n— <b>Korxona</b>: Isab Security\n— <b>Manzil</b>: Toşkent shahri, Çilonzor tumani.\n— <b>Ish grafigi</b>: 9:00-18:00, 6/1\n— <b>Oylik maosh</b>: $500-$1000 (tajribaga qarab ❗️1-oyning özidan)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @arr_hr\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Mobilograf(o'g'il bola) kerak",
+   "salary": "$500-$1000 (tajribaga qarab ❗️1-oyning özidan)"
+  },
+  {
+   "at": "2026-12-07T14:00:00+05:00",
+   "src": "rizqimuz/10675",
+   "fp": "3f3b9c54ca91375e3e87da291f5c9e96",
+   "html": "<b>❗️ Mobilograf kerak</b>\n\n— <b>Korxona</b>: Restoran\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 9 000 000 gacha\n— <b>Telefon</b>: +998999292299\n— <b>Telegram</b>: @mrkarimov078\n\n<b>🔻</b> <b>Talablar</b>:\n— Mas’uliyatli bo‘lishi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Mobilograf kerak",
+   "salary": "4 000 000 dan 9 000 000 gacha"
+  },
+  {
+   "at": "2026-12-07T19:00:00+05:00",
+   "src": "rizqimuz/10674",
+   "fp": "f5e05442120c5d608a400ae977ee3afc",
+   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: PIKNIC_UZ\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 3 500 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: +998911340134\n— <b>Telegram</b>: @ShakhzodaShavkatovna\n\n<b>🔻</b> <b>Talablar</b>:\n— O‘zbek va rus tillarida erkin muloqot\n— sotuvda tajriba\n— amoCRM dasturini bilish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Call operator kerak",
+   "salary": "3 500 000 dan yuqori (fiks + KPI)"
+  }
+ ],
+ "queue_date": "2026-12-07",
  "last_sent": "2026-12-06T19:37:21.045448+05:00",
  "history": [
   {
