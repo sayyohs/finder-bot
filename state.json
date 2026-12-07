@@ -65,20 +65,12 @@
   "eade73e1b63ac57ade4750cc81a542b5": "2026-12-06",
   "f32dcaeee112ff81641f1f4f34a558ff": "2026-12-06",
   "a1de1988e8c82cafbd848ffa12a740ff": "2026-12-07",
-  "3f3b9c54ca91375e3e87da291f5c9e96": "2026-12-07"
+  "3f3b9c54ca91375e3e87da291f5c9e96": "2026-12-07",
+  "f5e05442120c5d608a400ae977ee3afc": "2026-12-07"
  },
- "queue": [
-  {
-   "at": "2026-12-07T19:00:00+05:00",
-   "src": "rizqimuz/10674",
-   "fp": "f5e05442120c5d608a400ae977ee3afc",
-   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: PIKNIC_UZ\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 3 500 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: +998911340134\n— <b>Telegram</b>: @ShakhzodaShavkatovna\n\n<b>🔻</b> <b>Talablar</b>:\n— O‘zbek va rus tillarida erkin muloqot\n— sotuvda tajriba\n— amoCRM dasturini bilish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator kerak",
-   "salary": "3 500 000 dan yuqori (fiks + KPI)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-07",
- "last_sent": "2026-12-07T14:35:05.492288+05:00",
+ "last_sent": "2026-12-07T19:12:56.198652+05:00",
  "history": [
   {
    "at": "2026-11-23T09:06:53.706076+05:00",
@@ -539,6 +531,13 @@
    "at": "2026-12-07T14:35:05.492288+05:00",
    "title": "Mobilograf kerak",
    "src": "rizqimuz/10675",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-07T19:12:56.198652+05:00",
+   "title": "Call operator kerak",
+   "src": "rizqimuz/10674",
    "status": "sent",
    "kind": "auto"
   }
