@@ -69,20 +69,12 @@
   "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08",
   "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08",
   "e9ace87029188b265c6d5382c3a4368f": "2026-12-08",
-  "2fa76b370224fbb229577201088dbfa8": "2026-12-08"
+  "2fa76b370224fbb229577201088dbfa8": "2026-12-08",
+  "d7866eced45e9751fae1666792a71e19": "2026-12-08"
  },
- "queue": [
-  {
-   "at": "2026-12-08T19:00:00+05:00",
-   "src": "marketingdaishla/2119",
-   "fp": "d7866eced45e9751fae1666792a71e19",
-   "html": "<b>❗️ Prodyuser assistenti (loyihalar koordinatori) kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Yunusobod tumani, 18-kvartal\n— <b>Oylik maosh</b>: 5 000 000 dan 8 000 000 gacha (fiks + KPI bonus)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mirjaxonmjrzayev\n\n<b>🔻</b> <b>Talablar</b>:\n— koordinator/assistent/loyiha menejeri sifatida 1 yil+ tajriba\n— bir vaqtda 3+ loyihani kuzatgan bo&#x27;lish\n— Google Sheets, qisqa va aniq yozish\n— ishni oxirigacha yetkazish\n— AI (ChatGPT/Claude) tajribasi — afzallik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Prodyuser assistenti (loyihalar koordinatori) kerak",
-   "salary": "5 000 000 dan 8 000 000 gacha (fiks + KPI bonus)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-08",
- "last_sent": "2026-12-08T16:45:28.538177+05:00",
+ "last_sent": "2026-12-08T19:22:55.307231+05:00",
  "history": [
   {
    "at": "2026-11-24T09:28:40.998688+05:00",
@@ -571,6 +563,13 @@
    "at": "2026-12-08T16:45:28.538177+05:00",
    "title": "Video Montajyor kerak",
    "src": "kasbim_uz/11216",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-08T19:22:55.307231+05:00",
+   "title": "Prodyuser assistenti (loyihalar koordinatori) kerak",
+   "src": "marketingdaishla/2119",
    "status": "sent",
    "kind": "auto"
   }
