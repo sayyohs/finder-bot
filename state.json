@@ -65,17 +65,10 @@
   "f32dcaeee112ff81641f1f4f34a558ff": "2026-12-06",
   "a1de1988e8c82cafbd848ffa12a740ff": "2026-12-07",
   "3f3b9c54ca91375e3e87da291f5c9e96": "2026-12-07",
-  "f5e05442120c5d608a400ae977ee3afc": "2026-12-07"
+  "f5e05442120c5d608a400ae977ee3afc": "2026-12-07",
+  "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08"
  },
  "queue": [
-  {
-   "at": "2026-12-08T09:00:00+05:00",
-   "src": "marketingdaishla/2118",
-   "fp": "1c17a5ba55c1f1a13ee0e4bc12980786",
-   "html": "<b>❗️ Neymer (biznes va mahsulotlar uchun nom yaratuvchi) kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Piramit tower, 15-qavat\n— <b>Oylik maosh</b>: 20 000 000 dan yuqori (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @TB_recruiting\n\n<b>🔻</b> <b>Talablar</b>:\n— Neyming, kopirayting yoki marketingda kamida 3 yil tajriba\n— O&#x27;zbek, rus va ingliz tillarini yaxshi bilish\n— Kreativ fikrlash va g&#x27;oyani asoslab bera olish\n— IMA va WIPO bazalari bilan ishlay olish afzallik\n— *Tilshunos yoki kopirayterlar ham ko&#x27;rib chiqiladi, o&#x27;qitamiz\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Neymer (biznes va mahsulotlar uchun nom yaratuvchi) kerak",
-   "salary": "20 000 000 dan yuqori (fiks + KPI)"
-  },
   {
    "at": "2026-12-08T11:30:00+05:00",
    "src": "marketingdaishla/2115",
@@ -110,7 +103,7 @@
   }
  ],
  "queue_date": "2026-12-08",
- "last_sent": "2026-12-07T19:12:56.198652+05:00",
+ "last_sent": "2026-12-08T09:39:30.069738+05:00",
  "history": [
   {
    "at": "2026-11-24T09:28:40.998688+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-07T19:12:56.198652+05:00",
    "title": "Call operator kerak",
    "src": "rizqimuz/10674",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-08T09:39:30.069738+05:00",
+   "title": "Neymer (biznes va mahsulotlar uchun nom yaratuvchi) kerak",
+   "src": "marketingdaishla/2118",
    "status": "sent",
    "kind": "auto"
   }
