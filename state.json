@@ -66,17 +66,10 @@
   "a1de1988e8c82cafbd848ffa12a740ff": "2026-12-07",
   "3f3b9c54ca91375e3e87da291f5c9e96": "2026-12-07",
   "f5e05442120c5d608a400ae977ee3afc": "2026-12-07",
-  "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08"
+  "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08",
+  "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08"
  },
  "queue": [
-  {
-   "at": "2026-12-08T11:30:00+05:00",
-   "src": "marketingdaishla/2115",
-   "fp": "0c4d177cc3300aa2fc1dacd90d8ac507",
-   "html": "<b>❗️ Marketolog kerak</b>\n\n— <b>Manzil</b>: Toshkent shahar\n— <b>Oylik maosh</b>: 12 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing bo‘yicha amaliy tajriba va misol qilib ko‘rsata oladigan loyihalar.\n— Lead narxi, konversiya va sotuv ko‘rsatkichlarini tahlil qila olish.\n— Bir nechta loyihani parallel yuritish, ustuvor vazifalarni belgilash va muddatlarga rioya qilish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Marketolog kerak",
-   "salary": "12 000 000"
-  },
   {
    "at": "2026-12-08T14:00:00+05:00",
    "src": "marketingdaishla/2120",
@@ -103,7 +96,7 @@
   }
  ],
  "queue_date": "2026-12-08",
- "last_sent": "2026-12-08T09:39:30.069738+05:00",
+ "last_sent": "2026-12-08T11:49:56.741156+05:00",
  "history": [
   {
    "at": "2026-11-24T09:28:40.998688+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-08T09:39:30.069738+05:00",
    "title": "Neymer (biznes va mahsulotlar uchun nom yaratuvchi) kerak",
    "src": "marketingdaishla/2118",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-08T11:49:56.741156+05:00",
+   "title": "Marketolog kerak",
+   "src": "marketingdaishla/2115",
    "status": "sent",
    "kind": "auto"
   }
