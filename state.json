@@ -1,10 +1,5 @@
 {
  "posted": {
-  "e9341d96cae9197ed8ecb4f3dba96c07": "2026-11-24",
-  "9169f145a65df86e67d29d81de41d8f4": "2026-11-24",
-  "f6fa2fed2760eb2eb32c06afb19611bb": "2026-11-24",
-  "9a8ae9e53dc0400b3d11aeee14e4bc36": "2026-11-24",
-  "42e8a5a82c3265172f037f0dfbc1865b": "2026-11-24",
   "199fdc7dbb364c63a1a388eea04c779b": "2026-11-25",
   "0cd05c8b986c83faa65af6cfb138ae46": "2026-11-25",
   "f16a6de568cf2ade9c7b4987be2d17c2": "2026-11-25",
@@ -76,41 +71,6 @@
  "queue_date": "2026-12-08",
  "last_sent": "2026-12-08T19:22:55.307231+05:00",
  "history": [
-  {
-   "at": "2026-11-24T09:28:40.998688+05:00",
-   "title": "Administrator kerak",
-   "src": "rizqimuz/10579",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-24T12:40:25.090410+05:00",
-   "title": "Video montajyor kerak",
-   "src": "rizqimuz/10583",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-24T14:53:26.285060+05:00",
-   "title": "🎥 VIDEOGRAF KERAK",
-   "src": "marketing_vakansiya/643",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-24T16:59:40.160797+05:00",
-   "title": "Call operator kerak",
-   "src": "rizqimuz/10577",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-11-24T19:32:33.922810+05:00",
-   "title": "Mobilograf kerak",
-   "src": "rizqimuz/10582",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-11-25T09:05:50.121807+05:00",
    "title": "PM SMM Menejer kerak",
