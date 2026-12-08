@@ -68,17 +68,10 @@
   "f5e05442120c5d608a400ae977ee3afc": "2026-12-07",
   "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08",
   "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08",
-  "e9ace87029188b265c6d5382c3a4368f": "2026-12-08"
+  "e9ace87029188b265c6d5382c3a4368f": "2026-12-08",
+  "2fa76b370224fbb229577201088dbfa8": "2026-12-08"
  },
  "queue": [
-  {
-   "at": "2026-12-08T16:30:00+05:00",
-   "src": "kasbim_uz/11216",
-   "fp": "2fa76b370224fbb229577201088dbfa8",
-   "html": "<b>❗️ Video Montajyor kerak</b>\n\n— <b>Korxona</b>: Chindan group\n— <b>Manzil</b>: Toshkent , Sergili\n— <b>Ish grafigi</b>: 9:00 - 18:00, 6/1\n— <b>Oylik maosh</b>: 400$-700$\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @ozodbekzaripov\n\n<b>🔻</b> <b>Talablar</b>:\n— Adobe Premiere Pro , After Effects\n— Vazifalar: Tayyor materiallarni montaj qilish\n— Taklif: Tushlik, Bonuslar\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Video Montajyor kerak",
-   "salary": "400$-700$"
-  },
   {
    "at": "2026-12-08T19:00:00+05:00",
    "src": "marketingdaishla/2119",
@@ -89,7 +82,7 @@
   }
  ],
  "queue_date": "2026-12-08",
- "last_sent": "2026-12-08T14:37:18.946091+05:00",
+ "last_sent": "2026-12-08T16:45:28.538177+05:00",
  "history": [
   {
    "at": "2026-11-24T09:28:40.998688+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-08T14:37:18.946091+05:00",
    "title": "Telegram kontent-menejeri kerak",
    "src": "marketingdaishla/2120",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-08T16:45:28.538177+05:00",
+   "title": "Video Montajyor kerak",
+   "src": "kasbim_uz/11216",
    "status": "sent",
    "kind": "auto"
   }
