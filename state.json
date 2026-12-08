@@ -67,17 +67,10 @@
   "3f3b9c54ca91375e3e87da291f5c9e96": "2026-12-07",
   "f5e05442120c5d608a400ae977ee3afc": "2026-12-07",
   "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08",
-  "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08"
+  "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08",
+  "e9ace87029188b265c6d5382c3a4368f": "2026-12-08"
  },
  "queue": [
-  {
-   "at": "2026-12-08T14:00:00+05:00",
-   "src": "marketingdaishla/2120",
-   "fp": "e9ace87029188b265c6d5382c3a4368f",
-   "html": "<b>❗️ Telegram kontent-menejeri kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Cho‘ponota ko‘chasi, 18/19\n— <b>Ish grafigi</b>: 9:00- 18:00\n— <b>Oylik maosh</b>: 7 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @DarmonServis_HR\n\n<b>🔻</b> <b>Talablar</b>:\n— Sohada kamida 3 yillik tajriba\n— Ijodkorlik, faollik va tashabbuskorlik.\n— Video olish va montaj qilishga qiziqish.\n— Jamoada ishlash va yangi g‘oyalar taklif qilish.\n— Mas’uliyatlilik va o‘rganishga intilish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Telegram kontent-menejeri kerak",
-   "salary": "7 000 000 dan 8 000 000 gacha"
-  },
   {
    "at": "2026-12-08T16:30:00+05:00",
    "src": "kasbim_uz/11216",
@@ -96,7 +89,7 @@
   }
  ],
  "queue_date": "2026-12-08",
- "last_sent": "2026-12-08T11:49:56.741156+05:00",
+ "last_sent": "2026-12-08T14:37:18.946091+05:00",
  "history": [
   {
    "at": "2026-11-24T09:28:40.998688+05:00",
@@ -571,6 +564,13 @@
    "at": "2026-12-08T11:49:56.741156+05:00",
    "title": "Marketolog kerak",
    "src": "marketingdaishla/2115",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-08T14:37:18.946091+05:00",
+   "title": "Telegram kontent-menejeri kerak",
+   "src": "marketingdaishla/2120",
    "status": "sent",
    "kind": "auto"
   }
