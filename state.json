@@ -65,17 +65,10 @@
   "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08",
   "e9ace87029188b265c6d5382c3a4368f": "2026-12-08",
   "2fa76b370224fbb229577201088dbfa8": "2026-12-08",
-  "d7866eced45e9751fae1666792a71e19": "2026-12-08"
+  "d7866eced45e9751fae1666792a71e19": "2026-12-08",
+  "56bfd7ba5aec260cd8f50d0dccefff19": "2026-12-09"
  },
  "queue": [
-  {
-   "at": "2026-12-09T09:00:00+05:00",
-   "src": "kasbim_uz/11220",
-   "fp": "56bfd7ba5aec260cd8f50d0dccefff19",
-   "html": "<b>❗️ Call markaz operatori kerak</b>\n\n— <b>Korxona</b>: Sababchi sales\n— <b>Manzil</b>: Toshkent shahri\n— <b>Ish grafigi</b>: 08:00-17:00, 6/1\n— <b>Oylik maosh</b>: 3 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— 1. Kompyuterni yaxshi bilish\n— 2. Excel va wordni qisman tushunish\n— Vazifalar: 1. Har kuni berilgan yangi lealar bilan gaplashish\n— 2. Klinika haqida ma&#x27;lumot so&#x27;rasa javob berish\n— 3. Bemorlarni doktorlar qabuliga yozish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call markaz operatori kerak",
-   "salary": "3 000 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-09T14:00:00+05:00",
    "src": "marketingdaishla/2121",
@@ -94,7 +87,7 @@
   }
  ],
  "queue_date": "2026-12-09",
- "last_sent": "2026-12-08T19:22:55.307231+05:00",
+ "last_sent": "2026-12-09T09:54:16.757153+05:00",
  "history": [
   {
    "at": "2026-11-25T09:05:50.121807+05:00",
@@ -557,6 +550,13 @@
    "src": "marketingdaishla/2119",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-09T09:54:16.757153+05:00",
+   "title": "Call markaz operatori kerak",
+   "src": "kasbim_uz/11220",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -580,7 +580,8 @@
   "88122ff0dbee889f",
   "560615f7c9df3a93",
   "85794abe08dd0a7a",
-  "bc68ec4cedabbc7c"
+  "bc68ec4cedabbc7c",
+  "56bfd7ba5aec260c"
  ],
  "rebuild_done": "1796268435452",
  "next_queue": [],
