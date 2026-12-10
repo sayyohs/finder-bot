@@ -64,11 +64,12 @@
   "56bfd7ba5aec260cd8f50d0dccefff19": "2026-12-09",
   "c6a44944e9e5f8918b983dd0eed10fa9": "2026-12-09",
   "a73a01872894ffb7c1203e2c0430c645": "2026-12-09",
-  "0988bb27582f45146897b67442dd9940": "2026-12-10"
+  "0988bb27582f45146897b67442dd9940": "2026-12-10",
+  "e526a171c2dc386691cf2d17b77cc1b3": "2026-12-10"
  },
  "queue": [],
  "queue_date": "2026-12-10",
- "last_sent": "2026-12-09T19:37:09.099792+05:00",
+ "last_sent": "2026-12-10T16:03:05.566812+05:00",
  "history": [
   {
    "at": "2026-11-26T09:02:13.078681+05:00",
@@ -524,6 +525,13 @@
    "src": "rizqimuz/10691",
    "status": "skipped",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-10T16:03:05.566812+05:00",
+   "title": "Registrator kerak",
+   "src": "kasbim_uz/11225",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -548,7 +556,8 @@
   "560615f7c9df3a93",
   "85794abe08dd0a7a",
   "bc68ec4cedabbc7c",
-  "56bfd7ba5aec260c"
+  "56bfd7ba5aec260c",
+  "e526a171c2dc3866"
  ],
  "rebuild_done": "1796874276474",
  "next_queue": [
@@ -559,14 +568,6 @@
    "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Balance Group | Marketing agentlik\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 8 000 000 dan yuqori\n— <b>Telefon</b>: 931738070\n— <b>Telegram</b>: @ThwAPz\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM bo’yicha kamida 2 yillik tajribaga ega bo’lishi shart,\n— Portfolio va rezyume bo’lishi,\n— 3-6 loyihani tizimli yuritish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
    "title": "SMM menejer kerak",
    "salary": "8 000 000 dan yuqori"
-  },
-  {
-   "at": "2026-12-11T14:00:00+05:00",
-   "src": "kasbim_uz/11225",
-   "fp": "e526a171c2dc386691cf2d17b77cc1b3",
-   "html": "<b>❗️ Registrator kerak</b>\n\n— <b>Korxona</b>: Darmon Servis\n— <b>Manzil</b>: Toshkent shahri, Chilonzor tumani, Cho&#x27;ponota ko&#x27;chasi, 18/19\n— <b>Ish grafigi</b>: 08:00–17:00   (6/1)\n— <b>Oylik maosh</b>: 6 000 000 dan 10 000 000 gacha\n— <b>Telefon</b>: +998951247402\n— <b>Telegram</b>: @DarmonServis_HR\n\n<b>🔻</b> <b>Talablar</b>:\n— 30–40 yoshdagi ayollar\n— Kompyuterda ishlay olish\n— Rus va o&#x27;zbek tillarida ravon gaplashish\n— Patsientlarga xushmuomila bo&#x27;lish ko&#x27;nikmasi\n— Vazifalar:\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Registrator kerak",
-   "salary": "6 000 000 dan 10 000 000 gacha"
   },
   {
    "at": "2026-12-11T19:00:00+05:00",
