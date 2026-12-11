@@ -61,17 +61,10 @@
   "a73a01872894ffb7c1203e2c0430c645": "2026-12-09",
   "0988bb27582f45146897b67442dd9940": "2026-12-10",
   "e526a171c2dc386691cf2d17b77cc1b3": "2026-12-10",
-  "cd111e5ac7d95e2c2277e008824f19fe": "2026-12-10"
+  "cd111e5ac7d95e2c2277e008824f19fe": "2026-12-10",
+  "9598392b61dabcdce4f89c70b263e094": "2026-12-11"
  },
  "queue": [
-  {
-   "at": "2026-12-11T09:00:00+05:00",
-   "src": "kasbim_uz/11230",
-   "fp": "9598392b61dabcdce4f89c70b263e094",
-   "html": "<b>❗️ Call operator (qiz bola) kerak</b>\n\n— <b>Korxona</b>: Klinika\n— <b>Manzil</b>: Toshkent shahri, Uchtepa 26 kv\n— <b>Ish grafigi</b>: 09:00-17:00\n— <b>Oylik maosh</b>: 8 000 000 dan 4 000 000 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mdilmuradovna\n\n<b>🔻</b> <b>Talablar</b>:\n— Yoshi 30 gacha boliwi kerak\n— Medik boliwi afzal\n— Rus tlini bliwi wart\n— Aynan call centrda tajriba boliwi wart\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator (qiz bola) kerak",
-   "salary": "8 000 000 dan 4 000 000 000 000 gacha (fiks + KPI)"
-  },
   {
    "at": "2026-12-11T10:40:00+05:00",
    "src": "rizqimuz/10692",
@@ -114,7 +107,7 @@
   }
  ],
  "queue_date": "2026-12-11",
- "last_sent": "2026-12-10T16:03:05.566812+05:00",
+ "last_sent": "2026-12-11T09:17:08.248261+05:00",
  "history": [
   {
    "at": "2026-11-27T09:39:41.852511+05:00",
@@ -548,6 +541,13 @@
    "title": "SMM menejer kerak",
    "src": "rizqimuz/10690",
    "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-11T09:17:08.248261+05:00",
+   "title": "Call operator (qiz bola) kerak",
+   "src": "kasbim_uz/11230",
+   "status": "sent",
    "kind": "auto"
   }
  ],
