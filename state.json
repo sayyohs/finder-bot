@@ -62,17 +62,10 @@
   "0988bb27582f45146897b67442dd9940": "2026-12-10",
   "e526a171c2dc386691cf2d17b77cc1b3": "2026-12-10",
   "cd111e5ac7d95e2c2277e008824f19fe": "2026-12-10",
-  "9598392b61dabcdce4f89c70b263e094": "2026-12-11"
+  "9598392b61dabcdce4f89c70b263e094": "2026-12-11",
+  "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11"
  },
  "queue": [
-  {
-   "at": "2026-12-11T10:40:00+05:00",
-   "src": "rizqimuz/10692",
-   "fp": "61cd963dc0c0b6e6a428421604cc01ab",
-   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: Zar Lux\n— <b>Manzil</b>: Novza metrosi oldida\n— <b>Ish grafigi</b>: 10:00 dan 19:00 gacha\n— <b>Oylik maosh</b>: 8 000 000 dan 18 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @golden_imperator\n\n<b>🔻</b> <b>Talablar</b>:\n— Onlayn ishlash imkoni yo’q.Qizlarni ishga olamiz. Yosh:20yoshdan 30yoshgacha\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator kerak",
-   "salary": "8 000 000 dan 18 000 000 gacha"
-  },
   {
    "at": "2026-12-11T12:20:00+05:00",
    "src": "marketingdaishla/2128",
@@ -107,7 +100,7 @@
   }
  ],
  "queue_date": "2026-12-11",
- "last_sent": "2026-12-11T09:17:08.248261+05:00",
+ "last_sent": "2026-12-11T10:58:44.874294+05:00",
  "history": [
   {
    "at": "2026-11-27T09:39:41.852511+05:00",
@@ -549,6 +542,13 @@
    "src": "kasbim_uz/11230",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-11T10:58:44.874294+05:00",
+   "title": "Call operator kerak",
+   "src": "rizqimuz/10692",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -574,7 +574,8 @@
   "85794abe08dd0a7a",
   "bc68ec4cedabbc7c",
   "56bfd7ba5aec260c",
-  "e526a171c2dc3866"
+  "e526a171c2dc3866",
+  "61cd963dc0c0b6e6"
  ],
  "rebuild_done": "1796874276474",
  "next_queue": [],
