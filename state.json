@@ -63,17 +63,10 @@
   "e526a171c2dc386691cf2d17b77cc1b3": "2026-12-10",
   "cd111e5ac7d95e2c2277e008824f19fe": "2026-12-10",
   "9598392b61dabcdce4f89c70b263e094": "2026-12-11",
-  "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11"
+  "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11",
+  "3b993109095a18f7bb1b182bdfba5978": "2026-12-11"
  },
  "queue": [
-  {
-   "at": "2026-12-11T12:20:00+05:00",
-   "src": "marketingdaishla/2128",
-   "fp": "3b993109095a18f7bb1b182bdfba5978",
-   "html": "<b>❗️ Videograf kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Novza metro bekati yaqinida\n— <b>Ish grafigi</b>: onlayn, syomkalarda qatnashish kerak lekin. Deadlinega amal qilish talab qilinadi.\n— <b>Oylik maosh</b>: 8 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @usmonovworks\n\n<b>🔻</b> <b>Talablar</b>:\n— Video olish va montaj qilish bo‘yicha kamida 1 yillik tajriba\n— Premiere Pro va After Effects dasturlarida ishlay olish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videograf kerak",
-   "salary": "8 000 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-11T14:00:00+05:00",
    "src": "marketingdaishla/2129",
@@ -100,7 +93,7 @@
   }
  ],
  "queue_date": "2026-12-11",
- "last_sent": "2026-12-11T10:58:44.874294+05:00",
+ "last_sent": "2026-12-11T12:50:17.950830+05:00",
  "history": [
   {
    "at": "2026-11-27T09:39:41.852511+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-11T10:58:44.874294+05:00",
    "title": "Call operator kerak",
    "src": "rizqimuz/10692",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-11T12:50:17.950830+05:00",
+   "title": "Videograf kerak",
+   "src": "marketingdaishla/2128",
    "status": "sent",
    "kind": "auto"
   }
