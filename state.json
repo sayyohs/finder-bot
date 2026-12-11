@@ -64,17 +64,10 @@
   "cd111e5ac7d95e2c2277e008824f19fe": "2026-12-10",
   "9598392b61dabcdce4f89c70b263e094": "2026-12-11",
   "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11",
-  "3b993109095a18f7bb1b182bdfba5978": "2026-12-11"
+  "3b993109095a18f7bb1b182bdfba5978": "2026-12-11",
+  "eed05c0fa73ef16b268a2ac89f1edf65": "2026-12-11"
  },
  "queue": [
-  {
-   "at": "2026-12-11T14:00:00+05:00",
-   "src": "marketingdaishla/2129",
-   "fp": "eed05c0fa73ef16b268a2ac89f1edf65",
-   "html": "<b>❗️ SMM Manager kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 12 000 000 gacha (KPI tizimi asosida — natijangiz qancha yaxshi bo&#x27;lsa, daromadingiz ham shuncha o&#x27;sadi)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @TB_recruiting\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik amaliy tajriba\n— Mustaqil qaror qabul qila olish — kutib turmasdan, harakat qila olish\n— Kreativ fikrlash — g&#x27;oyalarni boshqalardan farqli tarzda ko&#x27;ra olish\n— Loyihalar va jamoalarni boshqarish ko&#x27;nikmasi\n— Raqamlar bilan o&#x27;z ishini asoslay olish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM Manager kerak",
-   "salary": "6 000 000 dan 12 000 000 gacha (KPI tizimi asosida — natijangiz qancha yaxshi bo'lsa, daromadingiz ham shuncha o'sadi)"
-  },
   {
    "at": "2026-12-11T15:40:00+05:00",
    "src": "marketingdaishla/2131",
@@ -93,7 +86,7 @@
   }
  ],
  "queue_date": "2026-12-11",
- "last_sent": "2026-12-11T12:50:17.950830+05:00",
+ "last_sent": "2026-12-11T14:34:06.066409+05:00",
  "history": [
   {
    "at": "2026-11-27T09:39:41.852511+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-11T12:50:17.950830+05:00",
    "title": "Videograf kerak",
    "src": "marketingdaishla/2128",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-11T14:34:06.066409+05:00",
+   "title": "SMM Manager kerak",
+   "src": "marketingdaishla/2129",
    "status": "sent",
    "kind": "auto"
   }
