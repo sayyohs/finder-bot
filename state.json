@@ -65,17 +65,10 @@
   "9598392b61dabcdce4f89c70b263e094": "2026-12-11",
   "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11",
   "3b993109095a18f7bb1b182bdfba5978": "2026-12-11",
-  "eed05c0fa73ef16b268a2ac89f1edf65": "2026-12-11"
+  "eed05c0fa73ef16b268a2ac89f1edf65": "2026-12-11",
+  "b5a889f82ce4de5a4e2b843ee3d0acb4": "2026-12-11"
  },
  "queue": [
-  {
-   "at": "2026-12-11T15:40:00+05:00",
-   "src": "marketingdaishla/2131",
-   "fp": "b5a889f82ce4de5a4e2b843ee3d0acb4",
-   "html": "<b>❗️ Targetolog kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 12 000 000 gacha (KPI va tajriba asosida)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @TB_recruting\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik amaliy tajriba\n— Mustaqil qaror qabul qila olish\n— Strategik fikrlash qobiliyati\n— Kreativ va nostandart yechimlar topa olish\n— Raqamlar va statistika bilan ishlash ko&#x27;nikmasi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Targetolog kerak",
-   "salary": "6 000 000 dan 12 000 000 gacha (KPI va tajriba asosida)"
-  },
   {
    "at": "2026-12-11T17:20:00+05:00",
    "src": "marketing_vakansiya/648",
@@ -86,7 +79,7 @@
   }
  ],
  "queue_date": "2026-12-11",
- "last_sent": "2026-12-11T14:34:06.066409+05:00",
+ "last_sent": "2026-12-11T16:12:55.415088+05:00",
  "history": [
   {
    "at": "2026-11-27T09:39:41.852511+05:00",
@@ -547,6 +540,13 @@
    "at": "2026-12-11T14:34:06.066409+05:00",
    "title": "SMM Manager kerak",
    "src": "marketingdaishla/2129",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-11T16:12:55.415088+05:00",
+   "title": "Targetolog kerak",
+   "src": "marketingdaishla/2131",
    "status": "sent",
    "kind": "auto"
   }
