@@ -66,20 +66,12 @@
   "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11",
   "3b993109095a18f7bb1b182bdfba5978": "2026-12-11",
   "eed05c0fa73ef16b268a2ac89f1edf65": "2026-12-11",
-  "b5a889f82ce4de5a4e2b843ee3d0acb4": "2026-12-11"
+  "b5a889f82ce4de5a4e2b843ee3d0acb4": "2026-12-11",
+  "e1d15c39ec590a204ba60fc1be262754": "2026-12-11"
  },
- "queue": [
-  {
-   "at": "2026-12-11T17:20:00+05:00",
-   "src": "marketing_vakansiya/648",
-   "fp": "e1d15c39ec590a204ba60fc1be262754",
-   "html": "<b>❗️ 🎬 COLBA JAMOASIGA VIDEOMONTAJ USTASI IZLAYAPMIZ kerak</b>\n\n— <b>Manzil</b>: Manzil: Toshkent shahar, Shayxontohur tumani, Qoratosh mahallasi 5B\n— <b>Ish grafigi</b>: 10:00–19:00 | 6/1\n— <b>Oylik maosh</b>: 8 000 000 dan 10 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "🎬 COLBA JAMOASIGA VIDEOMONTAJ USTASI IZLAYAPMIZ kerak",
-   "salary": "8 000 000 dan 10 000 000 gacha"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-11",
- "last_sent": "2026-12-11T16:12:55.415088+05:00",
+ "last_sent": "2026-12-11T17:48:18.747131+05:00",
  "history": [
   {
    "at": "2026-11-27T09:39:41.852511+05:00",
@@ -547,6 +539,13 @@
    "at": "2026-12-11T16:12:55.415088+05:00",
    "title": "Targetolog kerak",
    "src": "marketingdaishla/2131",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-11T17:48:18.747131+05:00",
+   "title": "🎬 COLBA JAMOASIGA VIDEOMONTAJ USTASI IZLAYAPMIZ kerak",
+   "src": "marketing_vakansiya/648",
    "status": "sent",
    "kind": "auto"
   }
