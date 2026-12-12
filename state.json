@@ -62,17 +62,10 @@
   "eed05c0fa73ef16b268a2ac89f1edf65": "2026-12-11",
   "b5a889f82ce4de5a4e2b843ee3d0acb4": "2026-12-11",
   "e1d15c39ec590a204ba60fc1be262754": "2026-12-11",
-  "5417fec9b5b15e25d5c723b13b27cc4d": "2026-12-12"
+  "5417fec9b5b15e25d5c723b13b27cc4d": "2026-12-12",
+  "5a45fcf279b94521d24b0a1dbd081979": "2026-12-12"
  },
  "queue": [
-  {
-   "at": "2026-12-12T11:30:00+05:00",
-   "src": "rizqimuz/10703",
-   "fp": "5a45fcf279b94521d24b0a1dbd081979",
-   "html": "<b>❗️ Mobilograf kerak</b>\n\n— <b>Korxona</b>: Devion tizimlashtirish kompaniyasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Ish grafigi</b>: 10:00 dan 17:00 gacha\n— <b>Oylik maosh</b>: 4 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @golden_imperator\n\n<b>🔻</b> <b>Talablar</b>:\n— Mobilografiya bo‘yicha tajriba, sifatli video va foto suratga olish, CapCut yoki boshqa montaj dasturlarida ishlash, kadr va kompozitsiyani his qilish. Pravasi bo’lsa zor , loyihalarga avtobusda yurmaydi mashida yuradi (malibu2). O’qishi yokida yokida ortiqcha ishi bo’lmasligi kerak\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Mobilograf kerak",
-   "salary": "4 000 000 dan 15 000 000 gacha"
-  },
   {
    "at": "2026-12-12T14:00:00+05:00",
    "src": "rizqimuz/10709",
@@ -99,7 +92,7 @@
   }
  ],
  "queue_date": "2026-12-12",
- "last_sent": "2026-12-12T09:53:02.450394+05:00",
+ "last_sent": "2026-12-12T11:32:39.787857+05:00",
  "history": [
   {
    "at": "2026-11-28T09:18:38.202454+05:00",
@@ -539,6 +532,13 @@
    "at": "2026-12-12T09:53:02.450394+05:00",
    "title": "ROP kerak",
    "src": "rizqimuz/10706",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-12T11:32:39.787857+05:00",
+   "title": "Mobilograf kerak",
+   "src": "rizqimuz/10703",
    "status": "sent",
    "kind": "auto"
   }
