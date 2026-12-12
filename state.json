@@ -63,17 +63,10 @@
   "b5a889f82ce4de5a4e2b843ee3d0acb4": "2026-12-11",
   "e1d15c39ec590a204ba60fc1be262754": "2026-12-11",
   "5417fec9b5b15e25d5c723b13b27cc4d": "2026-12-12",
-  "5a45fcf279b94521d24b0a1dbd081979": "2026-12-12"
+  "5a45fcf279b94521d24b0a1dbd081979": "2026-12-12",
+  "0e136bb4e1266be5346d5945b9f89969": "2026-12-12"
  },
  "queue": [
-  {
-   "at": "2026-12-12T14:00:00+05:00",
-   "src": "rizqimuz/10709",
-   "fp": "0e136bb4e1266be5346d5945b9f89969",
-   "html": "<b>❗️ Montajyor kerak</b>\n\n— <b>Korxona</b>: Planet Consulting\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998971960600\n— <b>Telegram</b>: @alishernomozov\n\n<b>🔻</b> <b>Talablar</b>:\n— 22 yoshdan kichik bo‘lmagan\n— energiyali va katta maqsadlarga ega\n— kamida 6 oylik montajchilik ish tajribasi bo‘lishi\n— Chilonzor yoki unga yaqin hududda yashashi\n— faqat to‘liq stavkada ishlay olishi kerak.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Montajyor kerak",
-   "salary": "5 000 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-12T16:30:00+05:00",
    "src": "kasbim_uz/11235",
@@ -92,7 +85,7 @@
   }
  ],
  "queue_date": "2026-12-12",
- "last_sent": "2026-12-12T11:32:39.787857+05:00",
+ "last_sent": "2026-12-12T14:56:39.000005+05:00",
  "history": [
   {
    "at": "2026-11-28T09:18:38.202454+05:00",
@@ -539,6 +532,13 @@
    "at": "2026-12-12T11:32:39.787857+05:00",
    "title": "Mobilograf kerak",
    "src": "rizqimuz/10703",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-12T14:56:39.000005+05:00",
+   "title": "Montajyor kerak",
+   "src": "rizqimuz/10709",
    "status": "sent",
    "kind": "auto"
   }
