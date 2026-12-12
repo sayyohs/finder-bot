@@ -65,20 +65,12 @@
   "5417fec9b5b15e25d5c723b13b27cc4d": "2026-12-12",
   "5a45fcf279b94521d24b0a1dbd081979": "2026-12-12",
   "0e136bb4e1266be5346d5945b9f89969": "2026-12-12",
-  "e5c5f80e577be1c5cd187fd88cccdd30": "2026-12-12"
+  "e5c5f80e577be1c5cd187fd88cccdd30": "2026-12-12",
+  "9bf0f505d17906e1860cdb59e15186c3": "2026-12-12"
  },
- "queue": [
-  {
-   "at": "2026-12-12T19:00:00+05:00",
-   "src": "rizqimuz/10707",
-   "fp": "9bf0f505d17906e1860cdb59e15186c3",
-   "html": "<b>❗️ Administrator kerak</b>\n\n— <b>Korxona</b>: AvtoMaktab\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: 940665622\n— <b>Telegram</b>: @adxamovvaaa\n\n<b>🔻</b> <b>Talablar</b>:\n— 25-40\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Administrator kerak",
-   "salary": "4 000 000 dan 6 000 000 gacha"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-12",
- "last_sent": "2026-12-12T17:15:20.018165+05:00",
+ "last_sent": "2026-12-12T19:52:12.430612+05:00",
  "history": [
   {
    "at": "2026-11-28T09:18:38.202454+05:00",
@@ -539,6 +531,13 @@
    "at": "2026-12-12T17:15:20.018165+05:00",
    "title": "Call-markaz Klinika uchun operator (qizlar) kerak",
    "src": "kasbim_uz/11235",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-12T19:52:12.430612+05:00",
+   "title": "Administrator kerak",
+   "src": "rizqimuz/10707",
    "status": "sent",
    "kind": "auto"
   }
