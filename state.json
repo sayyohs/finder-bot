@@ -61,17 +61,10 @@
   "5a45fcf279b94521d24b0a1dbd081979": "2026-12-12",
   "0e136bb4e1266be5346d5945b9f89969": "2026-12-12",
   "e5c5f80e577be1c5cd187fd88cccdd30": "2026-12-12",
-  "9bf0f505d17906e1860cdb59e15186c3": "2026-12-12"
+  "9bf0f505d17906e1860cdb59e15186c3": "2026-12-12",
+  "7473beed43c9f852b9ddc0b141889695": "2026-12-13"
  },
  "queue": [
-  {
-   "at": "2026-12-13T09:25:00+05:00",
-   "src": "rizqimuz/10716",
-   "fp": "7473beed43c9f852b9ddc0b141889695",
-   "html": "<b>❗️ Videomontajyor kerak</b>\n\n— <b>Korxona</b>: Marketing agentligi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 2 000$\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @hr_749\n\n<b>🔻</b> <b>Talablar</b>:\n— 10:00–19:00 gacha ofisda ishlash\n— montaj qilish tajribasi\n— Premiere Pro va After Effects dasturlarida ishlay olish\n— musiqa va sound effect’lardan o‘rinli foydalanish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videomontajyor kerak",
-   "salary": "2 000$"
-  },
   {
    "at": "2026-12-13T11:50:00+05:00",
    "src": "kasbim_uz/11239",
@@ -106,7 +99,7 @@
   }
  ],
  "queue_date": "2026-12-13",
- "last_sent": "2026-12-12T19:52:12.430612+05:00",
+ "last_sent": "2026-12-13T10:46:35.810424+05:00",
  "history": [
   {
    "at": "2026-11-29T09:39:42.029434+05:00",
@@ -541,6 +534,13 @@
    "src": "rizqimuz/10707",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-13T10:46:35.810424+05:00",
+   "title": "Videomontajyor kerak",
+   "src": "rizqimuz/10716",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -567,7 +567,8 @@
   "bc68ec4cedabbc7c",
   "56bfd7ba5aec260c",
   "e526a171c2dc3866",
-  "61cd963dc0c0b6e6"
+  "61cd963dc0c0b6e6",
+  "7473beed43c9f852"
  ],
  "rebuild_done": "1796874276474",
  "next_queue": [],
