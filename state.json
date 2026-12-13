@@ -64,7 +64,8 @@
   "9bf0f505d17906e1860cdb59e15186c3": "2026-12-12",
   "7473beed43c9f852b9ddc0b141889695": "2026-12-13",
   "c68d7314ee5d95a5f38b19ae8bf33a37": "2026-12-13",
-  "404373f4bbf5dfd3f38303e76ca9d16c": "2026-12-13"
+  "404373f4bbf5dfd3f38303e76ca9d16c": "2026-12-13",
+  "92efd83e145cee60924b6adae56d3bed": "2026-12-13"
  },
  "queue": [
   {
@@ -74,18 +75,10 @@
    "html": "<b>❗️ Video montajyor kerak</b>\n\n— <b>Korxona</b>: Uzbeek Marketing agentligi\n— <b>Manzil</b>: online\n— <b>Oylik maosh</b>: $500-$1000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @panjiyev_uz\n\n<b>🔻</b> <b>Talablar</b>:\n— Video montajda 1 yildan ortiq tajriba\n— Adobe Premiere Pro va After Effects dasturlarida ishlay olish\n— AI yordamida mavzuga mos B-roll kadrlar yaratish va ularni montajda o‘rinli ishlatish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
    "title": "Video montajyor kerak",
    "salary": "$500-$1000"
-  },
-  {
-   "at": "2026-12-13T19:00:00+05:00",
-   "src": "rizqimuz/10717",
-   "fp": "92efd83e145cee60924b6adae56d3bed",
-   "html": "<b>❗️ SMM Manager kerak</b>\n\n— <b>Korxona</b>: RESULT SCHOOL o‘quv markazi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 10 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @result_school_work\n\n<b>🔻</b> <b>Talablar</b>:\n— 18 yoshdan katta\n— SMM sohasida kamida 1 yillik tajriba\n— kreativ fikrlash\n— o‘zbek tilida savodli yozish\n— Instagram va Telegram sahifalarini yuritish ko‘nikmasi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM Manager kerak",
-   "salary": "10 000 000 gacha (fiks + KPI)"
   }
  ],
  "queue_date": "2026-12-13",
- "last_sent": "2026-12-13T10:46:35.810424+05:00",
+ "last_sent": "2026-12-13T12:56:46.426850+05:00",
  "history": [
   {
    "at": "2026-11-29T09:39:42.029434+05:00",
@@ -541,6 +534,13 @@
    "src": "marketingdaishla/2137",
    "status": "skipped",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-13T12:56:46.426850+05:00",
+   "title": "SMM Manager kerak",
+   "src": "rizqimuz/10717",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -568,7 +568,8 @@
   "56bfd7ba5aec260c",
   "e526a171c2dc3866",
   "61cd963dc0c0b6e6",
-  "7473beed43c9f852"
+  "7473beed43c9f852",
+  "92efd83e145cee60"
  ],
  "rebuild_done": "1796874276474",
  "next_queue": [],
