@@ -61,17 +61,10 @@
   "c68d7314ee5d95a5f38b19ae8bf33a37": "2026-12-13",
   "404373f4bbf5dfd3f38303e76ca9d16c": "2026-12-13",
   "92efd83e145cee60924b6adae56d3bed": "2026-12-13",
-  "e7130f4b21a9e41b79e253ce0666d9d6": "2026-12-13"
+  "e7130f4b21a9e41b79e253ce0666d9d6": "2026-12-13",
+  "a1c85bd5df7a66484e15ff104fa2b9e1": "2026-12-14"
  },
  "queue": [
-  {
-   "at": "2026-12-14T09:00:00+05:00",
-   "src": "kasbim_uz/11243",
-   "fp": "a1c85bd5df7a66484e15ff104fa2b9e1",
-   "html": "<b>❗️ Call-markaz operatori (yigit-qizlar) kerak</b>\n\n— <b>Korxona</b>: Call-markaz\n— <b>Manzil</b>: Toshkent shahri, Yunusobod tumani, Minor metro bekati yaqinida.\n— <b>Ish grafigi</b>: Ish vaqti:\n— <b>Oylik maosh</b>: 6 000 000 dan 13 000 000 gacha (haftalik to‘lov)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Yosh: 18 dan 35 yosh\n— Ravon va aniq gapira olish.\n— Muomala madaniyatiga ega bo‘lish.\n— Faol, mas’uliyatli va maqsadli bo‘lish.\n— O‘sish va karyera qilish istagi.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call-markaz operatori (yigit-qizlar) kerak",
-   "salary": "6 000 000 dan 13 000 000 gacha (haftalik to‘lov)"
-  },
   {
    "at": "2026-12-14T11:30:00+05:00",
    "src": "marketing_vakansiya/651",
@@ -540,6 +533,13 @@
    "title": "Video montajyor kerak",
    "src": "rizqimuz/10712",
    "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-14T09:19:38.755063+05:00",
+   "title": "Call-markaz operatori (yigit-qizlar) kerak",
+   "src": "kasbim_uz/11243",
+   "status": "skipped",
    "kind": "auto"
   }
  ],
