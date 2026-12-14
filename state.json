@@ -64,17 +64,10 @@
   "e7130f4b21a9e41b79e253ce0666d9d6": "2026-12-13",
   "a1c85bd5df7a66484e15ff104fa2b9e1": "2026-12-14",
   "01eaab466d705e57510d3b35ab2eb169": "2026-12-14",
-  "1921f72166c4ffaf7f5a11f5051fb7a2": "2026-12-14"
+  "1921f72166c4ffaf7f5a11f5051fb7a2": "2026-12-14",
+  "f497d072f0385e96e51147cdc191d9c6": "2026-12-14"
  },
  "queue": [
-  {
-   "at": "2026-12-14T16:30:00+05:00",
-   "src": "kasbim_uz/11242",
-   "fp": "f497d072f0385e96e51147cdc191d9c6",
-   "html": "<b>❗️ MOBILOGRAF kerak</b>\n\n— <b>Korxona</b>: NINI BOG‘CHALAR\n— <b>Manzil</b>: Toshkent shahar,\n— <b>Ish grafigi</b>: 09:00-18:00, 5/2\n— <b>Oylik maosh</b>: 4 000 000 dan 5 000 000 gacha (tajriba va portfolio asosida)\n— <b>Telefon</b>: +998931637593\n— <b>Telegram</b>: @HRgeneralist93\n\n<b>🔻</b> <b>Talablar</b>:\n— Mobilografiya va video montaj bo‘yicha tajriba\n— Reels va Stories trendlarini yaxshi bilish;\n— Kreativ fikrlash va yangi g‘oyalar taklif qila olish;\n— Bolalar bilan ishlash muhitiga moslasha olish.\n— Vazifalar: •Bog‘chadagi bolalar hayoti, mashg‘ulotlar va tadbirlarni tasvirga olish;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "MOBILOGRAF kerak",
-   "salary": "4 000 000 dan 5 000 000 gacha (tajriba va portfolio asosida)"
-  },
   {
    "at": "2026-12-14T19:00:00+05:00",
    "src": "rizqimuz/10719",
@@ -85,7 +78,7 @@
   }
  ],
  "queue_date": "2026-12-14",
- "last_sent": "2026-12-14T14:09:19.239127+05:00",
+ "last_sent": "2026-12-14T18:08:24.884504+05:00",
  "history": [
   {
    "at": "2026-11-30T09:17:47.118502+05:00",
@@ -539,6 +532,13 @@
    "at": "2026-12-14T14:09:19.239127+05:00",
    "title": "🚀 SMM mutaxassisi kerak",
    "src": "marketing_vakansiya/653",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-14T18:08:24.884504+05:00",
+   "title": "MOBILOGRAF kerak",
+   "src": "kasbim_uz/11242",
    "status": "sent",
    "kind": "auto"
   }
