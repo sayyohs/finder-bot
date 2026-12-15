@@ -66,8 +66,49 @@
   "d3e98260e9d66ed1633b16b240d01528": "2026-12-15",
   "6b598960a04917055a7eea153c0001e8": "2026-12-15"
  },
- "queue": [],
- "queue_date": "2026-12-15",
+ "queue": [
+  {
+   "at": "2026-12-16T09:00:00+05:00",
+   "src": "marketingdaishla/2141",
+   "fp": "c4ac5b90df8e517bf3dece68500e45eb",
+   "html": "<b>❗️ Kontent meyker kerak</b>\n\n— <b>Manzil</b>: Yangi hayot tumani, Tashkent Index\n— <b>Oylik maosh</b>: 11 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @askohr\n\n<b>🔻</b> <b>Talablar</b>:\n— sotuvchi va qamrov yig’uvchi kontentni yaratishda yuqori ko’nikma\n— hook, struktura va CTA bilan ssenariy yozish\n— trendlar va algoritmlarni tushunish\n— portfolio\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Kontent meyker kerak",
+   "salary": "11 000 000"
+  },
+  {
+   "at": "2026-12-16T11:30:00+05:00",
+   "src": "data_ish/6224",
+   "fp": "d8e14f85b078dd6b594fea7eaa894f59",
+   "html": "<b>❗️ 🎬 3 SONIYALIK TEST kerak</b>\n\n— <b>Manzil</b>: Yangi hayot tumani, mo’ljal: Index\n— <b>Ish grafigi</b>: 9:00–18:00, haftada 6 kun\n— <b>Oylik maosh</b>: 11 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "🎬 3 SONIYALIK TEST kerak",
+   "salary": "11 000 000"
+  },
+  {
+   "at": "2026-12-16T14:00:00+05:00",
+   "src": "marketingdaishla/2140",
+   "fp": "5d5a27911bc4ad04900f88f4e15430f3",
+   "html": "<b>❗️ Content Manager kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Chilonzor tumani, Parus oldida\n— <b>Oylik maosh</b>: 5 000 000 dan 15 000 000 gacha (tajriba va ish natijalariga qarab)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mahmud_aliy\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing bo‘yicha bazaviy bilim\n— Shaxsiy brend loyihalarida ishlagan bo‘lish\n— Kreativ fikrlash\n— Mas’uliyatli bo‘lish\n— Oflayn, to‘liq stavkada ishlay olish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Content Manager kerak",
+   "salary": "5 000 000 dan 15 000 000 gacha (tajriba va ish natijalariga qarab)"
+  },
+  {
+   "at": "2026-12-16T16:30:00+05:00",
+   "src": "data_ish/6225",
+   "fp": "c4cafb6e0e0bba580b33ed8f8345e4f4",
+   "html": "<b>❗️ LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak</b>\n\n— <b>Oylik maosh</b>: 5 500 000 dan 10 000 000 gacha ( Tajribaga qarab o’zgarib boradi)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @uniline_uz\n\n<b>🔻</b> <b>Talablar</b>:\n— 17 yoshdan boshlab\n— Tajriba kamida 3 oy (tajribasizlarga o’rgatilinadi)\n— Rus tilini tushunish, o’zbek tilini erkin bilish\n— Sharoitlar:\n— Online (masofaviy) yoki offline\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak",
+   "salary": "5 500 000 dan 10 000 000 gacha ( Tajribaga qarab o’zgarib boradi)"
+  },
+  {
+   "at": "2026-12-16T19:00:00+05:00",
+   "src": "kasbim_uz/11249",
+   "fp": "907923dd32cd8a9b20d2bf2663af5aac",
+   "html": "<b>❗️ ПЕКАРЬ kerak</b>\n\n— <b>Korxona</b>: ООО &quot;RAMZIOGLU&quot;\n— <b>Manzil</b>: Ташкент, Фаргона йули\n— <b>Ish grafigi</b>: 6/1, 8:00 - 17:00\n— <b>Oylik maosh</b>: 6 000 000 dan 7 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "ПЕКАРЬ kerak",
+   "salary": "6 000 000 dan 7 000 000 gacha (fiks + KPI)"
+  }
+ ],
+ "queue_date": "2026-12-16",
  "last_sent": "2026-12-15T17:48:32.328385+05:00",
  "history": [
   {
@@ -556,7 +597,7 @@
   "01eaab466d705e57",
   "6b598960a0491705"
  ],
- "rebuild_done": "1797285902921",
+ "rebuild_done": "1797370042590",
  "next_queue": [],
  "next_date": null,
  "tomorrow_done": "1796924725887"
