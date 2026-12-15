@@ -66,17 +66,10 @@
   "f497d072f0385e96e51147cdc191d9c6": "2026-12-14",
   "e927b8e8a73caf50a761d20cd524f65e": "2026-12-14",
   "97d967145ef386819b7a0569395dfeb2": "2026-12-15",
-  "e1428397bd6114367eaae34fd701a40c": "2026-12-15"
+  "e1428397bd6114367eaae34fd701a40c": "2026-12-15",
+  "4f4deb66234355fed3edb5f03124393a": "2026-12-15"
  },
  "queue": [
-  {
-   "at": "2026-12-15T11:30:00+05:00",
-   "src": "rizqimuz/10725",
-   "fp": "4f4deb66234355fed3edb5f03124393a",
-   "html": "<b>❗️ Content manager kerak</b>\n\n— <b>Korxona</b>: Asosan shaxsiy brend va Performance Marketing\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mahmud_aliy\n\n<b>🔻</b> <b>Talablar</b>:\n— Reels uchun millionlab ko‘rishlar olib keladigan ssenariylar yozish\n— marketing bo‘yicha bazaviy bilimga ega bo‘lish\n— shaxsiy brend loyihalarida ishlagan bo‘lish\n— syomkalarni tashkillashtirish\n— kreativ va mas’uliyatli bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Content manager kerak",
-   "salary": "5 000 000 dan 15 000 000 gacha"
-  },
   {
    "at": "2026-12-15T16:30:00+05:00",
    "src": "rizqimuz/10727",
@@ -95,7 +88,7 @@
   }
  ],
  "queue_date": "2026-12-15",
- "last_sent": "2026-12-14T20:19:06.092200+05:00",
+ "last_sent": "2026-12-15T12:58:31.414955+05:00",
  "history": [
   {
    "at": "2026-12-01T10:28:48.361414+05:00",
@@ -564,6 +557,13 @@
    "title": "Content manager kerak",
    "src": "kasbim_uz/11245",
    "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-15T12:58:31.414955+05:00",
+   "title": "Content manager kerak",
+   "src": "rizqimuz/10725",
+   "status": "sent",
    "kind": "auto"
   }
  ],
