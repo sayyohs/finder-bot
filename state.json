@@ -68,20 +68,12 @@
   "97d967145ef386819b7a0569395dfeb2": "2026-12-15",
   "e1428397bd6114367eaae34fd701a40c": "2026-12-15",
   "4f4deb66234355fed3edb5f03124393a": "2026-12-15",
-  "d3e98260e9d66ed1633b16b240d01528": "2026-12-15"
+  "d3e98260e9d66ed1633b16b240d01528": "2026-12-15",
+  "6b598960a04917055a7eea153c0001e8": "2026-12-15"
  },
- "queue": [
-  {
-   "at": "2026-12-15T19:00:00+05:00",
-   "src": "rizqimuz/10728",
-   "fp": "6b598960a04917055a7eea153c0001e8",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Lider Marketing\n— <b>Manzil</b>: Offline. Samarqand shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998881039090\n— <b>Telegram</b>: @azik_2533\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida kamida 6 oylik tajriba\n— Instagram algoritmi va trendlarini tushunish\n— loyihalarni tahlil qilib, ularga mos kontent tuza olish\n— montajyor va dizaynerga to‘g‘ri texnik topshiriq berish\n— videolarni o‘z vaqtida chiqarilishini ta’minlash\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "6 000 000 dan 12 000 000 gacha"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-15",
- "last_sent": "2026-12-15T16:44:20.922213+05:00",
+ "last_sent": "2026-12-15T17:48:32.328385+05:00",
  "history": [
   {
    "at": "2026-12-01T10:28:48.361414+05:00",
@@ -565,6 +557,13 @@
    "src": "rizqimuz/10727",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-15T17:48:32.328385+05:00",
+   "title": "SMM menejer kerak",
+   "src": "rizqimuz/10728",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -594,7 +593,8 @@
   "61cd963dc0c0b6e6",
   "7473beed43c9f852",
   "92efd83e145cee60",
-  "01eaab466d705e57"
+  "01eaab466d705e57",
+  "6b598960a0491705"
  ],
  "rebuild_done": "1797285902921",
  "next_queue": [],
