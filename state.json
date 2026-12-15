@@ -67,17 +67,10 @@
   "e927b8e8a73caf50a761d20cd524f65e": "2026-12-14",
   "97d967145ef386819b7a0569395dfeb2": "2026-12-15",
   "e1428397bd6114367eaae34fd701a40c": "2026-12-15",
-  "4f4deb66234355fed3edb5f03124393a": "2026-12-15"
+  "4f4deb66234355fed3edb5f03124393a": "2026-12-15",
+  "d3e98260e9d66ed1633b16b240d01528": "2026-12-15"
  },
  "queue": [
-  {
-   "at": "2026-12-15T16:30:00+05:00",
-   "src": "rizqimuz/10727",
-   "fp": "d3e98260e9d66ed1633b16b240d01528",
-   "html": "<b>❗️ Call operatori kerak</b>\n\n— <b>Korxona</b>: Verum Clinics\n— <b>Manzil</b>: Toshkent shahri, General Uzoqov ko‘chasi, 43-uy.\n— <b>Oylik maosh</b>: 3 000 000 dan 15 000 000 gacha (KPI asosida)\n— <b>Telefon</b>: +998997027777\n— <b>Telegram</b>: @DeputyVegas\n\n<b>🔻</b> <b>Talablar</b>:\n— O‘zbek va rus tillarida ravon so‘zlashish\n— kompyuterda ishlay olish\n— mas’uliyatli va muloyim bo‘lish. Call-markaz tajribasi bo‘lsa, afzallik.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operatori kerak",
-   "salary": "3 000 000 dan 15 000 000 gacha (KPI asosida)"
-  },
   {
    "at": "2026-12-15T19:00:00+05:00",
    "src": "rizqimuz/10728",
@@ -88,7 +81,7 @@
   }
  ],
  "queue_date": "2026-12-15",
- "last_sent": "2026-12-15T12:58:31.414955+05:00",
+ "last_sent": "2026-12-15T16:44:20.922213+05:00",
  "history": [
   {
    "at": "2026-12-01T10:28:48.361414+05:00",
@@ -563,6 +556,13 @@
    "at": "2026-12-15T12:58:31.414955+05:00",
    "title": "Content manager kerak",
    "src": "rizqimuz/10725",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-15T16:44:20.922213+05:00",
+   "title": "Call operatori kerak",
+   "src": "rizqimuz/10727",
    "status": "sent",
    "kind": "auto"
   }
