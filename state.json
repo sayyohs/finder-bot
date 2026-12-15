@@ -64,7 +64,9 @@
   "e1428397bd6114367eaae34fd701a40c": "2026-12-15",
   "4f4deb66234355fed3edb5f03124393a": "2026-12-15",
   "d3e98260e9d66ed1633b16b240d01528": "2026-12-15",
-  "6b598960a04917055a7eea153c0001e8": "2026-12-15"
+  "6b598960a04917055a7eea153c0001e8": "2026-12-15",
+  "d8e14f85b078dd6b594fea7eaa894f59": "2026-12-16",
+  "907923dd32cd8a9b20d2bf2663af5aac": "2026-12-16"
  },
  "queue": [
   {
@@ -73,14 +75,6 @@
    "fp": "c4ac5b90df8e517bf3dece68500e45eb",
    "html": "<b>❗️ Kontent meyker kerak</b>\n\n— <b>Manzil</b>: Yangi hayot tumani, Tashkent Index\n— <b>Oylik maosh</b>: 11 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @askohr\n\n<b>🔻</b> <b>Talablar</b>:\n— sotuvchi va qamrov yig’uvchi kontentni yaratishda yuqori ko’nikma\n— hook, struktura va CTA bilan ssenariy yozish\n— trendlar va algoritmlarni tushunish\n— portfolio\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
    "title": "Kontent meyker kerak",
-   "salary": "11 000 000"
-  },
-  {
-   "at": "2026-12-16T11:30:00+05:00",
-   "src": "data_ish/6224",
-   "fp": "d8e14f85b078dd6b594fea7eaa894f59",
-   "html": "<b>❗️ 🎬 3 SONIYALIK TEST kerak</b>\n\n— <b>Manzil</b>: Yangi hayot tumani, mo’ljal: Index\n— <b>Ish grafigi</b>: 9:00–18:00, haftada 6 kun\n— <b>Oylik maosh</b>: 11 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "🎬 3 SONIYALIK TEST kerak",
    "salary": "11 000 000"
   },
   {
@@ -98,14 +92,6 @@
    "html": "<b>❗️ LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak</b>\n\n— <b>Oylik maosh</b>: 5 500 000 dan 10 000 000 gacha ( Tajribaga qarab o’zgarib boradi)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @uniline_uz\n\n<b>🔻</b> <b>Talablar</b>:\n— 17 yoshdan boshlab\n— Tajriba kamida 3 oy (tajribasizlarga o’rgatilinadi)\n— Rus tilini tushunish, o’zbek tilini erkin bilish\n— Sharoitlar:\n— Online (masofaviy) yoki offline\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
    "title": "LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak",
    "salary": "5 500 000 dan 10 000 000 gacha ( Tajribaga qarab o’zgarib boradi)"
-  },
-  {
-   "at": "2026-12-16T19:00:00+05:00",
-   "src": "kasbim_uz/11249",
-   "fp": "907923dd32cd8a9b20d2bf2663af5aac",
-   "html": "<b>❗️ ПЕКАРЬ kerak</b>\n\n— <b>Korxona</b>: ООО &quot;RAMZIOGLU&quot;\n— <b>Manzil</b>: Ташкент, Фаргона йули\n— <b>Ish grafigi</b>: 6/1, 8:00 - 17:00\n— <b>Oylik maosh</b>: 6 000 000 dan 7 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "ПЕКАРЬ kerak",
-   "salary": "6 000 000 dan 7 000 000 gacha (fiks + KPI)"
   }
  ],
  "queue_date": "2026-12-16",
@@ -564,6 +550,20 @@
    "title": "SMM menejer kerak",
    "src": "rizqimuz/10728",
    "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-16T02:54:52.505983+05:00",
+   "title": "🎬 3 SONIYALIK TEST kerak",
+   "src": "data_ish/6224",
+   "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-16T02:54:52.505983+05:00",
+   "title": "ПЕКАРЬ kerak",
+   "src": "kasbim_uz/11249",
+   "status": "skipped",
    "kind": "auto"
   }
  ],
