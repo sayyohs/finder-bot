@@ -67,17 +67,10 @@
   "6b598960a04917055a7eea153c0001e8": "2026-12-15",
   "d8e14f85b078dd6b594fea7eaa894f59": "2026-12-16",
   "907923dd32cd8a9b20d2bf2663af5aac": "2026-12-16",
-  "c4ac5b90df8e517bf3dece68500e45eb": "2026-12-16"
+  "c4ac5b90df8e517bf3dece68500e45eb": "2026-12-16",
+  "5d5a27911bc4ad04900f88f4e15430f3": "2026-12-16"
  },
  "queue": [
-  {
-   "at": "2026-12-16T14:00:00+05:00",
-   "src": "marketingdaishla/2140",
-   "fp": "5d5a27911bc4ad04900f88f4e15430f3",
-   "html": "<b>❗️ Content Manager kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Chilonzor tumani, Parus oldida\n— <b>Oylik maosh</b>: 5 000 000 dan 15 000 000 gacha (tajriba va ish natijalariga qarab)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mahmud_aliy\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing bo‘yicha bazaviy bilim\n— Shaxsiy brend loyihalarida ishlagan bo‘lish\n— Kreativ fikrlash\n— Mas’uliyatli bo‘lish\n— Oflayn, to‘liq stavkada ishlay olish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Content Manager kerak",
-   "salary": "5 000 000 dan 15 000 000 gacha (tajriba va ish natijalariga qarab)"
-  },
   {
    "at": "2026-12-16T16:30:00+05:00",
    "src": "data_ish/6225",
@@ -88,7 +81,7 @@
   }
  ],
  "queue_date": "2026-12-16",
- "last_sent": "2026-12-16T09:02:08.683254+05:00",
+ "last_sent": "2026-12-16T13:46:25.927742+05:00",
  "history": [
   {
    "at": "2026-12-02T10:07:13.907266+05:00",
@@ -565,6 +558,13 @@
    "src": "marketingdaishla/2141",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-16T13:46:25.927742+05:00",
+   "title": "Content Manager kerak",
+   "src": "marketingdaishla/2140",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -595,7 +595,8 @@
   "7473beed43c9f852",
   "92efd83e145cee60",
   "01eaab466d705e57",
-  "6b598960a0491705"
+  "6b598960a0491705",
+  "5d5a27911bc4ad04"
  ],
  "rebuild_done": "1797370042590",
  "next_queue": [],
