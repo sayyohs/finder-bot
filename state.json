@@ -66,17 +66,10 @@
   "d3e98260e9d66ed1633b16b240d01528": "2026-12-15",
   "6b598960a04917055a7eea153c0001e8": "2026-12-15",
   "d8e14f85b078dd6b594fea7eaa894f59": "2026-12-16",
-  "907923dd32cd8a9b20d2bf2663af5aac": "2026-12-16"
+  "907923dd32cd8a9b20d2bf2663af5aac": "2026-12-16",
+  "c4ac5b90df8e517bf3dece68500e45eb": "2026-12-16"
  },
  "queue": [
-  {
-   "at": "2026-12-16T09:00:00+05:00",
-   "src": "marketingdaishla/2141",
-   "fp": "c4ac5b90df8e517bf3dece68500e45eb",
-   "html": "<b>❗️ Kontent meyker kerak</b>\n\n— <b>Manzil</b>: Yangi hayot tumani, Tashkent Index\n— <b>Oylik maosh</b>: 11 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @askohr\n\n<b>🔻</b> <b>Talablar</b>:\n— sotuvchi va qamrov yig’uvchi kontentni yaratishda yuqori ko’nikma\n— hook, struktura va CTA bilan ssenariy yozish\n— trendlar va algoritmlarni tushunish\n— portfolio\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Kontent meyker kerak",
-   "salary": "11 000 000"
-  },
   {
    "at": "2026-12-16T14:00:00+05:00",
    "src": "marketingdaishla/2140",
@@ -95,7 +88,7 @@
   }
  ],
  "queue_date": "2026-12-16",
- "last_sent": "2026-12-15T17:48:32.328385+05:00",
+ "last_sent": "2026-12-16T09:02:08.683254+05:00",
  "history": [
   {
    "at": "2026-12-02T10:07:13.907266+05:00",
@@ -564,6 +557,13 @@
    "title": "ПЕКАРЬ kerak",
    "src": "kasbim_uz/11249",
    "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-16T09:02:08.683254+05:00",
+   "title": "Kontent meyker kerak",
+   "src": "marketingdaishla/2141",
+   "status": "sent",
    "kind": "auto"
   }
  ],
