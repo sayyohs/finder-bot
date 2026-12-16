@@ -68,20 +68,12 @@
   "d8e14f85b078dd6b594fea7eaa894f59": "2026-12-16",
   "907923dd32cd8a9b20d2bf2663af5aac": "2026-12-16",
   "c4ac5b90df8e517bf3dece68500e45eb": "2026-12-16",
-  "5d5a27911bc4ad04900f88f4e15430f3": "2026-12-16"
+  "5d5a27911bc4ad04900f88f4e15430f3": "2026-12-16",
+  "c4cafb6e0e0bba580b33ed8f8345e4f4": "2026-12-16"
  },
- "queue": [
-  {
-   "at": "2026-12-16T16:30:00+05:00",
-   "src": "data_ish/6225",
-   "fp": "c4cafb6e0e0bba580b33ed8f8345e4f4",
-   "html": "<b>❗️ LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak</b>\n\n— <b>Oylik maosh</b>: 5 500 000 dan 10 000 000 gacha ( Tajribaga qarab o’zgarib boradi)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @uniline_uz\n\n<b>🔻</b> <b>Talablar</b>:\n— 17 yoshdan boshlab\n— Tajriba kamida 3 oy (tajribasizlarga o’rgatilinadi)\n— Rus tilini tushunish, o’zbek tilini erkin bilish\n— Sharoitlar:\n— Online (masofaviy) yoki offline\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak",
-   "salary": "5 500 000 dan 10 000 000 gacha ( Tajribaga qarab o’zgarib boradi)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-16",
- "last_sent": "2026-12-16T13:46:25.927742+05:00",
+ "last_sent": "2026-12-16T17:20:12.210640+05:00",
  "history": [
   {
    "at": "2026-12-02T10:07:13.907266+05:00",
@@ -563,6 +555,13 @@
    "at": "2026-12-16T13:46:25.927742+05:00",
    "title": "Content Manager kerak",
    "src": "marketingdaishla/2140",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-16T17:20:12.210640+05:00",
+   "title": "LOGISTIKA DISPATCHER LAVOZIMIGA TAKLIF kerak",
+   "src": "data_ish/6225",
    "status": "sent",
    "kind": "auto"
   }
