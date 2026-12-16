@@ -1,10 +1,5 @@
 {
  "posted": {
-  "3bc2d593b67290a579afd8b15ce81c0f": "2026-12-02",
-  "2a8eb84a1249a266cef2a766f0b0f933": "2026-12-02",
-  "a7f02e4d8c7ec42917135ea2ff76376f": "2026-12-02",
-  "26a8da2f8fed4ce918168a4e61fa648d": "2026-12-02",
-  "56eaa7107bf169e317a113892abb92e7": "2026-12-02",
   "4d7297bace7b93bd7dff6bfe1565acef": "2026-12-03",
   "6280e25b8e31f1ef119677140011193d": "2026-12-03",
   "264d5e754607664670440b57ca6703f4": "2026-12-03",
@@ -71,45 +66,43 @@
   "5d5a27911bc4ad04900f88f4e15430f3": "2026-12-16",
   "c4cafb6e0e0bba580b33ed8f8345e4f4": "2026-12-16"
  },
- "queue": [],
- "queue_date": "2026-12-16",
+ "queue": [
+  {
+   "at": "2026-12-17T09:00:00+05:00",
+   "src": "marketingdaishla/2142",
+   "fp": "6bc5a0bff2991a176f64a8bb6d56901a",
+   "html": "<b>❗️ Kontent meyker (Instagram + YouTube, shaxsiy brend) kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Yunusobod tumani, 18-kvartal\n— <b>Oylik maosh</b>: 5 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: +998956608881\n— <b>Telegram</b>: @mirjaxonmjrzayev\n\n<b>🔻</b> <b>Talablar</b>:\n— Shaxsiy brend/ekspert bilan ishlash bo&#x27;yicha kamida 6 oy tajriba\n— Instagram va YouTube&#x27;ni chuqur bilish\n— Ssenariy yozish va ekspert bilan ishlay olish\n— Portfolio (o&#x27;zingiz yuritgan akkaunt/kanal havolasi)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Kontent meyker (Instagram + YouTube, shaxsiy brend) kerak",
+   "salary": "5 000 000 dan 8 000 000 gacha (fiks + KPI)"
+  },
+  {
+   "at": "2026-12-17T12:20:00+05:00",
+   "src": "kasbim_uz/11256",
+   "fp": "02defdb5f27317084b829881820d08ea",
+   "html": "<b>❗️ Adminstrator kerak</b>\n\n— <b>Korxona</b>: Germaniya live\n— <b>Manzil</b>: Toshken shahar . Mirobod tumani , Afrosiyob 6\n— <b>Ish grafigi</b>: 1-смена: 09:00–18:00\n— <b>Oylik maosh</b>: 3 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: +998950249424\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Adminstrator kerak",
+   "salary": "3 000 000 dan 8 000 000 gacha"
+  },
+  {
+   "at": "2026-12-17T15:40:00+05:00",
+   "src": "rizqimuz/10734",
+   "fp": "ff5c5e8c6da24f389a5a4a8062190008",
+   "html": "<b>❗️ Administrator kerak</b>\n\n— <b>Korxona</b>: Blitz nemis tili o‘quv markazi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 3 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Blitz_ish_bot\n\n<b>🔻</b> <b>Talablar</b>:\n— 18–22 yosh oralig‘idagi yigitlar.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Administrator kerak",
+   "salary": "3 000 000 dan 6 000 000 gacha"
+  },
+  {
+   "at": "2026-12-17T19:00:00+05:00",
+   "src": "kasbim_uz/11251",
+   "fp": "e789d06387de5143854878e3e1f6bce8",
+   "html": "<b>❗️ Administrator (Qizlar) kerak</b>\n\n— <b>Korxona</b>: Mudarris Akademiyasi\n— <b>Manzil</b>: Toshkent shahri, Olmazor tumani, Beruniy metro bekati yaqinida\n— <b>Ish grafigi</b>: 6/1, 09:00 18:00\n— <b>Oylik maosh</b>: 3 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @MudarrisHR_bot\n\n<b>🔻</b> <b>Talablar</b>:\n— Yosh 20-25\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Administrator (Qizlar) kerak",
+   "salary": "3 000 000 dan 6 000 000 gacha"
+  }
+ ],
+ "queue_date": "2026-12-17",
  "last_sent": "2026-12-16T17:20:12.210640+05:00",
  "history": [
-  {
-   "at": "2026-12-02T10:07:13.907266+05:00",
-   "title": "ROP kerak",
-   "src": "rizqimuz/10636",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-02T12:38:58.885600+05:00",
-   "title": "Marketolog kerak",
-   "src": "rizqimuz/10640",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-02T15:14:10.365402+05:00",
-   "title": "SMM menejer kerak",
-   "src": "marketingdaishla/2112",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-02T17:33:41.354614+05:00",
-   "title": "Mobilograf kerak",
-   "src": "rizqimuz/10638",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-02T19:57:04.735026+05:00",
-   "title": "Pochemuchka o‘qituvchisi (Rus sinflar uchun) kerak",
-   "src": "kasbim_uz/11186",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-03T11:23:19.180126+05:00",
    "title": "RUS TILI O'QUVCHISI kerak",
@@ -598,40 +591,7 @@
   "5d5a27911bc4ad04"
  ],
  "rebuild_done": "1797370042590",
- "next_queue": [
-  {
-   "at": "2026-12-17T09:00:00+05:00",
-   "src": "marketingdaishla/2142",
-   "fp": "6bc5a0bff2991a176f64a8bb6d56901a",
-   "html": "<b>❗️ Kontent meyker (Instagram + YouTube, shaxsiy brend) kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Yunusobod tumani, 18-kvartal\n— <b>Oylik maosh</b>: 5 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: +998956608881\n— <b>Telegram</b>: @mirjaxonmjrzayev\n\n<b>🔻</b> <b>Talablar</b>:\n— Shaxsiy brend/ekspert bilan ishlash bo&#x27;yicha kamida 6 oy tajriba\n— Instagram va YouTube&#x27;ni chuqur bilish\n— Ssenariy yozish va ekspert bilan ishlay olish\n— Portfolio (o&#x27;zingiz yuritgan akkaunt/kanal havolasi)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Kontent meyker (Instagram + YouTube, shaxsiy brend) kerak",
-   "salary": "5 000 000 dan 8 000 000 gacha (fiks + KPI)"
-  },
-  {
-   "at": "2026-12-17T12:20:00+05:00",
-   "src": "kasbim_uz/11256",
-   "fp": "02defdb5f27317084b829881820d08ea",
-   "html": "<b>❗️ Adminstrator kerak</b>\n\n— <b>Korxona</b>: Germaniya live\n— <b>Manzil</b>: Toshken shahar . Mirobod tumani , Afrosiyob 6\n— <b>Ish grafigi</b>: 1-смена: 09:00–18:00\n— <b>Oylik maosh</b>: 3 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: +998950249424\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Adminstrator kerak",
-   "salary": "3 000 000 dan 8 000 000 gacha"
-  },
-  {
-   "at": "2026-12-17T15:40:00+05:00",
-   "src": "rizqimuz/10734",
-   "fp": "ff5c5e8c6da24f389a5a4a8062190008",
-   "html": "<b>❗️ Administrator kerak</b>\n\n— <b>Korxona</b>: Blitz nemis tili o‘quv markazi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 3 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Blitz_ish_bot\n\n<b>🔻</b> <b>Talablar</b>:\n— 18–22 yosh oralig‘idagi yigitlar.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Administrator kerak",
-   "salary": "3 000 000 dan 6 000 000 gacha"
-  },
-  {
-   "at": "2026-12-17T19:00:00+05:00",
-   "src": "kasbim_uz/11251",
-   "fp": "e789d06387de5143854878e3e1f6bce8",
-   "html": "<b>❗️ Administrator (Qizlar) kerak</b>\n\n— <b>Korxona</b>: Mudarris Akademiyasi\n— <b>Manzil</b>: Toshkent shahri, Olmazor tumani, Beruniy metro bekati yaqinida\n— <b>Ish grafigi</b>: 6/1, 09:00 18:00\n— <b>Oylik maosh</b>: 3 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @MudarrisHR_bot\n\n<b>🔻</b> <b>Talablar</b>:\n— Yosh 20-25\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Administrator (Qizlar) kerak",
-   "salary": "3 000 000 dan 6 000 000 gacha"
-  }
- ],
- "next_date": "2026-12-17",
+ "next_queue": [],
+ "next_date": null,
  "tomorrow_done": "1797431080912"
 }
