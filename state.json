@@ -65,17 +65,10 @@
   "c4ac5b90df8e517bf3dece68500e45eb": "2026-12-16",
   "5d5a27911bc4ad04900f88f4e15430f3": "2026-12-16",
   "c4cafb6e0e0bba580b33ed8f8345e4f4": "2026-12-16",
-  "6bc5a0bff2991a176f64a8bb6d56901a": "2026-12-17"
+  "6bc5a0bff2991a176f64a8bb6d56901a": "2026-12-17",
+  "02defdb5f27317084b829881820d08ea": "2026-12-17"
  },
  "queue": [
-  {
-   "at": "2026-12-17T12:20:00+05:00",
-   "src": "kasbim_uz/11256",
-   "fp": "02defdb5f27317084b829881820d08ea",
-   "html": "<b>❗️ Adminstrator kerak</b>\n\n— <b>Korxona</b>: Germaniya live\n— <b>Manzil</b>: Toshken shahar . Mirobod tumani , Afrosiyob 6\n— <b>Ish grafigi</b>: 1-смена: 09:00–18:00\n— <b>Oylik maosh</b>: 3 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: +998950249424\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Adminstrator kerak",
-   "salary": "3 000 000 dan 8 000 000 gacha"
-  },
   {
    "at": "2026-12-17T15:40:00+05:00",
    "src": "rizqimuz/10734",
@@ -94,7 +87,7 @@
   }
  ],
  "queue_date": "2026-12-17",
- "last_sent": "2026-12-17T09:27:09.651596+05:00",
+ "last_sent": "2026-12-17T10:30:04.531608+05:00",
  "history": [
   {
    "at": "2026-12-03T11:23:19.180126+05:00",
@@ -557,6 +550,13 @@
    "src": "marketingdaishla/2142",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-17T10:30:04.531608+05:00",
+   "title": "Adminstrator kerak",
+   "src": "kasbim_uz/11256",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -589,7 +589,8 @@
   "01eaab466d705e57",
   "6b598960a0491705",
   "5d5a27911bc4ad04",
-  "6bc5a0bff2991a17"
+  "6bc5a0bff2991a17",
+  "02defdb5f2731708"
  ],
  "rebuild_done": "1797370042590",
  "next_queue": [],
