@@ -68,11 +68,12 @@
   "bbc3a9bd6ee5344ed13ef13bfb2821e4": "2026-12-18",
   "a9e75f78284c9a36a76759e404a62915": "2026-12-18",
   "8b0f49602795c94f381523161082cc84": "2026-12-18",
-  "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18"
+  "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18",
+  "98fe0a278794ca6df86fc7721d37c487": "2026-12-18"
  },
  "queue": [],
  "queue_date": "2026-12-18",
- "last_sent": "2026-12-18T16:19:51.423614+05:00",
+ "last_sent": "2026-12-18T21:25:06.515516+05:00",
  "history": [
   {
    "at": "2026-12-04T10:15:15.217371+05:00",
@@ -556,6 +557,13 @@
    "src": "rizqimuz/10742",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-18T21:25:06.515516+05:00",
+   "title": "Videograf kerak",
+   "src": "rizqimuz/10753",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -595,18 +603,11 @@
   "bbc3a9bd6ee5344e",
   "a9e75f78284c9a36",
   "8b0f49602795c94f",
-  "0351a395e4d825ac"
+  "0351a395e4d825ac",
+  "98fe0a278794ca6d"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [
-  {
-   "at": "2026-12-19T09:00:00+05:00",
-   "src": "rizqimuz/10753",
-   "fp": "98fe0a278794ca6df86fc7721d37c487",
-   "html": "<b>❗️ Videograf kerak</b>\n\n— <b>Korxona</b>: Ta’lim loyihasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998508861944\n— <b>Telegram</b>: @behru_zssem\n\n<b>🔻</b> <b>Talablar</b>:\n— Offline (In-house) ishlay olish\n— professional video syomka ko‘nikmalariga ega bo‘lish. Video montajni bilish qo‘shimcha afzallik beradi.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videograf kerak",
-   "salary": "6 000 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-19T11:30:00+05:00",
    "src": "rizqimuz/10754",
