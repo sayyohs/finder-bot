@@ -63,17 +63,10 @@
   "6bc5a0bff2991a176f64a8bb6d56901a": "2026-12-17",
   "02defdb5f27317084b829881820d08ea": "2026-12-17",
   "ff5c5e8c6da24f389a5a4a8062190008": "2026-12-17",
-  "e789d06387de5143854878e3e1f6bce8": "2026-12-17"
+  "e789d06387de5143854878e3e1f6bce8": "2026-12-17",
+  "97d4911b6fb3325c371bf0d552d05862": "2026-12-18"
  },
  "queue": [
-  {
-   "at": "2026-12-18T09:20:00+05:00",
-   "src": "rizqimuz/10740",
-   "fp": "97d4911b6fb3325c371bf0d552d05862",
-   "html": "<b>❗️ Videograf kerak</b>\n\n— <b>Korxona</b>: Grand Medical klinikasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 8 000 000 dan yuqori (ofisda, full-time)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @shohruxsultonov\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamerada video tasvirga olishni bilish\n— klinikaga o‘z vaqtida kelish\n— Yunusobod tumani yoki atroflarida yashash\n— to‘liq grafikda ishlay olish. Faqat syomka qilish talab etiladi, montaj uchun alohida xodim mavjud.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videograf kerak",
-   "salary": "8 000 000 dan yuqori (ofisda, full-time)"
-  },
   {
    "at": "2026-12-18T11:45:00+05:00",
    "src": "kasbim_uz/11258",
@@ -108,7 +101,7 @@
   }
  ],
  "queue_date": "2026-12-18",
- "last_sent": "2026-12-17T19:33:13.950293+05:00",
+ "last_sent": "2026-12-18T09:16:41.062136+05:00",
  "history": [
   {
    "at": "2026-12-04T10:15:15.217371+05:00",
@@ -557,6 +550,13 @@
    "src": "kasbim_uz/11251",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-18T09:16:41.062136+05:00",
+   "title": "Videograf kerak",
+   "src": "rizqimuz/10740",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -591,7 +591,8 @@
   "5d5a27911bc4ad04",
   "6bc5a0bff2991a17",
   "02defdb5f2731708",
-  "ff5c5e8c6da24f38"
+  "ff5c5e8c6da24f38",
+  "97d4911b6fb3325c"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
