@@ -66,17 +66,10 @@
   "e789d06387de5143854878e3e1f6bce8": "2026-12-17",
   "97d4911b6fb3325c371bf0d552d05862": "2026-12-18",
   "bbc3a9bd6ee5344ed13ef13bfb2821e4": "2026-12-18",
-  "a9e75f78284c9a36a76759e404a62915": "2026-12-18"
+  "a9e75f78284c9a36a76759e404a62915": "2026-12-18",
+  "8b0f49602795c94f381523161082cc84": "2026-12-18"
  },
  "queue": [
-  {
-   "at": "2026-12-18T16:35:00+05:00",
-   "src": "rizqimuz/10745",
-   "fp": "8b0f49602795c94f381523161082cc84",
-   "html": "<b>❗️ Videomaker kerak</b>\n\n— <b>Korxona</b>: Kalibr nashriyoti\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Ruxshona_1703\n\n<b>🔻</b> <b>Talablar</b>:\n— Video suratga olish bo‘yicha tajriba, kadr va kompozitsiyani his qilish, kreativ fikrlash, zamonaviy video formatlar va trendlarni tushunish, montaj dasturlarida ishlay olish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videomaker kerak",
-   "salary": "5 000 000 dan 6 000 000 gacha"
-  },
   {
    "at": "2026-12-18T19:00:00+05:00",
    "src": "rizqimuz/10742",
@@ -87,7 +80,7 @@
   }
  ],
  "queue_date": "2026-12-18",
- "last_sent": "2026-12-18T12:22:15.019105+05:00",
+ "last_sent": "2026-12-18T14:10:10.761252+05:00",
  "history": [
   {
    "at": "2026-12-04T10:15:15.217371+05:00",
@@ -557,6 +550,13 @@
    "src": "rizqimuz/10739",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-18T14:10:10.761252+05:00",
+   "title": "Videomaker kerak",
+   "src": "rizqimuz/10745",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -594,7 +594,8 @@
   "ff5c5e8c6da24f38",
   "97d4911b6fb3325c",
   "bbc3a9bd6ee5344e",
-  "a9e75f78284c9a36"
+  "a9e75f78284c9a36",
+  "8b0f49602795c94f"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
