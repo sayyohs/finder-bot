@@ -67,20 +67,12 @@
   "97d4911b6fb3325c371bf0d552d05862": "2026-12-18",
   "bbc3a9bd6ee5344ed13ef13bfb2821e4": "2026-12-18",
   "a9e75f78284c9a36a76759e404a62915": "2026-12-18",
-  "8b0f49602795c94f381523161082cc84": "2026-12-18"
+  "8b0f49602795c94f381523161082cc84": "2026-12-18",
+  "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18"
  },
- "queue": [
-  {
-   "at": "2026-12-18T19:00:00+05:00",
-   "src": "rizqimuz/10742",
-   "fp": "0351a395e4d825ac25657ebb8beffbf4",
-   "html": "<b>❗️ Grafik dizayner kerak</b>\n\n— <b>Korxona</b>: IT bazar\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: 981265000\n— <b>Telegram</b>: @thexizr\n\n<b>🔻</b> <b>Talablar</b>:\n— Yosh 18-30 yoshgacha. 4+ yil ish tajriba va kreativlik. Ishga ma’suliyat bilan yondashish. Tartib etika estetikaga rioya qilish. Portfoliosi yaxshi bo’lishi kerak.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Grafik dizayner kerak",
-   "salary": "4 000 000 dan 6 000 000 gacha"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-18",
- "last_sent": "2026-12-18T14:10:10.761252+05:00",
+ "last_sent": "2026-12-18T16:19:51.423614+05:00",
  "history": [
   {
    "at": "2026-12-04T10:15:15.217371+05:00",
@@ -557,6 +549,13 @@
    "src": "rizqimuz/10745",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-18T16:19:51.423614+05:00",
+   "title": "Grafik dizayner kerak",
+   "src": "rizqimuz/10742",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -595,7 +594,8 @@
   "97d4911b6fb3325c",
   "bbc3a9bd6ee5344e",
   "a9e75f78284c9a36",
-  "8b0f49602795c94f"
+  "8b0f49602795c94f",
+  "0351a395e4d825ac"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
