@@ -1,10 +1,5 @@
 {
  "posted": {
-  "924dd53a8697151b47632e3a95f3fa5e": "2026-12-04",
-  "85794abe08dd0a7afecb6bec73d86ebb": "2026-12-04",
-  "bc68ec4cedabbc7c71ed1ea80cee9ca9": "2026-12-04",
-  "5ab3aedfcd46f5e6a9d1420923513a78": "2026-12-04",
-  "5e7e40cc724445df046c6e30d963fbb4": "2026-12-04",
   "54e2007e2774f01d0a6d5987c9689b79": "2026-12-05",
   "0b94401390f05ca49e67222dc000fd17": "2026-12-05",
   "3afee4b964895f0098f3af9c5da17c85": "2026-12-05",
@@ -71,45 +66,43 @@
   "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18",
   "98fe0a278794ca6df86fc7721d37c487": "2026-12-18"
  },
- "queue": [],
- "queue_date": "2026-12-18",
+ "queue": [
+  {
+   "at": "2026-12-19T11:30:00+05:00",
+   "src": "rizqimuz/10754",
+   "fp": "ec7c73ce154c488d8110cd1a28a0208e",
+   "html": "<b>❗️ Videomontajyor kerak</b>\n\n— <b>Korxona</b>: Ta’lim loyihasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998508861944\n— <b>Telegram</b>: @behru_zssem\n\n<b>🔻</b> <b>Talablar</b>:\n— Offline (In-house) ishlay olish\n— professional video montaj ko‘nikmalariga ega bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Videomontajyor kerak",
+   "salary": "6 000 000 dan 12 000 000 gacha"
+  },
+  {
+   "at": "2026-12-19T14:00:00+05:00",
+   "src": "rizqimuz/10752",
+   "fp": "15f32b44874a02a22f00f13028800b2c",
+   "html": "<b>❗️ Kontent maker kerak</b>\n\n— <b>Korxona</b>: Lama nashriyoti;\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: +998940252512\n— <b>Telegram</b>: @perfectojon\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik tajribasi bo’lishi\n— Yuqori prosmotrli videolar qilgan bo’lishi\n— Mas’uliyatli va intizomli bo‘lishi\n— Tashabbuskor bo’lishi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Kontent maker kerak",
+   "salary": "6 000 000 dan 8 000 000 gacha (fiks + KPI)"
+  },
+  {
+   "at": "2026-12-19T16:30:00+05:00",
+   "src": "rizqimuz/10743",
+   "fp": "0748b015e88ddd53020ea92b578859e7",
+   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Kalibr nashriyoti\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Ruxshona_1703\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida tajriba, kontent reja tuzish, kreativ g‘oyalar ishlab chiqish, matn yozish, Instagram algoritmlari va trendlarini tushunish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM menejer kerak",
+   "salary": "5 000 000"
+  },
+  {
+   "at": "2026-12-19T19:00:00+05:00",
+   "src": "rizqimuz/10744",
+   "fp": "2c607c86850e9235ace4b8e8088ebabb",
+   "html": "<b>❗️ Grafik dizayner kerak</b>\n\n— <b>Korxona</b>: Kalibr nashriyoti\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Ruxshona_1703\n\n<b>🔻</b> <b>Talablar</b>:\n— Grafik dizayn sohasida tajriba, Adobe Photoshop, Illustrator yoki boshqa dizayn dasturlarida ishlay olish, kreativ fikrlash, kompozitsiya va ranglar uyg‘unligini tushunish, mas’uliyatli bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Grafik dizayner kerak",
+   "salary": "4 000 000"
+  }
+ ],
+ "queue_date": "2026-12-19",
  "last_sent": "2026-12-18T21:25:06.515516+05:00",
  "history": [
-  {
-   "at": "2026-12-04T10:15:15.217371+05:00",
-   "title": "Content manager kerak",
-   "src": "rizqimuz/10652",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-04T12:23:44.591397+05:00",
-   "title": "Оператор УФ-принтера / Дизайнер kerak",
-   "src": "kasbim_uz/11198",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-04T12:24:32.448710+05:00",
-   "title": "Neymer kerak",
-   "src": "rizqimuz/10655",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-04T16:34:08.431871+05:00",
-   "title": "Торговый представитель kerak",
-   "src": "kasbim_uz/11196",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-04T20:11:45.732212+05:00",
-   "title": "SMM mutaxassisi kerak",
-   "src": "kasbim_uz/11197",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-05T09:08:29.657989+05:00",
    "title": "Kontent meyker kerak",
@@ -607,40 +600,7 @@
   "98fe0a278794ca6d"
  ],
  "rebuild_done": "1797567319729",
- "next_queue": [
-  {
-   "at": "2026-12-19T11:30:00+05:00",
-   "src": "rizqimuz/10754",
-   "fp": "ec7c73ce154c488d8110cd1a28a0208e",
-   "html": "<b>❗️ Videomontajyor kerak</b>\n\n— <b>Korxona</b>: Ta’lim loyihasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998508861944\n— <b>Telegram</b>: @behru_zssem\n\n<b>🔻</b> <b>Talablar</b>:\n— Offline (In-house) ishlay olish\n— professional video montaj ko‘nikmalariga ega bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videomontajyor kerak",
-   "salary": "6 000 000 dan 12 000 000 gacha"
-  },
-  {
-   "at": "2026-12-19T14:00:00+05:00",
-   "src": "rizqimuz/10752",
-   "fp": "15f32b44874a02a22f00f13028800b2c",
-   "html": "<b>❗️ Kontent maker kerak</b>\n\n— <b>Korxona</b>: Lama nashriyoti;\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: +998940252512\n— <b>Telegram</b>: @perfectojon\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik tajribasi bo’lishi\n— Yuqori prosmotrli videolar qilgan bo’lishi\n— Mas’uliyatli va intizomli bo‘lishi\n— Tashabbuskor bo’lishi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Kontent maker kerak",
-   "salary": "6 000 000 dan 8 000 000 gacha (fiks + KPI)"
-  },
-  {
-   "at": "2026-12-19T16:30:00+05:00",
-   "src": "rizqimuz/10743",
-   "fp": "0748b015e88ddd53020ea92b578859e7",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Kalibr nashriyoti\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Ruxshona_1703\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida tajriba, kontent reja tuzish, kreativ g‘oyalar ishlab chiqish, matn yozish, Instagram algoritmlari va trendlarini tushunish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "5 000 000"
-  },
-  {
-   "at": "2026-12-19T19:00:00+05:00",
-   "src": "rizqimuz/10744",
-   "fp": "2c607c86850e9235ace4b8e8088ebabb",
-   "html": "<b>❗️ Grafik dizayner kerak</b>\n\n— <b>Korxona</b>: Kalibr nashriyoti\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Ruxshona_1703\n\n<b>🔻</b> <b>Talablar</b>:\n— Grafik dizayn sohasida tajriba, Adobe Photoshop, Illustrator yoki boshqa dizayn dasturlarida ishlay olish, kreativ fikrlash, kompozitsiya va ranglar uyg‘unligini tushunish, mas’uliyatli bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Grafik dizayner kerak",
-   "salary": "4 000 000"
-  }
- ],
- "next_date": "2026-12-19",
+ "next_queue": [],
+ "next_date": null,
  "tomorrow_done": "1797610926660"
 }
