@@ -65,17 +65,10 @@
   "ff5c5e8c6da24f389a5a4a8062190008": "2026-12-17",
   "e789d06387de5143854878e3e1f6bce8": "2026-12-17",
   "97d4911b6fb3325c371bf0d552d05862": "2026-12-18",
-  "bbc3a9bd6ee5344ed13ef13bfb2821e4": "2026-12-18"
+  "bbc3a9bd6ee5344ed13ef13bfb2821e4": "2026-12-18",
+  "a9e75f78284c9a36a76759e404a62915": "2026-12-18"
  },
  "queue": [
-  {
-   "at": "2026-12-18T14:10:00+05:00",
-   "src": "rizqimuz/10739",
-   "fp": "a9e75f78284c9a36a76759e404a62915",
-   "html": "<b>❗️ Proekt menejer kerak</b>\n\n— <b>Korxona</b>: Milliy Marketing Agency\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan yuqori\n— <b>Telefon</b>: +998910077770\n— <b>Telegram</b>: @Olimjon_Azamov\n\n<b>🔻</b> <b>Talablar</b>:\n— Ish tajribasiga ega, mas’uliyatli bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Proekt menejer kerak",
-   "salary": "7 000 000 dan yuqori"
-  },
   {
    "at": "2026-12-18T16:35:00+05:00",
    "src": "rizqimuz/10745",
@@ -94,7 +87,7 @@
   }
  ],
  "queue_date": "2026-12-18",
- "last_sent": "2026-12-18T10:22:17.520529+05:00",
+ "last_sent": "2026-12-18T12:22:15.019105+05:00",
  "history": [
   {
    "at": "2026-12-04T10:15:15.217371+05:00",
@@ -557,6 +550,13 @@
    "src": "kasbim_uz/11258",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-18T12:22:15.019105+05:00",
+   "title": "Proekt menejer kerak",
+   "src": "rizqimuz/10739",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -593,7 +593,8 @@
   "02defdb5f2731708",
   "ff5c5e8c6da24f38",
   "97d4911b6fb3325c",
-  "bbc3a9bd6ee5344e"
+  "bbc3a9bd6ee5344e",
+  "a9e75f78284c9a36"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
