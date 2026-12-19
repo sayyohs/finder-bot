@@ -66,17 +66,10 @@
   "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18",
   "98fe0a278794ca6df86fc7721d37c487": "2026-12-18",
   "ec7c73ce154c488d8110cd1a28a0208e": "2026-12-19",
-  "15f32b44874a02a22f00f13028800b2c": "2026-12-19"
+  "15f32b44874a02a22f00f13028800b2c": "2026-12-19",
+  "0748b015e88ddd53020ea92b578859e7": "2026-12-19"
  },
  "queue": [
-  {
-   "at": "2026-12-19T16:30:00+05:00",
-   "src": "rizqimuz/10743",
-   "fp": "0748b015e88ddd53020ea92b578859e7",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Kalibr nashriyoti\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Ruxshona_1703\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida tajriba, kontent reja tuzish, kreativ g‘oyalar ishlab chiqish, matn yozish, Instagram algoritmlari va trendlarini tushunish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "5 000 000"
-  },
   {
    "at": "2026-12-19T19:00:00+05:00",
    "src": "rizqimuz/10744",
@@ -87,7 +80,7 @@
   }
  ],
  "queue_date": "2026-12-19",
- "last_sent": "2026-12-19T16:04:31.177631+05:00",
+ "last_sent": "2026-12-19T17:06:18.157439+05:00",
  "history": [
   {
    "at": "2026-12-05T09:08:29.657989+05:00",
@@ -557,6 +550,13 @@
    "src": "rizqimuz/10752",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-19T17:06:18.157439+05:00",
+   "title": "SMM menejer kerak",
+   "src": "rizqimuz/10743",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -598,7 +598,8 @@
   "8b0f49602795c94f",
   "0351a395e4d825ac",
   "98fe0a278794ca6d",
-  "ec7c73ce154c488d"
+  "ec7c73ce154c488d",
+  "0748b015e88ddd53"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
