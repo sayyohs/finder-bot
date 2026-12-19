@@ -1,10 +1,5 @@
 {
  "posted": {
-  "54e2007e2774f01d0a6d5987c9689b79": "2026-12-05",
-  "0b94401390f05ca49e67222dc000fd17": "2026-12-05",
-  "3afee4b964895f0098f3af9c5da17c85": "2026-12-05",
-  "831e5d5ec94262b68b2ff6e97cd50181": "2026-12-05",
-  "366c39b775f2e3c37e1681332df6a5e6": "2026-12-05",
   "9321079489c4fa1bad82c6c6c1bbe484": "2026-12-06",
   "5e46f17362d0e85b905ca2ef832f5434": "2026-12-06",
   "a2102d4610c02c5255a970ccedbde3cd": "2026-12-06",
@@ -68,47 +63,39 @@
   "ec7c73ce154c488d8110cd1a28a0208e": "2026-12-19",
   "15f32b44874a02a22f00f13028800b2c": "2026-12-19",
   "0748b015e88ddd53020ea92b578859e7": "2026-12-19",
-  "2c607c86850e9235ace4b8e8088ebabb": "2026-12-19"
+  "2c607c86850e9235ace4b8e8088ebabb": "2026-12-19",
+  "6e33c694c482ba838ece53686d798fc4": "2026-12-20",
+  "290a40bf53a5fbe0aa223a0db0ef5a49": "2026-12-20"
  },
- "queue": [],
- "queue_date": "2026-12-19",
+ "queue": [
+  {
+   "at": "2026-12-20T09:00:00+05:00",
+   "src": "click_jobs/1850",
+   "fp": "902cca3ac29ab81a6d61ba5ab6accb7a",
+   "html": "<b>❗️ Prompt Engineering Mentori kerak</b>\n\n— <b>Korxona</b>: Najot Ta&#x27;lim\n— <b>Manzil</b>: Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 14 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Prompt Engineering bo‘yicha amaliy bilim va tajriba;\n— AI platformalaridan professional darajada foydalana olish;\n— Samarali promptlar yaratish ko‘nikmasi;\n— O‘quvchilarga generativ AI vositalaridan foydalanishni o‘rgatish;\n— Kitob xarid qilish uchun maxsus chegirmalar;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Prompt Engineering Mentori kerak",
+   "salary": "7 000 000 dan 14 000 000 gacha"
+  },
+  {
+   "at": "2026-12-20T11:30:00+05:00",
+   "src": "marketingdaishla/2144",
+   "fp": "42349df29ce0fa34edfb17c9d8c39b8b",
+   "html": "<b>❗️ Targetolog kerak</b>\n\n— <b>Manzil</b>: Chilonzor tumani, Novza metro bekati yaqinida\n— <b>Ish grafigi</b>: 10:00–18:00\n— <b>Oylik maosh</b>: 7 000 000 dan 12 000 000 gacha (tajribaga qarab kelishamiz)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Muhammadali_Xudayberdiyev\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing sohasida kamida 1 yillik tajriba\n— Performance marketingni yaxshi tushunish\n— Ssenariy va kopirayting bilan ishlay olish\n— Tashabbuskorlik va mas’uliyat\n— Natijaga yo‘naltirilganlik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Targetolog kerak",
+   "salary": "7 000 000 dan 12 000 000 gacha (tajribaga qarab kelishamiz)"
+  },
+  {
+   "at": "2026-12-20T14:00:00+05:00",
+   "src": "rizqimuz/10757",
+   "fp": "0807a50edda0727590fa4b91d0ea0e96",
+   "html": "<b>❗️ Professional mantajor qidirilmoqda! (online) kerak</b>\n\n— <b>Korxona</b>: FULFIL MCHJ\n— <b>Oylik maosh</b>: Video donasiga gaplashilinadi (+,-, $1000 gacha oylik )\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mamatov05\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Professional mantajor qidirilmoqda! (online) kerak",
+   "salary": "Video donasiga gaplashilinadi (+,-, $1000 gacha oylik )"
+  }
+ ],
+ "queue_date": "2026-12-20",
  "last_sent": "2026-12-19T17:58:45.978321+05:00",
  "history": [
-  {
-   "at": "2026-12-05T09:08:29.657989+05:00",
-   "title": "Kontent meyker kerak",
-   "src": "kasbim_uz/11203",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-05T12:51:04.525739+05:00",
-   "title": "SMM menejeri kerak",
-   "src": "rizqimuz/10662",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-05T14:40:15.755465+05:00",
-   "title": "SMM menejer kerak",
-   "src": "rizqimuz/10664",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-05T16:40:31.360024+05:00",
-   "title": "Kiberxavfsizlik Mentor va yordamchi ustoz kerak",
-   "src": "click_jobs/1844",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-05T19:52:36.968148+05:00",
-   "title": "Contentmaker+Brandface (o'g'il bola) kerak",
-   "src": "kasbim_uz/11201",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-06T09:39:42.431292+05:00",
    "title": "Call Operator kerak",
@@ -556,6 +543,20 @@
    "src": "rizqimuz/10744",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-20T00:25:11.281591+05:00",
+   "title": "SMM menejer kerak",
+   "src": "rizqimuz/10755",
+   "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-20T00:25:11.281591+05:00",
+   "title": "📣 Kontent meyker kerak",
+   "src": "marketing_vakansiya/655",
+   "status": "skipped",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -602,48 +603,7 @@
   "2c607c86850e9235"
  ],
  "rebuild_done": "1797567319729",
- "next_queue": [
-  {
-   "at": "2026-12-20T09:00:00+05:00",
-   "src": "click_jobs/1850",
-   "fp": "902cca3ac29ab81a6d61ba5ab6accb7a",
-   "html": "<b>❗️ Prompt Engineering Mentori kerak</b>\n\n— <b>Korxona</b>: Najot Ta&#x27;lim\n— <b>Manzil</b>: Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 14 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Prompt Engineering bo‘yicha amaliy bilim va tajriba;\n— AI platformalaridan professional darajada foydalana olish;\n— Samarali promptlar yaratish ko‘nikmasi;\n— O‘quvchilarga generativ AI vositalaridan foydalanishni o‘rgatish;\n— Kitob xarid qilish uchun maxsus chegirmalar;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Prompt Engineering Mentori kerak",
-   "salary": "7 000 000 dan 14 000 000 gacha"
-  },
-  {
-   "at": "2026-12-20T11:30:00+05:00",
-   "src": "marketingdaishla/2144",
-   "fp": "42349df29ce0fa34edfb17c9d8c39b8b",
-   "html": "<b>❗️ Targetolog kerak</b>\n\n— <b>Manzil</b>: Chilonzor tumani, Novza metro bekati yaqinida\n— <b>Ish grafigi</b>: 10:00–18:00\n— <b>Oylik maosh</b>: 7 000 000 dan 12 000 000 gacha (tajribaga qarab kelishamiz)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Muhammadali_Xudayberdiyev\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing sohasida kamida 1 yillik tajriba\n— Performance marketingni yaxshi tushunish\n— Ssenariy va kopirayting bilan ishlay olish\n— Tashabbuskorlik va mas’uliyat\n— Natijaga yo‘naltirilganlik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Targetolog kerak",
-   "salary": "7 000 000 dan 12 000 000 gacha (tajribaga qarab kelishamiz)"
-  },
-  {
-   "at": "2026-12-20T14:00:00+05:00",
-   "src": "rizqimuz/10757",
-   "fp": "0807a50edda0727590fa4b91d0ea0e96",
-   "html": "<b>❗️ Professional mantajor qidirilmoqda! (online) kerak</b>\n\n— <b>Korxona</b>: FULFIL MCHJ\n— <b>Oylik maosh</b>: Video donasiga gaplashilinadi (+,-, $1000 gacha oylik )\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mamatov05\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Professional mantajor qidirilmoqda! (online) kerak",
-   "salary": "Video donasiga gaplashilinadi (+,-, $1000 gacha oylik )"
-  },
-  {
-   "at": "2026-12-20T16:30:00+05:00",
-   "src": "rizqimuz/10755",
-   "fp": "6e33c694c482ba838ece53686d798fc4",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Romi Marketing Agency\n— <b>Manzil</b>: Oybek metro\n— <b>Oylik maosh</b>: 7 000 000 dan 10 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— 19 yoshdan katta bo‘lishi va 1 yildan ortiq real ish tajribasi  bo’lishi shart! Kreativ fikrlaydigan va masulyatli bo’lishi shart\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "7 000 000 dan 10 000 000 gacha"
-  },
-  {
-   "at": "2026-12-20T19:00:00+05:00",
-   "src": "marketing_vakansiya/655",
-   "fp": "290a40bf53a5fbe0aa223a0db0ef5a49",
-   "html": "<b>❗️ 📣 Kontent meyker kerak</b>\n\n— <b>Manzil</b>: Manzil:Toshkent shahri, Yunusobod,\n— <b>Ish grafigi</b>: oflayn grafik asosida\n— <b>Oylik maosh</b>: 5 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Shaxsiy brend/ekspert bilan ishlash tajribasi, kamida 6 oy\n— Instagram va YouTube&#x27;ni chuqur bilish\n— Ssenariy yozish va ekspert bilan ishlay olish\n— Portfolio (o&#x27;zingiz yuritgan akkaunt/kanal\n— Bog&#x27;lanish uchun:\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "📣 Kontent meyker kerak",
-   "salary": "5 000 000 dan 8 000 000 gacha (fiks + KPI)"
-  }
- ],
- "next_date": "2026-12-20",
+ "next_queue": [],
+ "next_date": null,
  "tomorrow_done": "1797704595317"
 }
