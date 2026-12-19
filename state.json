@@ -65,17 +65,10 @@
   "8b0f49602795c94f381523161082cc84": "2026-12-18",
   "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18",
   "98fe0a278794ca6df86fc7721d37c487": "2026-12-18",
-  "ec7c73ce154c488d8110cd1a28a0208e": "2026-12-19"
+  "ec7c73ce154c488d8110cd1a28a0208e": "2026-12-19",
+  "15f32b44874a02a22f00f13028800b2c": "2026-12-19"
  },
  "queue": [
-  {
-   "at": "2026-12-19T14:00:00+05:00",
-   "src": "rizqimuz/10752",
-   "fp": "15f32b44874a02a22f00f13028800b2c",
-   "html": "<b>❗️ Kontent maker kerak</b>\n\n— <b>Korxona</b>: Lama nashriyoti;\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: +998940252512\n— <b>Telegram</b>: @perfectojon\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik tajribasi bo’lishi\n— Yuqori prosmotrli videolar qilgan bo’lishi\n— Mas’uliyatli va intizomli bo‘lishi\n— Tashabbuskor bo’lishi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Kontent maker kerak",
-   "salary": "6 000 000 dan 8 000 000 gacha (fiks + KPI)"
-  },
   {
    "at": "2026-12-19T16:30:00+05:00",
    "src": "rizqimuz/10743",
@@ -94,7 +87,7 @@
   }
  ],
  "queue_date": "2026-12-19",
- "last_sent": "2026-12-19T12:02:53.082805+05:00",
+ "last_sent": "2026-12-19T16:04:31.177631+05:00",
  "history": [
   {
    "at": "2026-12-05T09:08:29.657989+05:00",
@@ -555,6 +548,13 @@
    "at": "2026-12-19T12:02:53.082805+05:00",
    "title": "Videomontajyor kerak",
    "src": "rizqimuz/10754",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-19T16:04:31.177631+05:00",
+   "title": "Kontent maker kerak",
+   "src": "rizqimuz/10752",
    "status": "sent",
    "kind": "auto"
   }
