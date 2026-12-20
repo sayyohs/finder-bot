@@ -66,17 +66,10 @@
   "2c607c86850e9235ace4b8e8088ebabb": "2026-12-19",
   "6e33c694c482ba838ece53686d798fc4": "2026-12-20",
   "290a40bf53a5fbe0aa223a0db0ef5a49": "2026-12-20",
-  "902cca3ac29ab81a6d61ba5ab6accb7a": "2026-12-20"
+  "902cca3ac29ab81a6d61ba5ab6accb7a": "2026-12-20",
+  "42349df29ce0fa34edfb17c9d8c39b8b": "2026-12-20"
  },
  "queue": [
-  {
-   "at": "2026-12-20T11:30:00+05:00",
-   "src": "marketingdaishla/2144",
-   "fp": "42349df29ce0fa34edfb17c9d8c39b8b",
-   "html": "<b>❗️ Targetolog kerak</b>\n\n— <b>Manzil</b>: Chilonzor tumani, Novza metro bekati yaqinida\n— <b>Ish grafigi</b>: 10:00–18:00\n— <b>Oylik maosh</b>: 7 000 000 dan 12 000 000 gacha (tajribaga qarab kelishamiz)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @Muhammadali_Xudayberdiyev\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing sohasida kamida 1 yillik tajriba\n— Performance marketingni yaxshi tushunish\n— Ssenariy va kopirayting bilan ishlay olish\n— Tashabbuskorlik va mas’uliyat\n— Natijaga yo‘naltirilganlik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Targetolog kerak",
-   "salary": "7 000 000 dan 12 000 000 gacha (tajribaga qarab kelishamiz)"
-  },
   {
    "at": "2026-12-20T14:00:00+05:00",
    "src": "rizqimuz/10757",
@@ -87,7 +80,7 @@
   }
  ],
  "queue_date": "2026-12-20",
- "last_sent": "2026-12-20T12:02:04.781231+05:00",
+ "last_sent": "2026-12-20T12:19:47.796888+05:00",
  "history": [
   {
    "at": "2026-12-06T09:39:42.431292+05:00",
@@ -557,6 +550,13 @@
    "src": "click_jobs/1850",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-20T12:19:47.796888+05:00",
+   "title": "Targetolog kerak",
+   "src": "marketingdaishla/2144",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -600,7 +600,8 @@
   "98fe0a278794ca6d",
   "ec7c73ce154c488d",
   "0748b015e88ddd53",
-  "2c607c86850e9235"
+  "2c607c86850e9235",
+  "42349df29ce0fa34"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
