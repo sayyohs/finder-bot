@@ -65,17 +65,10 @@
   "0748b015e88ddd53020ea92b578859e7": "2026-12-19",
   "2c607c86850e9235ace4b8e8088ebabb": "2026-12-19",
   "6e33c694c482ba838ece53686d798fc4": "2026-12-20",
-  "290a40bf53a5fbe0aa223a0db0ef5a49": "2026-12-20"
+  "290a40bf53a5fbe0aa223a0db0ef5a49": "2026-12-20",
+  "902cca3ac29ab81a6d61ba5ab6accb7a": "2026-12-20"
  },
  "queue": [
-  {
-   "at": "2026-12-20T09:00:00+05:00",
-   "src": "click_jobs/1850",
-   "fp": "902cca3ac29ab81a6d61ba5ab6accb7a",
-   "html": "<b>❗️ Prompt Engineering Mentori kerak</b>\n\n— <b>Korxona</b>: Najot Ta&#x27;lim\n— <b>Manzil</b>: Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 14 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Prompt Engineering bo‘yicha amaliy bilim va tajriba;\n— AI platformalaridan professional darajada foydalana olish;\n— Samarali promptlar yaratish ko‘nikmasi;\n— O‘quvchilarga generativ AI vositalaridan foydalanishni o‘rgatish;\n— Kitob xarid qilish uchun maxsus chegirmalar;\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Prompt Engineering Mentori kerak",
-   "salary": "7 000 000 dan 14 000 000 gacha"
-  },
   {
    "at": "2026-12-20T11:30:00+05:00",
    "src": "marketingdaishla/2144",
@@ -94,7 +87,7 @@
   }
  ],
  "queue_date": "2026-12-20",
- "last_sent": "2026-12-19T17:58:45.978321+05:00",
+ "last_sent": "2026-12-20T12:02:04.781231+05:00",
  "history": [
   {
    "at": "2026-12-06T09:39:42.431292+05:00",
@@ -556,6 +549,13 @@
    "title": "📣 Kontent meyker kerak",
    "src": "marketing_vakansiya/655",
    "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-20T12:02:04.781231+05:00",
+   "title": "Prompt Engineering Mentori kerak",
+   "src": "click_jobs/1850",
+   "status": "sent",
    "kind": "auto"
   }
  ],
