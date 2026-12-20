@@ -67,20 +67,12 @@
   "6e33c694c482ba838ece53686d798fc4": "2026-12-20",
   "290a40bf53a5fbe0aa223a0db0ef5a49": "2026-12-20",
   "902cca3ac29ab81a6d61ba5ab6accb7a": "2026-12-20",
-  "42349df29ce0fa34edfb17c9d8c39b8b": "2026-12-20"
+  "42349df29ce0fa34edfb17c9d8c39b8b": "2026-12-20",
+  "0807a50edda0727590fa4b91d0ea0e96": "2026-12-20"
  },
- "queue": [
-  {
-   "at": "2026-12-20T14:00:00+05:00",
-   "src": "rizqimuz/10757",
-   "fp": "0807a50edda0727590fa4b91d0ea0e96",
-   "html": "<b>❗️ Professional mantajor qidirilmoqda! (online) kerak</b>\n\n— <b>Korxona</b>: FULFIL MCHJ\n— <b>Oylik maosh</b>: Video donasiga gaplashilinadi (+,-, $1000 gacha oylik )\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mamatov05\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Professional mantajor qidirilmoqda! (online) kerak",
-   "salary": "Video donasiga gaplashilinadi (+,-, $1000 gacha oylik )"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-20",
- "last_sent": "2026-12-20T12:19:47.796888+05:00",
+ "last_sent": "2026-12-20T13:26:57.649663+05:00",
  "history": [
   {
    "at": "2026-12-06T09:39:42.431292+05:00",
@@ -557,6 +549,13 @@
    "src": "marketingdaishla/2144",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-20T13:26:57.649663+05:00",
+   "title": "Professional mantajor qidirilmoqda! (online) kerak",
+   "src": "rizqimuz/10757",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -601,7 +600,8 @@
   "ec7c73ce154c488d",
   "0748b015e88ddd53",
   "2c607c86850e9235",
-  "42349df29ce0fa34"
+  "42349df29ce0fa34",
+  "0807a50edda07275"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
