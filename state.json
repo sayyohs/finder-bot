@@ -1,8 +1,5 @@
 {
  "posted": {
-  "a1de1988e8c82cafbd848ffa12a740ff": "2026-12-07",
-  "3f3b9c54ca91375e3e87da291f5c9e96": "2026-12-07",
-  "f5e05442120c5d608a400ae977ee3afc": "2026-12-07",
   "1c17a5ba55c1f1a13ee0e4bc12980786": "2026-12-08",
   "0c4d177cc3300aa2fc1dacd90d8ac507": "2026-12-08",
   "e9ace87029188b265c6d5382c3a4368f": "2026-12-08",
@@ -71,27 +68,6 @@
  "queue_date": "2026-12-21",
  "last_sent": "2026-12-21T16:25:11.436215+05:00",
  "history": [
-  {
-   "at": "2026-12-07T09:59:11.663189+05:00",
-   "title": "Mobilograf(o'g'il bola) kerak",
-   "src": "kasbim_uz/11215",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-07T14:35:05.492288+05:00",
-   "title": "Mobilograf kerak",
-   "src": "rizqimuz/10675",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-07T19:12:56.198652+05:00",
-   "title": "Call operator kerak",
-   "src": "rizqimuz/10674",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-08T09:39:30.069738+05:00",
    "title": "Neymer (biznes va mahsulotlar uchun nom yaratuvchi) kerak",
