@@ -64,20 +64,12 @@
   "902cca3ac29ab81a6d61ba5ab6accb7a": "2026-12-20",
   "42349df29ce0fa34edfb17c9d8c39b8b": "2026-12-20",
   "0807a50edda0727590fa4b91d0ea0e96": "2026-12-20",
-  "871c6a54b47f5cf8e9937107adb7badd": "2026-12-21"
+  "871c6a54b47f5cf8e9937107adb7badd": "2026-12-21",
+  "b4093b9c189454f4090ab724b4a713c6": "2026-12-21"
  },
- "queue": [
-  {
-   "at": "2026-12-21T19:00:00+05:00",
-   "src": "rizqimuz/10758",
-   "fp": "b4093b9c189454f4090ab724b4a713c6",
-   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: Toshkent shahar, Uchtepa, 26-kvartal). Qiz bola xodim kerak\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 8 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @mdilmuradovna\n\n<b>🔻</b> <b>Talablar</b>:\n— Tibbiyot sohasida bo’lishi, rus tilini mukammal bilishi, aynan call-markazda ishlagan tajribaga ega bo’lishi va yoshi 30 gacha bo’lishi shart.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator kerak",
-   "salary": "4 000 000 dan 8 000 000 gacha (fiks + KPI)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-21",
- "last_sent": "2026-12-21T13:04:44.082940+05:00",
+ "last_sent": "2026-12-21T16:25:11.436215+05:00",
  "history": [
   {
    "at": "2026-12-07T09:59:11.663189+05:00",
@@ -533,6 +525,13 @@
    "src": "kasbim_uz/11270",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-21T16:25:11.436215+05:00",
+   "title": "Call operator kerak",
+   "src": "rizqimuz/10758",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -579,7 +578,8 @@
   "2c607c86850e9235",
   "42349df29ce0fa34",
   "0807a50edda07275",
-  "871c6a54b47f5cf8"
+  "871c6a54b47f5cf8",
+  "b4093b9c189454f4"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
