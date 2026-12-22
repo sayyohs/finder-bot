@@ -66,20 +66,12 @@
   "f14ce4c5d8a76b9f590042b888fbd313": "2026-12-22",
   "328dd2598a29c6e76cba17e77b3512c0": "2026-12-22",
   "516eabadf6cd856b860052da79b98a23": "2026-12-22",
-  "8f7dba48c29188c2092e315bcfb040ac": "2026-12-22"
+  "8f7dba48c29188c2092e315bcfb040ac": "2026-12-22",
+  "40b12b20d58e480033245eeda6c95b8f": "2026-12-22"
  },
- "queue": [
-  {
-   "at": "2026-12-22T19:00:00+05:00",
-   "src": "kasbim_uz/11273",
-   "fp": "40b12b20d58e480033245eeda6c95b8f",
-   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: Baht Eco residence\n— <b>Manzil</b>: Toshkent shahar Sergeli tumani  Moljal Moshina bozor\n— <b>Ish grafigi</b>: suhbat asosida\n— <b>Oylik maosh</b>: 4 000 000 dan 6 000 000 gacha (4 000 000 - 6 000 000 so&#x27;m)\n— <b>Telefon</b>: +998705627562\n— <b>Telegram</b>: @mexrangiz_baxt\n\n<b>🔻</b> <b>Talablar</b>:\n— Call operatorlikda tajriba\n— Vazifalar: Kiruvchi va chiquvchi qo&#x27;ng&#x27;iroqlarga javob berish va sotuvga undash\n— Taklif: bepul tushlk, bonuslar\n— Qo&#x27;shimcha: xushmuomila bo&#x27;lish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator kerak",
-   "salary": "4 000 000 dan 6 000 000 gacha (4 000 000 - 6 000 000 so'm)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-22",
- "last_sent": "2026-12-22T16:26:06.624299+05:00",
+ "last_sent": "2026-12-22T20:40:13.061530+05:00",
  "history": [
   {
    "at": "2026-12-08T09:39:30.069738+05:00",
@@ -549,6 +541,13 @@
    "src": "rizqimuz/10761",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-22T20:40:13.061530+05:00",
+   "title": "Call operator kerak",
+   "src": "kasbim_uz/11273",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -599,7 +598,8 @@
   "b4093b9c189454f4",
   "f14ce4c5d8a76b9f",
   "516eabadf6cd856b",
-  "8f7dba48c29188c2"
+  "8f7dba48c29188c2",
+  "40b12b20d58e4800"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
