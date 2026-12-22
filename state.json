@@ -65,17 +65,10 @@
   "b4093b9c189454f4090ab724b4a713c6": "2026-12-21",
   "f14ce4c5d8a76b9f590042b888fbd313": "2026-12-22",
   "328dd2598a29c6e76cba17e77b3512c0": "2026-12-22",
-  "516eabadf6cd856b860052da79b98a23": "2026-12-22"
+  "516eabadf6cd856b860052da79b98a23": "2026-12-22",
+  "8f7dba48c29188c2092e315bcfb040ac": "2026-12-22"
  },
  "queue": [
-  {
-   "at": "2026-12-22T16:30:00+05:00",
-   "src": "rizqimuz/10761",
-   "fp": "8f7dba48c29188c2092e315bcfb040ac",
-   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: Baxt eco rezidence\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 6 000 000 gacha\n— <b>Telefon</b>: +998705627562\n\n<b>🔻</b> <b>Talablar</b>:\n— 1-2 yil tajriba\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator kerak",
-   "salary": "4 000 000 dan 6 000 000 gacha"
-  },
   {
    "at": "2026-12-22T19:00:00+05:00",
    "src": "kasbim_uz/11273",
@@ -86,7 +79,7 @@
   }
  ],
  "queue_date": "2026-12-22",
- "last_sent": "2026-12-22T13:00:32.198406+05:00",
+ "last_sent": "2026-12-22T16:26:06.624299+05:00",
  "history": [
   {
    "at": "2026-12-08T09:39:30.069738+05:00",
@@ -549,6 +542,13 @@
    "src": "rizqimuz/10760",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-22T16:26:06.624299+05:00",
+   "title": "Call operator kerak",
+   "src": "rizqimuz/10761",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -598,7 +598,8 @@
   "871c6a54b47f5cf8",
   "b4093b9c189454f4",
   "f14ce4c5d8a76b9f",
-  "516eabadf6cd856b"
+  "516eabadf6cd856b",
+  "8f7dba48c29188c2"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
