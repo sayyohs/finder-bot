@@ -62,7 +62,8 @@
   "42349df29ce0fa34edfb17c9d8c39b8b": "2026-12-20",
   "0807a50edda0727590fa4b91d0ea0e96": "2026-12-20",
   "871c6a54b47f5cf8e9937107adb7badd": "2026-12-21",
-  "b4093b9c189454f4090ab724b4a713c6": "2026-12-21"
+  "b4093b9c189454f4090ab724b4a713c6": "2026-12-21",
+  "f14ce4c5d8a76b9f590042b888fbd313": "2026-12-22"
  },
  "queue": [
   {
@@ -72,14 +73,6 @@
    "html": "<b>❗️ Торговый представитель kerak</b>\n\n— <b>Korxona</b>: OOO &quot;BI PRIME PRODUCT&quot;\n— <b>Manzil</b>: г. Ташкент\n— <b>Ish grafigi</b>: 6/1, 9:00 - 18:00\n— <b>Oylik maosh</b>: 5 000 000 dan 10 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Среднее профессиональное или высшее образование\n— Опыт работы торговым представителем от 1 года\n— Опыт работы с розничными торговыми точками\n— Знание принципов мерчендайзинга\n— …и ещё 2\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
    "title": "Торговый представитель kerak",
    "salary": "5 000 000 dan 10 000 000 gacha (fiks + KPI)"
-  },
-  {
-   "at": "2026-12-22T11:30:00+05:00",
-   "src": "rizqimuz/10762",
-   "fp": "f14ce4c5d8a76b9f590042b888fbd313",
-   "html": "<b>❗️ Call operator kerak</b>\n\n— <b>Korxona</b>: Elevate School o‘quv markazi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 10 000 000 gacha\n— <b>Telefon</b>: +998999467016\n— <b>Telegram</b>: @samad7016\n\n<b>🔻</b> <b>Talablar</b>:\n— Call-markaz sohasida kamida 6 oylik tajribaga ega bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operator kerak",
-   "salary": "4 000 000 dan 10 000 000 gacha"
   },
   {
    "at": "2026-12-22T14:00:00+05:00",
@@ -107,7 +100,7 @@
   }
  ],
  "queue_date": "2026-12-22",
- "last_sent": "2026-12-21T16:25:11.436215+05:00",
+ "last_sent": "2026-12-22T10:48:51.986880+05:00",
  "history": [
   {
    "at": "2026-12-08T09:39:30.069738+05:00",
@@ -549,6 +542,13 @@
    "src": "rizqimuz/10758",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-22T10:48:51.986880+05:00",
+   "title": "Call operator kerak",
+   "src": "rizqimuz/10762",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -596,7 +596,8 @@
   "42349df29ce0fa34",
   "0807a50edda07275",
   "871c6a54b47f5cf8",
-  "b4093b9c189454f4"
+  "b4093b9c189454f4",
+  "f14ce4c5d8a76b9f"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
