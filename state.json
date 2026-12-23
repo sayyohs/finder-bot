@@ -65,17 +65,10 @@
   "40b12b20d58e480033245eeda6c95b8f": "2026-12-22",
   "efaed851b11971b22abf9611204b4495": "2026-12-23",
   "d5f107d17a70b091afc9e2cc3472701e": "2026-12-23",
-  "cf6fa8b334e2bb9a109efc854c66f457": "2026-12-23"
+  "cf6fa8b334e2bb9a109efc854c66f457": "2026-12-23",
+  "530665d45d58d05152e6040338e0b452": "2026-12-23"
  },
  "queue": [
-  {
-   "at": "2026-12-23T16:30:00+05:00",
-   "src": "marketingdaishla/2148",
-   "fp": "530665d45d58d05152e6040338e0b452",
-   "html": "<b>❗️ Junior PM - Project Manager kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Yashnobod\n— <b>Oylik maosh</b>: 8 000 000 gacha (qiymatga ko’ra)\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @deadline_mp\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Junior PM - Project Manager kerak",
-   "salary": "8 000 000 gacha (qiymatga ko’ra)"
-  },
   {
    "at": "2026-12-23T19:00:00+05:00",
    "src": "kasbim_uz/11280",
@@ -86,7 +79,7 @@
   }
  ],
  "queue_date": "2026-12-23",
- "last_sent": "2026-12-23T12:18:46.691963+05:00",
+ "last_sent": "2026-12-23T15:32:15.065861+05:00",
  "history": [
   {
    "at": "2026-12-09T09:54:16.757153+05:00",
@@ -549,6 +542,13 @@
    "src": "marketingdaishla/2146",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-23T15:32:15.065861+05:00",
+   "title": "Junior PM - Project Manager kerak",
+   "src": "marketingdaishla/2148",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -602,7 +602,8 @@
   "8f7dba48c29188c2",
   "40b12b20d58e4800",
   "efaed851b11971b2",
-  "cf6fa8b334e2bb9a"
+  "cf6fa8b334e2bb9a",
+  "530665d45d58d051"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
