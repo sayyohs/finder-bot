@@ -62,17 +62,10 @@
   "328dd2598a29c6e76cba17e77b3512c0": "2026-12-22",
   "516eabadf6cd856b860052da79b98a23": "2026-12-22",
   "8f7dba48c29188c2092e315bcfb040ac": "2026-12-22",
-  "40b12b20d58e480033245eeda6c95b8f": "2026-12-22"
+  "40b12b20d58e480033245eeda6c95b8f": "2026-12-22",
+  "efaed851b11971b22abf9611204b4495": "2026-12-23"
  },
  "queue": [
-  {
-   "at": "2026-12-23T09:00:00+05:00",
-   "src": "rizqimuz/10767",
-   "fp": "efaed851b11971b22abf9611204b4495",
-   "html": "<b>❗️ SMM manager yordamchisi kerak</b>\n\n— <b>Korxona</b>: UNICORP MCHJ\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 10 000 000 dan 15 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @unicorp_admin\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 2 yillik tajriba\n— kreativ fikrlash qobiliyati shart!\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM manager yordamchisi kerak",
-   "salary": "10 000 000 dan 15 000 000 gacha"
-  },
   {
    "at": "2026-12-23T11:30:00+05:00",
    "src": "marketingdaishla/2146",
@@ -107,7 +100,7 @@
   }
  ],
  "queue_date": "2026-12-23",
- "last_sent": "2026-12-22T20:40:13.061530+05:00",
+ "last_sent": "2026-12-23T08:46:28.970609+05:00",
  "history": [
   {
    "at": "2026-12-09T09:54:16.757153+05:00",
@@ -549,6 +542,13 @@
    "src": "kasbim_uz/11273",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-23T08:46:28.970609+05:00",
+   "title": "SMM manager yordamchisi kerak",
+   "src": "rizqimuz/10767",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -600,7 +600,8 @@
   "f14ce4c5d8a76b9f",
   "516eabadf6cd856b",
   "8f7dba48c29188c2",
-  "40b12b20d58e4800"
+  "40b12b20d58e4800",
+  "efaed851b11971b2"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
