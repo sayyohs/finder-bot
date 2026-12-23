@@ -63,25 +63,11 @@
   "516eabadf6cd856b860052da79b98a23": "2026-12-22",
   "8f7dba48c29188c2092e315bcfb040ac": "2026-12-22",
   "40b12b20d58e480033245eeda6c95b8f": "2026-12-22",
-  "efaed851b11971b22abf9611204b4495": "2026-12-23"
+  "efaed851b11971b22abf9611204b4495": "2026-12-23",
+  "d5f107d17a70b091afc9e2cc3472701e": "2026-12-23",
+  "cf6fa8b334e2bb9a109efc854c66f457": "2026-12-23"
  },
  "queue": [
-  {
-   "at": "2026-12-23T11:30:00+05:00",
-   "src": "marketingdaishla/2146",
-   "fp": "cf6fa8b334e2bb9a109efc854c66f457",
-   "html": "<b>❗️ Video montajor kerak</b>\n\n— <b>Manzil</b>: Toshkent sh, Yashnobod\n— <b>Oylik maosh</b>: 8 000 000 dan 9 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @deadline_mp\n\n<b>🔻</b> <b>Talablar</b>:\n— Mas’uliyatli va ijodiy fikrlay oladigan bo‘lish\n— Jamoa bilan ishlash\n— Deadline bilan ishlash\n— Yoshi: 18+\n— Montaj bo‘yicha dasturlarda ishlay olish (Adobe Premiere Pro, Adobe After Effects)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Video montajor kerak",
-   "salary": "8 000 000 dan 9 000 000 gacha"
-  },
-  {
-   "at": "2026-12-23T14:00:00+05:00",
-   "src": "marketing_vakansiya/656",
-   "fp": "d5f107d17a70b091afc9e2cc3472701e",
-   "html": "<b>❗️ 🚀 SMM-menedjer kerak</b>\n\n— <b>Korxona</b>: URBANGROUP | Proyekt UrbanDrive\n— <b>Manzil</b>: Manzil: Toshkent shahri, Mashinasozlar metro bekati yaqinida.\n— <b>Ish grafigi</b>: 10:00–19:00, 6/1. (oflayn)\n— <b>Oylik maosh</b>: 600$ dan (suhbat davomida kelishiladi).\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "🚀 SMM-menedjer kerak",
-   "salary": "600$ dan (suhbat davomida kelishiladi)."
-  },
   {
    "at": "2026-12-23T16:30:00+05:00",
    "src": "marketingdaishla/2148",
@@ -100,7 +86,7 @@
   }
  ],
  "queue_date": "2026-12-23",
- "last_sent": "2026-12-23T08:46:28.970609+05:00",
+ "last_sent": "2026-12-23T12:18:46.691963+05:00",
  "history": [
   {
    "at": "2026-12-09T09:54:16.757153+05:00",
@@ -549,6 +535,20 @@
    "src": "rizqimuz/10767",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-23T12:18:46.691963+05:00",
+   "title": "🚀 SMM-menedjer kerak",
+   "src": "marketing_vakansiya/656",
+   "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-23T12:18:46.691963+05:00",
+   "title": "Video montajor kerak",
+   "src": "marketingdaishla/2146",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -601,7 +601,8 @@
   "516eabadf6cd856b",
   "8f7dba48c29188c2",
   "40b12b20d58e4800",
-  "efaed851b11971b2"
+  "efaed851b11971b2",
+  "cf6fa8b334e2bb9a"
  ],
  "rebuild_done": "1797567319729",
  "next_queue": [],
