@@ -66,17 +66,10 @@
   "530665d45d58d05152e6040338e0b452": "2026-12-23",
   "c8dee32d820184821581407d16bc9ce9": "2026-12-23",
   "e3324239b4e3152bdf51707ef8fd3961": "2026-12-24",
-  "b88677ba1138037a2300f533d879cc9e": "2026-12-24"
+  "b88677ba1138037a2300f533d879cc9e": "2026-12-24",
+  "08b37adbd5a07630ed795d0dc0ef0b5b": "2026-12-24"
  },
  "queue": [
-  {
-   "at": "2026-12-24T14:55:00+05:00",
-   "src": "rizqimuz/10773",
-   "fp": "08b37adbd5a07630ed795d0dc0ef0b5b",
-   "html": "<b>❗️ Videooperator kerak</b>\n\n— <b>Korxona</b>: Ta’lim loyihasi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 500 000 dan 12 000 000 gacha\n— <b>Telefon</b>: +998508861944\n— <b>Telegram</b>: @behru_zssem\n\n<b>🔻</b> <b>Talablar</b>:\n— Offline (in-house) ishlay olish\n— professional video syomka ko‘nikmalariga ega bo‘lish\n— video montajni bilish qo‘shimcha afzallik beradi.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videooperator kerak",
-   "salary": "7 500 000 dan 12 000 000 gacha"
-  },
   {
    "at": "2026-12-24T17:00:00+05:00",
    "src": "rizqimuz/10772",
@@ -95,7 +88,7 @@
   }
  ],
  "queue_date": "2026-12-24",
- "last_sent": "2026-12-24T13:42:47.470030+05:00",
+ "last_sent": "2026-12-24T16:21:49.594856+05:00",
  "history": [
   {
    "at": "2026-12-10T09:51:09.995621+05:00",
@@ -565,6 +558,13 @@
    "src": "kasbim_uz/11283",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-24T16:21:49.594856+05:00",
+   "title": "Videooperator kerak",
+   "src": "rizqimuz/10773",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -621,7 +621,8 @@
   "cf6fa8b334e2bb9a",
   "530665d45d58d051",
   "c8dee32d82018482",
-  "e3324239b4e3152b"
+  "e3324239b4e3152b",
+  "08b37adbd5a07630"
  ],
  "rebuild_done": "1798091316262",
  "next_queue": [],
