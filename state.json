@@ -1,8 +1,5 @@
 {
  "posted": {
-  "0988bb27582f45146897b67442dd9940": "2026-12-10",
-  "e526a171c2dc386691cf2d17b77cc1b3": "2026-12-10",
-  "cd111e5ac7d95e2c2277e008824f19fe": "2026-12-10",
   "9598392b61dabcdce4f89c70b263e094": "2026-12-11",
   "61cd963dc0c0b6e6a428421604cc01ab": "2026-12-11",
   "3b993109095a18f7bb1b182bdfba5978": "2026-12-11",
@@ -70,40 +67,10 @@
   "08b37adbd5a07630ed795d0dc0ef0b5b": "2026-12-24",
   "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24"
  },
- "queue": [
-  {
-   "at": "2026-12-24T19:00:00+05:00",
-   "src": "rizqimuz/10774",
-   "fp": "5c47a6c54f9afcc32f4ab497bb95c3e6",
-   "html": "<b>❗️ SMM menejer kerak</b>\n\n— <b>Korxona</b>: Klinika\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: $500 +\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @f_9073\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida tajribaga ega bo‘lish\n— ijtimoiy tarmoqlarni professional darajada yurita olish\n— kontent strategiyasi va kontent-reja ishlab chiqish\n— target reklama sozlash va reklama kampaniyalarini boshqarish bo‘yicha bilim va ko‘nikmaga ega bo‘lish\n— kreativ fikrlash va natijaga ishlash.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM menejer kerak",
-   "salary": "$500 +"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-24",
  "last_sent": "2026-12-24T20:57:54.387320+05:00",
  "history": [
-  {
-   "at": "2026-12-10T09:51:09.995621+05:00",
-   "title": "Kontent meyker kerak",
-   "src": "rizqimuz/10691",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-10T16:03:05.566812+05:00",
-   "title": "Registrator kerak",
-   "src": "kasbim_uz/11225",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-10T22:45:41.705803+05:00",
-   "title": "SMM menejer kerak",
-   "src": "rizqimuz/10690",
-   "status": "skipped",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-11T09:17:08.248261+05:00",
    "title": "Call operator (qiz bola) kerak",
