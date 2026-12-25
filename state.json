@@ -67,8 +67,33 @@
   "08b37adbd5a07630ed795d0dc0ef0b5b": "2026-12-24",
   "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24"
  },
- "queue": [],
- "queue_date": "2026-12-24",
+ "queue": [
+  {
+   "at": "2026-12-25T13:05:00+05:00",
+   "src": "marketingdaishla/2152",
+   "fp": "e9f78eacdfccbb26183c4391cfce3f60",
+   "html": "<b>❗️ Targetolog kerak</b>\n\n— <b>Manzil</b>: Offisda\n— <b>Ish grafigi</b>: 09:00–17:00\n— <b>Oylik maosh</b>: 8 000 000 dan 15 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing sohasida kamida 2 yillik tajriba\n— Performance marketingni yaxshi tushunish\n— Ssenariy va kopirayting bilan ishlay olish\n— Tashabbuskorlik va mas’uliyat\n— Natijaga yo‘naltirilganlik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Targetolog kerak",
+   "salary": "8 000 000 dan 15 000 000 gacha (fiks + KPI)"
+  },
+  {
+   "at": "2026-12-25T16:05:00+05:00",
+   "src": "rizqimuz/10775",
+   "fp": "7c46b66af0a405696620ef3e7ad1e1ad",
+   "html": "<b>❗️ Videooperator kerak</b>\n\n— <b>Korxona</b>: Registon maktabi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 9 000 000 gacha\n— <b>Telefon</b>: +998773702700\n— <b>Telegram</b>: @RegistanHR_admin\n\n<b>🔻</b> <b>Talablar</b>:\n— Video montaj va suratga olish bo‘yicha amaliy tajriba\n— Adobe Premiere Pro, After Effects va shunga o‘xshash dasturlarni yaxshi bilish\n— portfolio mavjud bo‘lishi\n— vazifalarni o‘z vaqtida topshirish\n— 6 oy – 1 yil tajriba.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Videooperator kerak",
+   "salary": "7 000 000 dan 9 000 000 gacha"
+  },
+  {
+   "at": "2026-12-25T19:00:00+05:00",
+   "src": "rizqimuz/10777",
+   "fp": "88ee21b3864fbe15d99fa9a2467a68d1",
+   "html": "<b>❗️ Videojurnalist kerak</b>\n\n— <b>Korxona</b>: Makkadagi hayot MCHJ\n— <b>Manzil</b>: online\n— <b>Oylik maosh</b>: 2 000 000 dan yuqori\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Qizlar\n— yoqimli ovoz va ravon nutq\n— yangiliklarni taqdim etish bo‘yicha tajriba\n— video montaj qila olish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Videojurnalist kerak",
+   "salary": "2 000 000 dan yuqori"
+  }
+ ],
+ "queue_date": "2026-12-25",
  "last_sent": "2026-12-24T20:57:54.387320+05:00",
  "history": [
   {
