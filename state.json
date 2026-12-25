@@ -65,17 +65,10 @@
   "e3324239b4e3152bdf51707ef8fd3961": "2026-12-24",
   "b88677ba1138037a2300f533d879cc9e": "2026-12-24",
   "08b37adbd5a07630ed795d0dc0ef0b5b": "2026-12-24",
-  "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24"
+  "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24",
+  "e9f78eacdfccbb26183c4391cfce3f60": "2026-12-25"
  },
  "queue": [
-  {
-   "at": "2026-12-25T13:05:00+05:00",
-   "src": "marketingdaishla/2152",
-   "fp": "e9f78eacdfccbb26183c4391cfce3f60",
-   "html": "<b>❗️ Targetolog kerak</b>\n\n— <b>Manzil</b>: Offisda\n— <b>Ish grafigi</b>: 09:00–17:00\n— <b>Oylik maosh</b>: 8 000 000 dan 15 000 000 gacha (fiks + KPI)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Marketing sohasida kamida 2 yillik tajriba\n— Performance marketingni yaxshi tushunish\n— Ssenariy va kopirayting bilan ishlay olish\n— Tashabbuskorlik va mas’uliyat\n— Natijaga yo‘naltirilganlik\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Targetolog kerak",
-   "salary": "8 000 000 dan 15 000 000 gacha (fiks + KPI)"
-  },
   {
    "at": "2026-12-25T16:05:00+05:00",
    "src": "rizqimuz/10775",
@@ -94,7 +87,7 @@
   }
  ],
  "queue_date": "2026-12-25",
- "last_sent": "2026-12-24T20:57:54.387320+05:00",
+ "last_sent": "2026-12-25T19:59:27.730997+05:00",
  "history": [
   {
    "at": "2026-12-11T09:17:08.248261+05:00",
@@ -557,6 +550,13 @@
    "src": "rizqimuz/10772",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-25T19:59:27.730997+05:00",
+   "title": "Targetolog kerak",
+   "src": "marketingdaishla/2152",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -617,7 +617,32 @@
   "08b37adbd5a07630"
  ],
  "rebuild_done": "1798091316262",
- "next_queue": [],
- "next_date": null,
- "tomorrow_done": "1797704595317"
+ "next_queue": [
+  {
+   "at": "2026-12-26T09:00:00+05:00",
+   "src": "rizqimuz/10778",
+   "fp": "82fc511cc37e6c7709ef1fa0cf1da658",
+   "html": "<b>❗️ Grafik dizayner kerak</b>\n\n— <b>Korxona</b>: Tahririyat\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan yuqori\n— <b>Telefon</b>: +998946664256\n— <b>Telegram</b>: @leadercreadoru\n\n<b>🔻</b> <b>Talablar</b>:\n— Grafik dizayn sohasida kamida 1,5 yillik tajriba\n— Adobe InDesign va Photoshop dasturlarida yaxshi ishlay olish\n— jurnal va gazeta sahifalash (verstka) bo‘yicha tajriba ustunlik beradi\n— mas’uliyatli va intizomli bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Grafik dizayner kerak",
+   "salary": "7 000 000 dan yuqori"
+  },
+  {
+   "at": "2026-12-26T14:00:00+05:00",
+   "src": "rizqimuz/10779",
+   "fp": "7f6d6c52293739e22d6508dec4ff4ecd",
+   "html": "<b>❗️ SMM manager kerak</b>\n\n— <b>Korxona</b>: RIYA PLAY platformasi\n— <b>Manzil</b>: Offline, Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @RIYAPLAY2017\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida kamida 6 oylik tajriba\n— AI vositalari bilan ishlay olish\n— montajyorga aniq va tushunarli texnik topshiriq (TZ) bera olish\n— target reklama uchun kreativlar tayyorlash\n— mas’uliyatli bo‘lish va deadline’larga amal qilish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM manager kerak",
+   "salary": "4 000 000 dan 8 000 000 gacha"
+  },
+  {
+   "at": "2026-12-26T19:00:00+05:00",
+   "src": "kasbim_uz/11292",
+   "fp": "bdc40329485cebe1a1d07e1dba7d34fa",
+   "html": "<b>❗️ Call centrga kerak</b>\n\n— <b>Korxona</b>: Nemis tili markazi\n— <b>Manzil</b>: Toshketn sh , Yunusabad\n— <b>Ish grafigi</b>: 10:00-19:00\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @levelhr\n\n<b>🔻</b> <b>Talablar</b>:\n— O&#x27;quv markaz call centerda eng kamida 6 oy tajriba\n— Masuliyatli\n— Ishga kirishuvchan\n— Masulyatdan qochmaydigan chaqqon muomilali qizlar\n— Vazifalar: 10:00-19:00 ga qadar ishlashi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Call centrga kerak",
+   "salary": "5 000 000"
+  }
+ ],
+ "next_date": "2026-12-26",
+ "tomorrow_done": "1798210739740"
 }
