@@ -62,20 +62,12 @@
   "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24",
   "e9f78eacdfccbb26183c4391cfce3f60": "2026-12-25",
   "82fc511cc37e6c7709ef1fa0cf1da658": "2026-12-26",
-  "7f6d6c52293739e22d6508dec4ff4ecd": "2026-12-26"
+  "7f6d6c52293739e22d6508dec4ff4ecd": "2026-12-26",
+  "bdc40329485cebe1a1d07e1dba7d34fa": "2026-12-26"
  },
- "queue": [
-  {
-   "at": "2026-12-26T19:00:00+05:00",
-   "src": "kasbim_uz/11292",
-   "fp": "bdc40329485cebe1a1d07e1dba7d34fa",
-   "html": "<b>❗️ Call centrga kerak</b>\n\n— <b>Korxona</b>: Nemis tili markazi\n— <b>Manzil</b>: Toshketn sh , Yunusabad\n— <b>Ish grafigi</b>: 10:00-19:00\n— <b>Oylik maosh</b>: 5 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @levelhr\n\n<b>🔻</b> <b>Talablar</b>:\n— O&#x27;quv markaz call centerda eng kamida 6 oy tajriba\n— Masuliyatli\n— Ishga kirishuvchan\n— Masulyatdan qochmaydigan chaqqon muomilali qizlar\n— Vazifalar: 10:00-19:00 ga qadar ishlashi\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call centrga kerak",
-   "salary": "5 000 000"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-26",
- "last_sent": "2026-12-26T19:17:36.463109+05:00",
+ "last_sent": "2026-12-26T23:57:39.400971+05:00",
  "history": [
   {
    "at": "2026-12-12T09:53:02.450394+05:00",
@@ -515,6 +507,13 @@
    "at": "2026-12-26T19:17:36.463109+05:00",
    "title": "SMM manager kerak",
    "src": "rizqimuz/10779",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-26T23:57:39.400971+05:00",
+   "title": "Call centrga kerak",
+   "src": "kasbim_uz/11292",
    "status": "sent",
    "kind": "auto"
   }
