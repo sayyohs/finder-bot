@@ -60,17 +60,10 @@
   "b88677ba1138037a2300f533d879cc9e": "2026-12-24",
   "08b37adbd5a07630ed795d0dc0ef0b5b": "2026-12-24",
   "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24",
-  "e9f78eacdfccbb26183c4391cfce3f60": "2026-12-25"
+  "e9f78eacdfccbb26183c4391cfce3f60": "2026-12-25",
+  "82fc511cc37e6c7709ef1fa0cf1da658": "2026-12-26"
  },
  "queue": [
-  {
-   "at": "2026-12-26T09:00:00+05:00",
-   "src": "rizqimuz/10778",
-   "fp": "82fc511cc37e6c7709ef1fa0cf1da658",
-   "html": "<b>❗️ Grafik dizayner kerak</b>\n\n— <b>Korxona</b>: Tahririyat\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan yuqori\n— <b>Telefon</b>: +998946664256\n— <b>Telegram</b>: @leadercreadoru\n\n<b>🔻</b> <b>Talablar</b>:\n— Grafik dizayn sohasida kamida 1,5 yillik tajriba\n— Adobe InDesign va Photoshop dasturlarida yaxshi ishlay olish\n— jurnal va gazeta sahifalash (verstka) bo‘yicha tajriba ustunlik beradi\n— mas’uliyatli va intizomli bo‘lish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Grafik dizayner kerak",
-   "salary": "7 000 000 dan yuqori"
-  },
   {
    "at": "2026-12-26T14:00:00+05:00",
    "src": "rizqimuz/10779",
@@ -89,7 +82,7 @@
   }
  ],
  "queue_date": "2026-12-26",
- "last_sent": "2026-12-25T19:59:27.730997+05:00",
+ "last_sent": "2026-12-26T12:12:30.667381+05:00",
  "history": [
   {
    "at": "2026-12-12T09:53:02.450394+05:00",
@@ -515,6 +508,13 @@
    "at": "2026-12-25T19:59:27.730997+05:00",
    "title": "Targetolog kerak",
    "src": "marketingdaishla/2152",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-26T12:12:30.667381+05:00",
+   "title": "Grafik dizayner kerak",
+   "src": "rizqimuz/10778",
    "status": "sent",
    "kind": "auto"
   }
