@@ -1,10 +1,5 @@
 {
  "posted": {
-  "5417fec9b5b15e25d5c723b13b27cc4d": "2026-12-12",
-  "5a45fcf279b94521d24b0a1dbd081979": "2026-12-12",
-  "0e136bb4e1266be5346d5945b9f89969": "2026-12-12",
-  "e5c5f80e577be1c5cd187fd88cccdd30": "2026-12-12",
-  "9bf0f505d17906e1860cdb59e15186c3": "2026-12-12",
   "7473beed43c9f852b9ddc0b141889695": "2026-12-13",
   "c68d7314ee5d95a5f38b19ae8bf33a37": "2026-12-13",
   "404373f4bbf5dfd3f38303e76ca9d16c": "2026-12-13",
@@ -69,41 +64,6 @@
  "queue_date": "2026-12-26",
  "last_sent": "2026-12-26T23:57:39.400971+05:00",
  "history": [
-  {
-   "at": "2026-12-12T09:53:02.450394+05:00",
-   "title": "ROP kerak",
-   "src": "rizqimuz/10706",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-12T11:32:39.787857+05:00",
-   "title": "Mobilograf kerak",
-   "src": "rizqimuz/10703",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-12T14:56:39.000005+05:00",
-   "title": "Montajyor kerak",
-   "src": "rizqimuz/10709",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-12T17:15:20.018165+05:00",
-   "title": "Call-markaz Klinika uchun operator (qizlar) kerak",
-   "src": "kasbim_uz/11235",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-12T19:52:12.430612+05:00",
-   "title": "Administrator kerak",
-   "src": "rizqimuz/10707",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-13T10:46:35.810424+05:00",
    "title": "Videomontajyor kerak",
