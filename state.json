@@ -61,17 +61,10 @@
   "08b37adbd5a07630ed795d0dc0ef0b5b": "2026-12-24",
   "4ba3f2265bc18a1ef3fe74a2fa6c2e0e": "2026-12-24",
   "e9f78eacdfccbb26183c4391cfce3f60": "2026-12-25",
-  "82fc511cc37e6c7709ef1fa0cf1da658": "2026-12-26"
+  "82fc511cc37e6c7709ef1fa0cf1da658": "2026-12-26",
+  "7f6d6c52293739e22d6508dec4ff4ecd": "2026-12-26"
  },
  "queue": [
-  {
-   "at": "2026-12-26T14:00:00+05:00",
-   "src": "rizqimuz/10779",
-   "fp": "7f6d6c52293739e22d6508dec4ff4ecd",
-   "html": "<b>❗️ SMM manager kerak</b>\n\n— <b>Korxona</b>: RIYA PLAY platformasi\n— <b>Manzil</b>: Offline, Toshkent shahri\n— <b>Oylik maosh</b>: 4 000 000 dan 8 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @RIYAPLAY2017\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida kamida 6 oylik tajriba\n— AI vositalari bilan ishlay olish\n— montajyorga aniq va tushunarli texnik topshiriq (TZ) bera olish\n— target reklama uchun kreativlar tayyorlash\n— mas’uliyatli bo‘lish va deadline’larga amal qilish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "SMM manager kerak",
-   "salary": "4 000 000 dan 8 000 000 gacha"
-  },
   {
    "at": "2026-12-26T19:00:00+05:00",
    "src": "kasbim_uz/11292",
@@ -82,7 +75,7 @@
   }
  ],
  "queue_date": "2026-12-26",
- "last_sent": "2026-12-26T12:12:30.667381+05:00",
+ "last_sent": "2026-12-26T19:17:36.463109+05:00",
  "history": [
   {
    "at": "2026-12-12T09:53:02.450394+05:00",
@@ -515,6 +508,13 @@
    "at": "2026-12-26T12:12:30.667381+05:00",
    "title": "Grafik dizayner kerak",
    "src": "rizqimuz/10778",
+   "status": "sent",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-26T19:17:36.463109+05:00",
+   "title": "SMM manager kerak",
+   "src": "rizqimuz/10779",
    "status": "sent",
    "kind": "auto"
   }
