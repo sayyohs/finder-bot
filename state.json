@@ -1,10 +1,5 @@
 {
  "posted": {
-  "7473beed43c9f852b9ddc0b141889695": "2026-12-13",
-  "c68d7314ee5d95a5f38b19ae8bf33a37": "2026-12-13",
-  "404373f4bbf5dfd3f38303e76ca9d16c": "2026-12-13",
-  "92efd83e145cee60924b6adae56d3bed": "2026-12-13",
-  "e7130f4b21a9e41b79e253ce0666d9d6": "2026-12-13",
   "a1c85bd5df7a66484e15ff104fa2b9e1": "2026-12-14",
   "01eaab466d705e57510d3b35ab2eb169": "2026-12-14",
   "1921f72166c4ffaf7f5a11f5051fb7a2": "2026-12-14",
@@ -66,41 +61,6 @@
  "queue_date": "2026-12-27",
  "last_sent": "2026-12-27T12:52:32.760266+05:00",
  "history": [
-  {
-   "at": "2026-12-13T10:46:35.810424+05:00",
-   "title": "Videomontajyor kerak",
-   "src": "rizqimuz/10716",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-13T11:45:14.163298+05:00",
-   "title": "Менеджер по работе с клиентами kerak",
-   "src": "kasbim_uz/11239",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-13T11:45:14.163298+05:00",
-   "title": "SMM Manager kerak",
-   "src": "marketingdaishla/2137",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-13T12:56:46.426850+05:00",
-   "title": "SMM Manager kerak",
-   "src": "rizqimuz/10717",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-13T15:12:44.232959+05:00",
-   "title": "Video montajyor kerak",
-   "src": "rizqimuz/10712",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-14T09:19:38.755063+05:00",
    "title": "Call-markaz operatori (yigit-qizlar) kerak",
