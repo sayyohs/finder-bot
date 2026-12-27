@@ -60,8 +60,25 @@
   "7f6d6c52293739e22d6508dec4ff4ecd": "2026-12-26",
   "bdc40329485cebe1a1d07e1dba7d34fa": "2026-12-26"
  },
- "queue": [],
- "queue_date": "2026-12-26",
+ "queue": [
+  {
+   "at": "2026-12-27T12:55:00+05:00",
+   "src": "rizqimuz/10781",
+   "fp": "e0a919c1665ff5c1380527f41fbefea5",
+   "html": "<b>❗️ Kontentmeyker kerak</b>\n\n— <b>Korxona</b>: Ta’lim loyihasi\n— <b>Manzil</b>: Offline, Toshkent shahrida\n— <b>Oylik maosh</b>: 5 000 000 dan 10 000 000 gacha\n— <b>Telefon</b>: +998508861944\n— <b>Telegram</b>: @behru_zssem\n\n<b>🔻</b> <b>Talablar</b>:\n— Offline (in-house) ishlay olish\n— ijtimoiy tarmoqlar uchun kreativ kontent g‘oyalari va ssenariylar tayyorlay olish.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Kontentmeyker kerak",
+   "salary": "5 000 000 dan 10 000 000 gacha"
+  },
+  {
+   "at": "2026-12-27T19:00:00+05:00",
+   "src": "marketing_vakansiya/657",
+   "fp": "133e6553640bf42e13b3e105b8c80f1b",
+   "html": "<b>❗️ 🚀 SMM-menedjer (Qiz) kerak</b>\n\n— <b>Korxona</b>: Hana beauty cosmetics(koreyskiy uxodiviy magazin)\n— <b>Manzil</b>: Manzil: Toshkent shahri, O&#x27;rikzor bozori.\n— <b>Ish grafigi</b>: Kelishiladi\n— <b>Oylik maosh</b>: 500$ dan (suhbat davomida kelishiladi).\n— <b>Telefon</b>: (telegramdan yozing)\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "🚀 SMM-menedjer (Qiz) kerak",
+   "salary": "500$ dan (suhbat davomida kelishiladi)."
+  }
+ ],
+ "queue_date": "2026-12-27",
  "last_sent": "2026-12-26T23:57:39.400971+05:00",
  "history": [
   {
@@ -535,7 +552,7 @@
   "e3324239b4e3152b",
   "08b37adbd5a07630"
  ],
- "rebuild_done": "1798091316262",
+ "rebuild_done": "1798357874812",
  "next_queue": [],
  "next_date": null,
  "tomorrow_done": "1798210739740"
