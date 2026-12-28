@@ -55,20 +55,12 @@
   "7f6d6c52293739e22d6508dec4ff4ecd": "2026-12-26",
   "bdc40329485cebe1a1d07e1dba7d34fa": "2026-12-26",
   "e0a919c1665ff5c1380527f41fbefea5": "2026-12-27",
-  "133e6553640bf42e13b3e105b8c80f1b": "2026-12-27"
+  "133e6553640bf42e13b3e105b8c80f1b": "2026-12-27",
+  "cb9e7502bf6b26376ae2dd4c049907fc": "2026-12-28"
  },
- "queue": [
-  {
-   "at": "2026-12-28T09:05:00+05:00",
-   "src": "rizqimuz/10787",
-   "fp": "cb9e7502bf6b26376ae2dd4c049907fc",
-   "html": "<b>❗️ Videooperator kerak</b>\n\n— <b>Korxona</b>: JiDDi Labs\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 12 000 000 gacha (tajriba va natijaga qarab oshib boradi)\n— <b>Telefon</b>: +998999000060\n— <b>Telegram</b>: @JiDDi_HR\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik amaliy tajriba\n— kamera va yoritish uskunalari bilan mustaqil ishlay olish\n— kompozitsiya va rakurslarni yaxshi bilish\n— video montaj dasturlaridan foydalana olish\n— asosiy vazifa\n\n<b>🔻</b> <b>Takliflar</b>:\n— Yirik brendlar bilan ishlash imkoniyati\n— ahil va professional jamoa\n— karyeraviy o‘sish imkoniyati\n— shahar markazidagi shinam ofis. Faqat CV va portfolio bilan murojaat qilgan nomzodlar ko‘rib chiqiladi. Ish vaqti: Dushanba–Juma 09:30–18:30\n— Shanba 10:00–17:30\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Videooperator kerak",
-   "salary": "7 000 000 dan 12 000 000 gacha (tajriba va natijaga qarab oshib boradi)"
-  }
- ],
+ "queue": [],
  "queue_date": "2026-12-28",
- "last_sent": "2026-12-27T12:52:32.760266+05:00",
+ "last_sent": "2026-12-28T09:04:43.747831+05:00",
  "history": [
   {
    "at": "2026-12-14T09:19:38.755063+05:00",
@@ -461,6 +453,13 @@
    "src": "marketing_vakansiya/657",
    "status": "skipped",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-28T09:04:43.747831+05:00",
+   "title": "Videooperator kerak",
+   "src": "rizqimuz/10787",
+   "status": "sent",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -519,7 +518,8 @@
   "c8dee32d82018482",
   "e3324239b4e3152b",
   "08b37adbd5a07630",
-  "e0a919c1665ff5c1"
+  "e0a919c1665ff5c1",
+  "cb9e7502bf6b2637"
  ],
  "rebuild_done": "1798430582700",
  "next_queue": [],
