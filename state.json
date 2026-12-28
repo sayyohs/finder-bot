@@ -57,8 +57,17 @@
   "e0a919c1665ff5c1380527f41fbefea5": "2026-12-27",
   "133e6553640bf42e13b3e105b8c80f1b": "2026-12-27"
  },
- "queue": [],
- "queue_date": "2026-12-27",
+ "queue": [
+  {
+   "at": "2026-12-28T09:05:00+05:00",
+   "src": "rizqimuz/10787",
+   "fp": "cb9e7502bf6b26376ae2dd4c049907fc",
+   "html": "<b>❗️ Videooperator kerak</b>\n\n— <b>Korxona</b>: JiDDi Labs\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 7 000 000 dan 12 000 000 gacha (tajriba va natijaga qarab oshib boradi)\n— <b>Telefon</b>: +998999000060\n— <b>Telegram</b>: @JiDDi_HR\n\n<b>🔻</b> <b>Talablar</b>:\n— Kamida 1 yillik amaliy tajriba\n— kamera va yoritish uskunalari bilan mustaqil ishlay olish\n— kompozitsiya va rakurslarni yaxshi bilish\n— video montaj dasturlaridan foydalana olish\n— asosiy vazifa\n\n<b>🔻</b> <b>Takliflar</b>:\n— Yirik brendlar bilan ishlash imkoniyati\n— ahil va professional jamoa\n— karyeraviy o‘sish imkoniyati\n— shahar markazidagi shinam ofis. Faqat CV va portfolio bilan murojaat qilgan nomzodlar ko‘rib chiqiladi. Ish vaqti: Dushanba–Juma 09:30–18:30\n— Shanba 10:00–17:30\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Videooperator kerak",
+   "salary": "7 000 000 dan 12 000 000 gacha (tajriba va natijaga qarab oshib boradi)"
+  }
+ ],
+ "queue_date": "2026-12-28",
  "last_sent": "2026-12-27T12:52:32.760266+05:00",
  "history": [
   {
@@ -512,7 +521,7 @@
   "08b37adbd5a07630",
   "e0a919c1665ff5c1"
  ],
- "rebuild_done": "1798357874812",
+ "rebuild_done": "1798430582700",
  "next_queue": [],
  "next_date": null,
  "tomorrow_done": "1798210739740"
