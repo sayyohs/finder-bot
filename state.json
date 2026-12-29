@@ -1,10 +1,5 @@
 {
  "posted": {
-  "a1c85bd5df7a66484e15ff104fa2b9e1": "2026-12-14",
-  "01eaab466d705e57510d3b35ab2eb169": "2026-12-14",
-  "1921f72166c4ffaf7f5a11f5051fb7a2": "2026-12-14",
-  "f497d072f0385e96e51147cdc191d9c6": "2026-12-14",
-  "e927b8e8a73caf50a761d20cd524f65e": "2026-12-14",
   "97d967145ef386819b7a0569395dfeb2": "2026-12-15",
   "e1428397bd6114367eaae34fd701a40c": "2026-12-15",
   "4f4deb66234355fed3edb5f03124393a": "2026-12-15",
@@ -62,41 +57,6 @@
  "queue_date": "2026-12-28",
  "last_sent": "2026-12-28T09:04:43.747831+05:00",
  "history": [
-  {
-   "at": "2026-12-14T09:19:38.755063+05:00",
-   "title": "Call-markaz operatori (yigit-qizlar) kerak",
-   "src": "kasbim_uz/11243",
-   "status": "skipped",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-14T10:02:31.590047+05:00",
-   "title": "💼 Targetolog kerak",
-   "src": "marketing_vakansiya/651",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-14T14:09:19.239127+05:00",
-   "title": "🚀 SMM mutaxassisi kerak",
-   "src": "marketing_vakansiya/653",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-14T18:08:24.884504+05:00",
-   "title": "MOBILOGRAF kerak",
-   "src": "kasbim_uz/11242",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-14T20:19:06.092200+05:00",
-   "title": "Mobilograf kerak",
-   "src": "rizqimuz/10719",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-15T04:40:30.749339+05:00",
    "title": "SHOSHILINCH Marketing jamoa uchun Content manager kerak",
