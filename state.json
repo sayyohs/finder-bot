@@ -46,25 +46,11 @@
   "bdc40329485cebe1a1d07e1dba7d34fa": "2026-12-26",
   "e0a919c1665ff5c1380527f41fbefea5": "2026-12-27",
   "133e6553640bf42e13b3e105b8c80f1b": "2026-12-27",
-  "cb9e7502bf6b26376ae2dd4c049907fc": "2026-12-28"
+  "cb9e7502bf6b26376ae2dd4c049907fc": "2026-12-28",
+  "f98a2af7e61260a9446848888f464618": "2026-12-30",
+  "c7fa9a9112555d2dc6a4b8b2360380e1": "2026-12-30"
  },
  "queue": [
-  {
-   "at": "2026-12-30T09:00:00+05:00",
-   "src": "marketingdaishla/2153",
-   "fp": "f98a2af7e61260a9446848888f464618",
-   "html": "<b>❗️ Professional Videograf kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri, Shayxontohur tumani\n— <b>Oylik maosh</b>: 700-1500$\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Pro kamera bilan ishlay olish\n— Premiere Pro, Ae, + Ai hamda boshqa dasturlarda montaj qila olish (Asosiysi Premiere Pro ustasi bo&#x27;lishi)\n— Samimiyat\n— Kompyuter va kamerangiz bo‘lmasa, o&#x27;zimiz ta’minlaymiz\n— Rezyume yoki portfolio bilan murojaat qilishingizni so&#x27;raymiz\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Professional Videograf kerak",
-   "salary": "700-1500$"
-  },
-  {
-   "at": "2026-12-30T11:30:00+05:00",
-   "src": "rizqimuz/10788",
-   "fp": "c7fa9a9112555d2dc6a4b8b2360380e1",
-   "html": "<b>❗️ Call operatori kerak</b>\n\n— <b>Korxona</b>: Mountain brending agentligi\n— <b>Manzil</b>: Offline. Toshkent shahri\n— <b>Oylik maosh</b>: 500$–800$ (suhbat asosida)\n— <b>Telefon</b>: (telegramdan yozing)\n\n<b>🔻</b> <b>Talablar</b>:\n— Qizlar\n— muloqotga kirishuvchanlik va xushmuomalalik\n— o‘zbek tilida ravon so‘zlasha olish\n— mas’uliyatlilik va o‘rganishga ishtiyoq.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
-   "title": "Call operatori kerak",
-   "salary": "500$–800$ (suhbat asosida)"
-  },
   {
    "at": "2026-12-30T14:00:00+05:00",
    "src": "rizqimuz/10791",
@@ -421,6 +407,20 @@
    "src": "rizqimuz/10787",
    "status": "sent",
    "kind": "auto"
+  },
+  {
+   "at": "2026-12-30T14:58:48.282156+05:00",
+   "title": "Professional Videograf kerak",
+   "src": "marketingdaishla/2153",
+   "status": "skipped",
+   "kind": "auto"
+  },
+  {
+   "at": "2026-12-30T14:58:48.282156+05:00",
+   "title": "Call operatori kerak",
+   "src": "rizqimuz/10788",
+   "status": "skipped",
+   "kind": "auto"
   }
  ],
  "manual_done": {},
@@ -480,7 +480,8 @@
   "e3324239b4e3152b",
   "08b37adbd5a07630",
   "e0a919c1665ff5c1",
-  "cb9e7502bf6b2637"
+  "cb9e7502bf6b2637",
+  "30c89786a8f1e6a9"
  ],
  "rebuild_done": "1798430582700",
  "next_queue": [],
