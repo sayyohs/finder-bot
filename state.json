@@ -45,8 +45,25 @@
   "f98a2af7e61260a9446848888f464618": "2026-12-30",
   "c7fa9a9112555d2dc6a4b8b2360380e1": "2026-12-30"
  },
- "queue": [],
- "queue_date": "2026-12-30",
+ "queue": [
+  {
+   "at": "2026-12-31T09:00:00+05:00",
+   "src": "rizqimuz/10793",
+   "fp": "f5d0cbcf8ade4bec61df4f12f6dd4126",
+   "html": "<b>❗️ SMM manager kerak</b>\n\n— <b>Korxona</b>: NUMA family\n— <b>Manzil</b>: Zo’r Tv oldida\n— <b>Oylik maosh</b>: 4 000 000 dan 12 000 000 gacha\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @zoirova_r\n\n<b>🔻</b> <b>Talablar</b>:\n— SMM sohasida kamida 1 yillik tajriba\n— AI vositalari bilan ishlay olish\n— montajyorga aniq va tushunarli texnik topshiriq (TZ) bera olish\n— target reklama uchun kreativlar tayyorlash\n— mas’uliyatli bo‘lish va deadline’larga amal qilish\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "SMM manager kerak",
+   "salary": "4 000 000 dan 12 000 000 gacha"
+  },
+  {
+   "at": "2026-12-31T19:00:00+05:00",
+   "src": "marketingdaishla/2156",
+   "fp": "2bd564f585b65200ad366f5b9c195229",
+   "html": "<b>❗️ Community manager kerak</b>\n\n— <b>Manzil</b>: Toshkent shahri\n— <b>Oylik maosh</b>: 6 000 000\n— <b>Telefon</b>: (telegramdan yozing)\n— <b>Telegram</b>: @usmonovworks\n\n<b>🔻</b> <b>Talablar</b>:\n— O‘zbek tilida savodli yozish va fikrni aniq ifodalay olish\n— Yaxshi hazil tuyg‘usi va muloqotga ochiqlik\n— Storymaking bo&#x27;yicha tajribasi bo&#x27;lsa ustunlk beradi.\n\n📩 <b>Kanalga eʼlon joylash 👉</b> @Khazratov\n\n📌 @Finderuz — eng yuqori maoshlar!",
+   "title": "Community manager kerak",
+   "salary": "6 000 000"
+  }
+ ],
+ "queue_date": "2026-12-31",
  "last_sent": "2026-12-28T09:04:43.747831+05:00",
  "history": [
   {
