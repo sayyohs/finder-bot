@@ -1,11 +1,5 @@
 {
  "posted": {
-  "97d4911b6fb3325c371bf0d552d05862": "2026-12-18",
-  "bbc3a9bd6ee5344ed13ef13bfb2821e4": "2026-12-18",
-  "a9e75f78284c9a36a76759e404a62915": "2026-12-18",
-  "8b0f49602795c94f381523161082cc84": "2026-12-18",
-  "0351a395e4d825ac25657ebb8beffbf4": "2026-12-18",
-  "98fe0a278794ca6df86fc7721d37c487": "2026-12-18",
   "ec7c73ce154c488d8110cd1a28a0208e": "2026-12-19",
   "15f32b44874a02a22f00f13028800b2c": "2026-12-19",
   "0748b015e88ddd53020ea92b578859e7": "2026-12-19",
@@ -45,48 +39,6 @@
  "queue_date": "2027-01-01",
  "last_sent": "2026-12-28T09:04:43.747831+05:00",
  "history": [
-  {
-   "at": "2026-12-18T09:16:41.062136+05:00",
-   "title": "Videograf kerak",
-   "src": "rizqimuz/10740",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-18T10:22:17.520529+05:00",
-   "title": "Marketing manager kerak",
-   "src": "kasbim_uz/11258",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-18T12:22:15.019105+05:00",
-   "title": "Proekt menejer kerak",
-   "src": "rizqimuz/10739",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-18T14:10:10.761252+05:00",
-   "title": "Videomaker kerak",
-   "src": "rizqimuz/10745",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-18T16:19:51.423614+05:00",
-   "title": "Grafik dizayner kerak",
-   "src": "rizqimuz/10742",
-   "status": "sent",
-   "kind": "auto"
-  },
-  {
-   "at": "2026-12-18T21:25:06.515516+05:00",
-   "title": "Videograf kerak",
-   "src": "rizqimuz/10753",
-   "status": "sent",
-   "kind": "auto"
-  },
   {
    "at": "2026-12-19T12:02:53.082805+05:00",
    "title": "Videomontajyor kerak",
